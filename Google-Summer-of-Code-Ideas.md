@@ -4,13 +4,14 @@ Google Summer of Code is a summer program that offers students stipends to devel
 Project ideas
 
 A list of cBioPortal GSoC project ideas are available below. If you have any questions about any of the ideas, please email us at genome-cancer@soe.ucsc.edu
+
 How to apply
 
-    Get familar with the UCSC Xena and it's codebase.
-    Develop your project proposal based on one of the ideas. Please feel free to come up with your own project idea.
-    Start with the proposal template.
-    Submit your proposal early. We will start to provide feedbacks to proposals once they are submitted.
-    For questions of eligibility, see GSoC FAQ.
+- Get familar with the UCSC Xena and it's codebase.
+- Develop your project proposal based on one of the ideas. Please feel free to come up with your own project idea.
+- Start with the proposal template.
+- Submit your proposal early. We will start to provide feedbacks to proposals once they are submitted.
+- For questions of eligibility, see GSoC FAQ.
 
 About UCSC Xena
 
