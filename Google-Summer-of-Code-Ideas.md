@@ -18,6 +18,8 @@ How to apply
 - Submit your proposal early. We will start to provide feedbacks to proposals once they are submitted.
 - For questions of eligibility, see GSoC FAQ.
 
+If you are a prospective student interested in doing your Google Summer of Code (GSoC) project with us, please contact us as soon as possible. We will do our best to assist and guide you in the formulation of your GSoC project proposal.
+
 About UCSC Xena
 
 
