@@ -1,7 +1,12 @@
 About Google Summer of Code
 
 Google Summer of Code is a summer program that offers students stipends to develop software for open source projects.
+
 Project ideas
+- signature view
+- angela’s view
+- pathways
+- pipeline to extract and transform GDC data
 
 A list of cBioPortal GSoC project ideas are available below. If you have any questions about any of the ideas, please email us at genome-cancer@soe.ucsc.edu
 
