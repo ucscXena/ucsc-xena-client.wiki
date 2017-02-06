@@ -17,6 +17,7 @@ Project ideas
 - angela’s view
 - pathways
 - pipeline to extract and transform GDC data
+- TOIL -> Xena ETL
 
 
 How to apply
