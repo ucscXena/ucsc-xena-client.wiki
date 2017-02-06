@@ -18,7 +18,7 @@ Project ideas
 - pathways
 - pipeline to extract and transform GDC data
 - TOIL -> Xena ETL
-
+- incorporate mutationMapper /lolipop plot
 
 How to apply
 
