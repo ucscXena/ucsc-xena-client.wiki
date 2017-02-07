@@ -6,9 +6,9 @@ If you have any questions about any of the ideas, please email us at genome-canc
 
 # Project ideas
 * 
-* Transcript-centric view
-* Pipeline to extract and transform GDC data
-* Pipeline to extract and transform Toil data
+* [Transcript-centric view](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas#transcript-centric-view)
+* [Pipeline to extract and transform GDC data](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas#pipeline-to-extract-and-transform-gdc-data)
+* [Pipeline to extract and transform Toil data](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas#pipeline-to-extract-and-transform-toil-data)
 
 ***
 ## Signature View
