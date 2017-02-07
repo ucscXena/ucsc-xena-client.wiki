@@ -14,7 +14,7 @@ _[Pipeline to extract and transform GDC data](https://github.com/ucscXena/ucsc-x
 
 _[Pipeline to extract and transform Toil data](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas#pipeline-to-extract-and-transform-toil-data)_
 
-_Pathways_
+_Implement new method of determining pathway status(https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas#implement-new-method-of-determining-pathway-status)_
 
 _[Extend Xena scatter plot](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas#extend-xena-scatter-plot)_
 
@@ -67,7 +67,16 @@ _Toil pipeline_
 ### Possible Mentors: Jing Zhu, Brian O'Connor
 
 ***
-## Pathways (placeholder for a better title)
+## Implement new method of determining pathway status
+### Background
+A [pathway](https://en.wikipedia.org/wiki/Biological_pathway) is a set of genes that interact to perform a function within a cell, such as DNA damage repair. Many biologists want to know if a pathway is perturbed in comparison to the background variation. 
+
+### Goal
+Implement a statistical method to test if a pathway is perturbed compared to the background variation. This will be for comparing one sample to a group of samples, as well as one group of samples to another. You will test the target group and then compute the background variation. Then you will see how the difference compares to the background. You will also be expected to visualize the results using any method of choice. This can be written in R or Python. Optional: implement an online javascript visualization of the results.
+
+![example cell signaling pathway](http://zniup3zx6m0ydqfpv9y6sgtf.wpengine.netdna-cdn.com/wp-content/uploads/2015/04/150429Cell-signallingV2.png)
+
+_Example cell signaling pathway_
 
 ### Difficulty: Hard
 ### Required Skills: Basic statistical background, R or Python 
