@@ -8,15 +8,15 @@ Get familar with the UCSC Xena and it's codebase. Next, develop your project pro
 If you have any questions about any of the ideas, please email us at genome-cancer@soe.ucsc.edu.
 
 # Project ideas
-## [Transcript-centric view](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas#transcript-centric-view)
+_[Transcript-centric view](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas#transcript-centric-view)_
 
-## [Pipeline to extract and transform GDC data](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas#pipeline-to-extract-and-transform-gdc-data)
+_[Pipeline to extract and transform GDC data](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas#pipeline-to-extract-and-transform-gdc-data)_
 
-## [Pipeline to extract and transform Toil data](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas#pipeline-to-extract-and-transform-toil-data)
+_[Pipeline to extract and transform Toil data](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas#pipeline-to-extract-and-transform-toil-data)_
 
-## Pathways
+_Pathways_
 
-## [Extend Xena scatter plot](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas#extend-xena-scatter-plot)
+_[Extend Xena scatter plot](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas#extend-xena-scatter-plot)_
 
 ***
 ## Transcript-centric view
