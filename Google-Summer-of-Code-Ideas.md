@@ -84,6 +84,8 @@ _Example cell signaling pathway from [http://scienceblog.cancerresearchuk.org/20
 ### Possible Mentors: Jing Zhu, 
 ***
 ## Extend Xena scatter plot
+### Background
+We have a scatter plot in Xena written with [highcharts.js](http://www.highcharts.com/), however the user interface is 
 
 ### Goal
 Plot data in 2 dimensions and overlap phenotype data. use plotly.js. stretch goal is to compute similarity matrix. This may require a refactor of the current highcharts code into plotly.js
