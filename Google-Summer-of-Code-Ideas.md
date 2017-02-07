@@ -29,7 +29,7 @@ Currently Xena is designed so that each row is a sample and columns are differen
 
 ![isoforms](http://www.brain.riken.jp/bsi-news/bsinews31/files/research0101-big.gif)
 
-Example of what gene transcripts/isoforms are
+_Example of gene transcripts/isoforms_
 
 ### Difficulty: Hard
 ### Required Skills: Javascript
@@ -60,7 +60,7 @@ Create a docker container that can be called by Toil to process the final output
 
 ![Toil pipeline](https://toil.xenahubs.net/download/meta/DAG.png)
 
-Toil pipeline
+_Toil pipeline_
 
 ### Difficulty: Medium
 ### Required Skills: Python, Docker
