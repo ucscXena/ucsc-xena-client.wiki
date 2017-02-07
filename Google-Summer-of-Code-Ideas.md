@@ -32,7 +32,7 @@ Currently Xena is designed so that each row is a sample and columns are differen
 Example of what gene transcripts/isoforms are
 
 ### Difficulty: Hard
-### Skills Required: Javascript
+### Required Skills: Javascript
 ### Possible Mentors: Angela Brooks, Brian Craft, Mary Goldman
 
 ***
@@ -48,7 +48,7 @@ Create a pipeline to download the data from the GDC and transform it so that it 
 ![gdc logo](https://pbs.twimg.com/media/CkSy-PYWkAA_J4E.jpg)
 
 ### Difficulty: Easy
-### Skills Required: Python
+### Required Skills: Python
 ### Possible Mentors: Jing Zhu
 ***
 ## Pipeline to extract and transform Toil data
@@ -63,14 +63,15 @@ Create a docker container that can be called by Toil to process the final output
 Toil pipeline
 
 ### Difficulty: Medium
-### Skills Required: Python, Docker
+### Required Skills: Python, Docker
 ### Possible Mentors: Jing Zhu, Brian O'Connor
 
 ***
-## Incorporate cytoscape.js into Xena
+## Pathways (placeholder for a better title)
 
 ### Difficulty: Hard
-### Skills Required: Javascript
+### Required Skills: Basic statistical background, R or Python 
+### Optional Skills: Javascript
 ### Possible Mentors: Jing Zhu, 
 ***
 ## Extend Xena scatter plot
@@ -79,7 +80,7 @@ Toil pipeline
 Plot data in 2 dimensions and overlap phenotype data. use plotly.js. stretch goal is to compute similarity matrix. This may require a refactor of the current highcharts code into plotly.js
 
 ### Difficulty: Medium
-### Skills Required: Javascript
+### Required Skills: Javascript
 ### Possible Mentors: Jing Zhu, Brian Craft
 
 
