@@ -5,7 +5,10 @@ Google Summer of Code is a summer program that offers students stipends to devel
 If you have any questions about any of the ideas, please email us at genome-cancer@soe.ucsc.edu.
 
 # Project ideas
-
+* 
+* Transcript-centric view
+* Pipeline to extract and transform GDC data
+* Pipeline to extract and transform Toil data
 
 ***
 ## Signature View
