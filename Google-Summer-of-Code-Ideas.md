@@ -14,10 +14,7 @@ If you have any questions about any of the ideas, please email us at genome-canc
 In a previous version of Xena, call the [UCSC Cancer Browser](https://genome-cancer.ucsc.edu/), we allowed users to create [genomic signatures](https://genome-cancer.ucsc.edu/proj/site/help/#Genomic_signatures). These essentially are mathematical operations performed on a series of genes for one sample that result in a single value. This value typically helps biologists classify a sample such as a high value meaning that is more like one type of cell and a low value meaning that it is more like a different type of cell.
 
 ### Goal
-Design and implement a user interface to allow users to create their own signatures as well as view some signatures from the literature. We will provide the signatures from the literature.
-
-### Approach
-Start with the interface from the UCSC Cancer Browser and work from there with target users. There will also be some code that can be reused to help parse the mathematical logic needed.
+Design and implement a user interface to allow users to create their own signatures as well as view some signatures from the literature. We will provide the signatures from the literature. The student will start with the interface from the UCSC Cancer Browser and work from there with target users. There will also be some code that can be reused to help parse the mathematical logic needed. Optional: design a new visualization of a signature as well.
 
 ![old signature UI](https://genome-cancer.ucsc.edu/proj/site/image/signatureSettings.png)
 
