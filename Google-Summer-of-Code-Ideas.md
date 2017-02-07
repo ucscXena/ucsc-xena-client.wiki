@@ -14,7 +14,7 @@ _[Pipeline to extract and transform GDC data](https://github.com/ucscXena/ucsc-x
 
 _[Pipeline to extract and transform Toil data](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas#pipeline-to-extract-and-transform-toil-data)_
 
-_Implement new method of determining pathway status(https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas#implement-new-method-of-determining-pathway-status)_
+_[Implement new method of determining pathway status](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas#implement-new-method-of-determining-pathway-status)_
 
 _[Extend Xena scatter plot](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas#extend-xena-scatter-plot)_
 
@@ -76,7 +76,7 @@ Implement a statistical method to test if a pathway is perturbed compared to the
 
 ![example cell signaling pathway](http://zniup3zx6m0ydqfpv9y6sgtf.wpengine.netdna-cdn.com/wp-content/uploads/2015/04/150429Cell-signallingV2.png)
 
-_Example cell signaling pathway_
+_Example cell signaling pathway from [http://scienceblog.cancerresearchuk.org/2015/04/29/our-milestones-the-discovery-of-the-nras-signalling-gene/](http://scienceblog.cancerresearchuk.org/2015/04/29/our-milestones-the-discovery-of-the-nras-signalling-gene/)_
 
 ### Difficulty: Hard
 ### Required Skills: Basic statistical background, R or Python 
