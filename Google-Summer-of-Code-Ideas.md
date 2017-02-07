@@ -5,27 +5,14 @@ Google Summer of Code is a summer program that offers students stipends to devel
 If you have any questions about any of the ideas, please email us at genome-cancer@soe.ucsc.edu.
 
 # Project ideas
-* 
-* [Transcript-centric view](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas#transcript-centric-view)
-* [Pipeline to extract and transform GDC data](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas#pipeline-to-extract-and-transform-gdc-data)
-* [Pipeline to extract and transform Toil data](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas#pipeline-to-extract-and-transform-toil-data)
+[Transcript-centric view](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas#transcript-centric-view)
 
-***
-## Signature View
+[Pipeline to extract and transform GDC data](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas#pipeline-to-extract-and-transform-gdc-data)
 
-### Background
-In a previous version of Xena, call the [UCSC Cancer Browser](https://genome-cancer.ucsc.edu/), we allowed users to create [genomic signatures](https://genome-cancer.ucsc.edu/proj/site/help/#Genomic_signatures). These essentially are mathematical operations performed on a series of genes for one sample that result in a single value. This value typically helps biologists classify a sample such as a high value meaning that is more like one type of cell and a low value meaning that it is more like a different type of cell.
+[Pipeline to extract and transform Toil data](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas#pipeline-to-extract-and-transform-toil-data)
 
-### Goal
-Design and implement a user interface to allow users to create their own signatures as well as view some signatures from the literature. We will provide the signatures from the literature. The student will start with the interface from the UCSC Cancer Browser and work from there with target users. There will also be some code that can be reused to help parse the mathematical logic needed. Optional: design a new visualization of a signature as well.
+[Extend Xena scatter plot](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas#extend-xena-scatter-plot)
 
-![old signature UI](https://genome-cancer.ucsc.edu/proj/site/image/signatureSettings.png)
-
-Old signature user interface from the UCSC Cancer Browser
-
-### Difficulty: Hard
-### Skills Required: Javascript
-### Possible Mentors: Jing Zhu, Brian Craft, Mary Goldman
 ***
 ## Transcript-centric view
 
@@ -81,9 +68,13 @@ Toil pipeline
 ### Skills Required: Javascript
 ### Possible Mentors: Jing Zhu, 
 
-## Refactor Xena chart with plotly.js
+## Extend Xena scatter plot
 
-## plot data in 2 dimensions and overlap phenotype data. use plotly.js. stretch goal is to compute similarity matrix
+### Goal: plot data in 2 dimensions and overlap phenotype data. use plotly.js. stretch goal is to compute similarity matrix. This may require a refactor of the current highcharts code into plotly.js
+
+### Difficulty: Medium
+### Skills Required: Javascript
+### Possible Mentors: Jing Zhu, Brian Craft
 
 # How to apply
 Get familar with the UCSC Xena and it's codebase. Next, develop your project proposal based on one of the ideas. Please feel free to come up with your own project idea. If you are a prospective student interested in doing your Google Summer of Code (GSoC) project with us, please contact us as soon as possible. We will do our best to assist and guide you in the formulation of your GSoC project proposal.
