@@ -8,20 +8,18 @@ Get familar with the UCSC Xena and it's codebase. Next, develop your project pro
 If you have any questions about any of the ideas, please email us at genome-cancer@soe.ucsc.edu.
 
 # Project ideas
-_[Transcript-centric view](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas#transcript-centric-view)_
+_[Transcript-centric view](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas#transcript-centric-view) A fun project_
 
-_[Pipeline to extract and transform GDC data](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas#pipeline-to-extract-and-transform-gdc-data)_
+_[Pipeline to extract and transform GDC data](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas#pipeline-to-extract-and-transform-gdc-data) An automation project_
 
-_[Pipeline to extract and transform Toil data](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas#pipeline-to-extract-and-transform-toil-data)_
+_[Pipeline to extract and transform Toil data](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas#pipeline-to-extract-and-transform-toil-data) An automation project_
 
-_[Implement new method of determining pathway status](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas#implement-new-method-of-determining-pathway-status)_
+_[Implement new method of determining pathway status](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas#implement-new-method-of-determining-pathway-status) An exploratory project_
 
-_[Extend Xena scatter plot](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas#extend-xena-scatter-plot)_
+_[Extend Xena scatter plot](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas#extend-xena-scatter-plot) A core project_
 
 ***
 ## Transcript-centric view
-A fun development project
-
 ### Background
 While biologists typically think in terms of genes, there are actually different versions ([called transcripts or isoforms](http://biology.stackexchange.com/questions/37002/please-explain-what-a-gene-isoform-is-in-lay-terms)) of each gene, each of which is present in the cell in different amounts. This is important because a change in abundance of an isoform of a gene, but not the total number of isoforms present, can be a signal of, or even drive, cancer. 
 
@@ -38,8 +36,6 @@ _Example of gene transcripts/isoforms_
 
 ***
 ## Pipeline to extract and transform GDC data
-An automation project
-
 ### Background
 The NCI's Genomic Data Commons (GDC) provides the cancer research community with a unified data repository that enables data sharing across cancer genomic studies in support of precision medicine. The GDC supports several cancer genome programs at the NCI Center for Cancer Genomics (CCG), including The Cancer Genome Atlas (TCGA) and Therapeutically Applicable Research to Generate Effective Treatments (TARGET). The GDC obtains validated datasets from NCI programs in which the strategies for tissue collection couples quantity with high quality. The GDC encourages data sharing in support of precision medicine. Tools are provided to guide data submissions by researchers and institutions.
 
@@ -55,8 +51,6 @@ Create a pipeline to download the data from the GDC and transform it so that it 
 ### Possible Mentors: Jing Zhu
 ***
 ## Pipeline to extract and transform Toil data
-An automation project
-
 ### Background
 [Toil](https://github.com/BD2KGenomics/toil) is a scalable, efficient, cross-platform pipeline management system, written entirely in Python, and designed around the principles of functional programming. It is used within the UCSC Genomics Institute to process raw sequencing data into data types that can be used for querying and visualizing the genome. [Xena already visualizes data from Toil](https://xenabrowser.net/datapages/?host=https://toil.xenahubs.net), but the ETL was done manually. As more data has been processed by Toil, Xena has fallen behind.
 
@@ -73,8 +67,6 @@ _Toil pipeline_
 
 ***
 ## Implement new method of determining pathway status
-An exploratory project
-
 ### Background
 A [pathway](https://en.wikipedia.org/wiki/Biological_pathway) is a set of genes that interact to perform a function within a cell, such as DNA damage repair. Many biologists want to know if a pathway is perturbed in comparison to the background variation. 
 
@@ -92,10 +84,9 @@ _Example cell signaling pathway from [http://scienceblog.cancerresearchuk.org/20
 ***
 
 ## Extend Xena scatter plot
-A core development project
-
 ### Background
 We have a scatter plot in Xena written with [highcharts.js](http://www.highcharts.com/), however the user interface needs some work. Additionally, we would like to have the ability to overlay 
+make x and y axis scalable
 
 ### Goal
 Plot data in 2 dimensions and overlap phenotype data. use plotly.js. stretch goal is to compute similarity matrix. This may require a refactor of the current highcharts code into plotly.js
