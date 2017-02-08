@@ -8,11 +8,11 @@ Get familar with the UCSC Xena and it's codebase. Next, develop your project pro
 If you have any questions about any of the ideas, please email us at genome-cancer@soe.ucsc.edu.
 
 # Project ideas
-_[Transcript-centric view](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas#transcript-centric-view) A fun, exploratory project_
+_[Transcript-centric view](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas#transcript-centric-view) A fun project_
 
-_[Pipeline to extract and transform GDC data](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas#pipeline-to-extract-and-transform-gdc-data) A low-hanging fruit, automation project_
+_[Pipeline to extract and transform GDC data](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas#pipeline-to-extract-and-transform-gdc-data) An automation project_
 
-_[Pipeline to extract and transform Toil data](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas#pipeline-to-extract-and-transform-toil-data) A low-hanging fruit, automation project_
+_[Pipeline to extract and transform Toil data](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas#pipeline-to-extract-and-transform-toil-data) An automation project_
 
 _[Implement new method of determining pathway status](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas#implement-new-method-of-determining-pathway-status) An exploratory project_
 
