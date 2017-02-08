@@ -8,15 +8,13 @@ Get familar with the UCSC Xena and it's codebase. Next, develop your project pro
 If you have any questions about any of the ideas, please email us at genome-cancer@soe.ucsc.edu.
 
 # Project ideas
-_[Transcript-centric view](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas#transcript-centric-view) A fun project_
+_[Transcript-centric view](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas#transcript-centric-view) A fun, exploratory project_
 
-_[Pipeline to extract and transform GDC data](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas#pipeline-to-extract-and-transform-gdc-data) An automation project_
+_[Pipeline to extract and transform GDC data](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas#pipeline-to-extract-and-transform-gdc-data) A low-hanging fruit, automation project_
 
-_[Pipeline to extract and transform Toil data](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas#pipeline-to-extract-and-transform-toil-data) An automation project_
+_[Pipeline to extract and transform Toil data](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas#pipeline-to-extract-and-transform-toil-data) A low-hanging fruit, automation project_
 
 _[Implement new method of determining pathway status](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas#implement-new-method-of-determining-pathway-status) An exploratory project_
-
-_[Extend Xena scatter plot](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas#extend-xena-scatter-plot) A core project_
 
 ***
 ## Transcript-centric view
@@ -81,18 +79,5 @@ _Example cell signaling pathway from [http://scienceblog.cancerresearchuk.org/20
 ### Required Skills: Basic statistical background, R or Python 
 ### Optional Skills: Javascript
 ### Possible Mentors: Jing Zhu, 
-***
-
-## Extend Xena scatter plot
-### Background
-We have a scatter plot in Xena written with [highcharts.js](http://www.highcharts.com/), however the user interface needs some work. Additionally, we would like to have the ability to overlay 
-make x and y axis scalable
-
-### Goal
-Plot data in 2 dimensions and overlap phenotype data. use plotly.js. stretch goal is to compute similarity matrix. This may require a refactor of the current highcharts code into plotly.js
-
-### Difficulty: Medium
-### Required Skills: Javascript
-### Possible Mentors: Jing Zhu, Brian Craft
 
 
