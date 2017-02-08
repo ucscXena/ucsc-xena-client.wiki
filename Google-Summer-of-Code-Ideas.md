@@ -14,7 +14,7 @@ _[Pipeline to extract and transform GDC data](https://github.com/ucscXena/ucsc-x
 
 _[Pipeline to extract and transform Toil data](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas#pipeline-to-extract-and-transform-toil-data) An automation project_
 
-_[Implement new method of determining pathway status](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas#implement-new-method-of-determining-pathway-status) An exploratory project_
+_[Explore new method of visualization pathway perturbation](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas#explore-new-method-of-visualization-pathway-perturbation) An exploratory project_
 
 ***
 ## Transcript-centric view
@@ -64,7 +64,7 @@ _Toil pipeline_
 ### Possible Mentors: Jing Zhu, Brian O'Connor
 
 ***
-## Implement new method of determining pathway status
+## Explore new method of visualization pathway perturbation
 ### Background
 A [pathway](https://en.wikipedia.org/wiki/Biological_pathway) is a set of genes that interact to perform a function within a cell, such as DNA damage repair. Many biologists want to know if a pathway is perturbed in comparison to the background variation. 
 
