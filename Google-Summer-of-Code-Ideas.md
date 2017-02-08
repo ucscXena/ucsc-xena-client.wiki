@@ -61,7 +61,7 @@ _Toil pipeline_
 
 ### Difficulty: Medium
 ### Required Skills: Python, Docker
-### Possible Mentors: Jing Zhu, Brian O'Connor
+### Possible Mentors: Jing Zhu, Brian O'Connor, John Vivian
 
 ***
 ## Explore new method of visualization pathway perturbation
