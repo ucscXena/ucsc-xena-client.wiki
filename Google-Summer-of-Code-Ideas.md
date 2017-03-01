@@ -53,7 +53,7 @@ Create a pipeline to download the data from the GDC and transform it so that it 
 [Toil](https://github.com/BD2KGenomics/toil) is a scalable, efficient, cross-platform pipeline management system, written entirely in Python, and designed around the principles of functional programming. It is used within the UCSC Genomics Institute to process raw sequencing data into data types that can be used for querying and visualizing the genome. [Xena already visualizes data from Toil](https://xenabrowser.net/datapages/?host=https://toil.xenahubs.net), but the ETL was done manually. As more data has been processed by Toil, Xena has fallen behind.
 
 ### Goal
-Create a docker container that can be called by Toil to process the final outputs of Toil into files that can be automatically ingested into Xena.  The steps involves are: taken tens of thousands of individual Toil output, converted into a Xena matrix format we can read, performing log transformation of the matrix file, extracting any additional metadata, and converting between different identifiers both on the individuals as well as the genes.
+Create a docker container that can be called by Toil to process the final outputs of Toil into files that can be automatically ingested into Xena.  The steps involved are: taken tens of thousands of individual Toil output, converted into a Xena matrix format Xena can load into its database, performing log transformation of the matrix file, extracting any additional metadata, and converting between different identifiers both on the individuals as well as the genes.
 
 ![Toil pipeline](https://toil.xenahubs.net/download/meta/DAG.png)
 
@@ -62,6 +62,8 @@ _Toil pipeline_
 ### Toil Final Output
 Final outputs of Toil for the TCGA data (The Cancer Genome Atlas project) is stored on s3://cgl-rnaseq-recompute-fixed/tcga.  It consists of tens of thousands of individual tarballs, each tarball is Toil final output for each tumor sample. An example tarball is provided here: https://toil.xenahubs.net/download/fffd244f-bd0f-4d09-8ab3-43bc0b20e297.tar.gz .
 
+### Xena ready Input
+https://xenabrowser.net/datapages/?dataset=TcgaTargetGtex_rsem_gene_fpkm&host=https://toil.xenahubs.net
 
 ### Difficulty: Medium
 ### Required Skills: Python, Docker
