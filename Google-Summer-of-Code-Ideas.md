@@ -44,6 +44,16 @@ Create a pipeline to download the data from the GDC and transform it so that it 
 
 ![gdc logo](https://pbs.twimg.com/media/CkSy-PYWkAA_J4E.jpg)
 
+### Pointers
+GDC data: https://gdc-portal.nci.nih.gov/search/s?facetTab=cases
+
+GDC API: https://gdc.cancer.gov/developers/gdc-application-programming-interface-api
+
+An example Xena-ready genomic matrix: https://xenabrowser.net/datapages/?dataset=tcga_RSEM_gene_tpm&host=https://toil.xenahubs.net
+
+An example of Xena-ready phenotype data matrix: https://xenabrowser.net/datapages/?dataset=TCGA.PANCAN.sampleMap%2FPANCAN_clinicalMatrix&host=https%3A%2F%2Ftcga.xenahubs.net
+
+
 ### Difficulty: Easy
 ### Required Skills: Python
 ### Mentors: Jing Zhu
