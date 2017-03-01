@@ -30,7 +30,7 @@ _Example of gene transcripts/isoforms_
 
 ### Difficulty: Hard
 ### Required Skills: Javascript
-### Possible Mentors: Angela Brooks, Brian Craft, Mary Goldman
+### Mentors: Brian Craft, Angela Brooks, Mary Goldman
 
 ***
 ## Pipeline to extract and transform GDC data
