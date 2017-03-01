@@ -46,7 +46,7 @@ Create a pipeline to download the data from the GDC and transform it so that it 
 
 ### Difficulty: Easy
 ### Required Skills: Python
-### Possible Mentors: Jing Zhu
+### Mentors: Jing Zhu
 ***
 ## Pipeline to extract and transform Toil data
 ### Background
@@ -86,7 +86,7 @@ _Example cell signaling pathway from [http://scienceblog.cancerresearchuk.org/20
 ### Difficulty: Hard
 ### Required Skills: Basic statistical background, R or Python 
 ### Optional Skills: Javascript
-### Possible Mentors: Jing Zhu, 
+### Mentors: Jing Zhu, 
 
 
 
