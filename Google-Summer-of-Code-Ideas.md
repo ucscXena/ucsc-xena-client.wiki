@@ -60,7 +60,7 @@ Create a docker container that can be called by Toil to process the final output
 _Toil pipeline_
 
 ### Toil Final Output
-Final outputs of Toil for the TCGA data (The Cancer Genome Atlas project) is stored on s3://cgl-rnaseq-recompute-fixed/tcga.  It consists of tens of thousands of individual tarballs, each tarball is Toil final output for each tumor sample. An example tarball is provided here: 
+Final outputs of Toil for the TCGA data (The Cancer Genome Atlas project) is stored on s3://cgl-rnaseq-recompute-fixed/tcga.  It consists of tens of thousands of individual tarballs, each tarball is Toil final output for each tumor sample. An example tarball is provided here: https://toil.xenahubs.net/download/fffd244f-bd0f-4d09-8ab3-43bc0b20e297.tar.gz .
 
 
 ### Difficulty: Medium
