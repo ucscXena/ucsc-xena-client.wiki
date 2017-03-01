@@ -63,7 +63,8 @@ _Toil pipeline_
 Final outputs of Toil for the TCGA data (The Cancer Genome Atlas project) is stored on s3://cgl-rnaseq-recompute-fixed/tcga.  It consists of tens of thousands of individual tarballs, each tarball is Toil final output for each tumor sample. An example tarball is provided here: https://toil.xenahubs.net/download/fffd244f-bd0f-4d09-8ab3-43bc0b20e297.tar.gz .
 
 ### Xena Ready Input
-An example: https://xenabrowser.net/datapages/?dataset=TcgaTargetGtex_rsem_gene_fpkm&host=https://toil.xenahubs.net
+An example genomic matrix: https://xenabrowser.net/datapages/?dataset=gtex_RSEM_gene_tpm&host=https://toil.xenahubs.net
+An example metadata matrix: https://xenabrowser.net/datapages/?dataset=GTEX_phenotype&host=https://toil.xenahubs.net
 
 ### Difficulty: Medium
 ### Required Skills: Python, Docker
