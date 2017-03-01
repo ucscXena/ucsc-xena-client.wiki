@@ -53,7 +53,9 @@ Create a pipeline to download the data from the GDC and transform it so that it 
 [Toil](https://github.com/BD2KGenomics/toil) is a scalable, efficient, cross-platform pipeline management system, written entirely in Python, and designed around the principles of functional programming. It is used within the UCSC Genomics Institute to process raw sequencing data into data types that can be used for querying and visualizing the genome. [Xena already visualizes data from Toil](https://xenabrowser.net/datapages/?host=https://toil.xenahubs.net), but the ETL was done manually. As more data has been processed by Toil, Xena has fallen behind.
 
 ### Goal
-Create a docker container that can be called by Toil to process the final outputs of Toil into files that can be automatically ingested into Xena.
+Create a docker container that can be called by Toil to process the final outputs of Toil into files that can be automatically ingested into Xena. 
+
+Final outputs of Toil for the TCGA (The Cancer Genome Atlas project) is stored on s3://cgl-rnaseq-recompute-fixed.  
 
 ![Toil pipeline](https://toil.xenahubs.net/download/meta/DAG.png)
 
