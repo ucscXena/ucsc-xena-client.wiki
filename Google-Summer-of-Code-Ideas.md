@@ -8,6 +8,8 @@ Get familar with the UCSC Xena and it's codebase. Next, develop your project pro
 If you have any questions about any of the ideas, please email us at genome-cancer@soe.ucsc.edu.
 
 # Project ideas
+_[Web interface to load data into local Xena hub on laptop](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas#web-interface-to-load-data-into-local-Xena-hub-on-laptop) An improvement project_
+
 _[Transcript-centric view](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas#transcript-centric-view) A fun project_
 
 _[Pipeline to extract and transform GDC data](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas#pipeline-to-extract-and-transform-gdc-data) An automation project_
@@ -15,6 +17,22 @@ _[Pipeline to extract and transform GDC data](https://github.com/ucscXena/ucsc-x
 _[Pipeline to extract and transform Toil data](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas#pipeline-to-extract-and-transform-toil-data) An automation project_
 
 _[Explore new method of visualization pathway perturbation](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas#explore-new-method-of-visualization-pathway-perturbation) An exploratory project_
+
+***
+## Web interface to load data into local Xena hub on laptop
+### Background
+The way users visualize their own data in Xena is to download a Hub on to their laptop, load their data into the Hub, and then use a web browser pointed at their laptop hub to visualize it. Currently users get a bit confused about loading the data into the Hub on their laptop since they are visualizing using a browser. Additionally we do not have much error handling on loading files.
+
+### Goal
+Move the data loading from the java hub into the browser and add in error handling.
+
+![UCSC Xena Logo](https://genome-cancer.ucsc.edu/download/public/get-xena/battle_slug_300.png)
+
+_Logo on our Hub_
+
+### Difficulty: Medium
+### Required Skills: Javascript
+### Mentors: Brian Craft, Mary Goldman
 
 ***
 ## Transcript-centric view
