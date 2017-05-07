@@ -1,3 +1,5 @@
+If anyone is interested in taking on these, please let us know
+
 # Segmented copy number genome-wide profile
 * generate a density plot of the segmented copy numbers
 * use TCGA pan-cancer dataset to do the analysis
