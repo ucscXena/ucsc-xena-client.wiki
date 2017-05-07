@@ -5,4 +5,4 @@
 * why do we need this
   * we want to know the overall profile
   * will this profile tell us if there is an obvious threshold to classify copy number change (binary 0 or 1) in the copy number data.
-* related to issue: 
+* related to issue: https://github.com/jingchunzhu/cgDataNew/issues/1
