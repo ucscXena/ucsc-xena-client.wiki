@@ -6,4 +6,4 @@
   * we want to know the overall profile
   * will this profile tell us if there is an obvious threshold or thresholds to classify copy number change (binary 0 or 1) in the copy number data.
 * related to issue: https://github.com/jingchunzhu/cgDataNew/issues/1
-* check the literature to see profile like this already been generated.
+* check the literature to see if profile like this already been generated.
