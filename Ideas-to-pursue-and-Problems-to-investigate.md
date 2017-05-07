@@ -1,4 +1,4 @@
-# 1. Segmented copy number genome-wide profile
+# Segmented copy number genome-wide profile
 * generate a density plot of the copy numbers
 * use TCGA pan-cancer dataset to do the analysis
   * unit: log2(T/N)
