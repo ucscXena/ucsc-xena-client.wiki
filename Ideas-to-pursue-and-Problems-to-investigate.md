@@ -1,3 +1,8 @@
-# 1. Segmented copy number unit: log2(T/N)
-use TCGA pan-cancer dataset
-generate a density plot 
+# 1. Segmented copy number genome-wide profile
+* generate a density plot of the copy numbers
+* use TCGA pan-cancer dataset to do the analysis
+  * unit: log2(T/N)
+* why do we need this
+  * we want to know the overall profile
+  * will this profile tell us if there is an obvious threshold to classify copy number change (binary 0 or 1) in the copy number data.
+* related to issue: 
