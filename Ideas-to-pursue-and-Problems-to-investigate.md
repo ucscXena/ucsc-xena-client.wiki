@@ -12,3 +12,6 @@ If anyone is interested in taking on these, please let us know
 
 # Violin plot in xena chart visualization
 https://github.com/ucscXena/ucsc-xena-client/issues/136
+
+# Generate mutation load dataset for TCGA data
+https://github.com/jingchunzhu/cgDataNew/issues/2
