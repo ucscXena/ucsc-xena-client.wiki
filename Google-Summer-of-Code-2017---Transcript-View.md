@@ -19,7 +19,7 @@ Know more about the tool at this [helper page](http://xena.ucsc.edu/transcript-v
 List of all my commits are available [here](https://docs.google.com/spreadsheets/d/1NClOCMXm9J54kzQXQgk2aoJENYi7Z1hMwKxOxZ-CpgY/edit?usp=sharing).
 
 #### Completed work:
-I started working on the views first, with a specific set of data at hand. After the views were done, I started working on data selection.
+I started working on the views first with a specific set of data at hand. After the views were done, I started working on data selection.
 * Exon-only view of transcripts
 * tpm density plot
 * Isoform percentage density plot
@@ -34,7 +34,7 @@ I started working on the views first, with a specific set of data at hand. After
 * Show protein domains at top
 * Gene level expression as its own row on top, followed by transcript expression
 * Change the sort order of the rows and/or add more columns
-your own data - analysis results of over or under expressed transcript
+* your own data - analysis results of over or under expressed transcript
 
 ### Screenshots
 * _Enter HUGO name of gene_
