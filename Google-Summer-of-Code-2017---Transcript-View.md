@@ -24,7 +24,7 @@ I started working on the views first, with a specific set of data at hand. After
 
 #### Incomplete work:
 * Allow ‘no study’ as an option in Study B
-* Remove math exceptions on drawing the <polyline>
+* Remove math exceptions on drawing the `<polyline>`
 
 #### Future work
 * Major work - to define your own subgroups, rather than selecting a predefined one from the drop down.
