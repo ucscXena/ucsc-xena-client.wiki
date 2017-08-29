@@ -2,6 +2,9 @@
 ## UCSC Xena
 ### Google Summer of Code, 2017
 
+### Thank you note
+I am extremely grateful to my mentors - Angela, Brian and Mary for their constant support and mentorship, and the entire Xena team for giving me this wonderful opportunity for the summer term. Through Google of Summer Code I have learnt a lot. Thanks again!!
+
 ### About
 The Transcript View shows transcript-specific RSEM TPM expression or isoform percentage from the Toil recompute of TCGA and GTEX. It allows you to compare the distribution of these values between two different groups.
 
