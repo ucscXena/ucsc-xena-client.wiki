@@ -38,11 +38,11 @@ I started working on the views first with a specific set of data at hand. After 
 
 ### Screenshots
 * _Enter HUGO name of gene_
-![screenshot_1](https://github.com/AkhilKamath/ucsc-xena-client/blob/transcript-view/images/transcript_views/options.png)
+![screenshot_1](https://github.com/AkhilKamath/ucsc-xena-client/blob/transcript-view/images/transcript_views/1_sc.png)
 * _KARS - tpm_
-![screenshot_2](https://github.com/AkhilKamath/ucsc-xena-client/blob/transcript-view/images/transcript_views/kars.png)
+![screenshot_2](https://github.com/AkhilKamath/ucsc-xena-client/blob/transcript-view/images/transcript_views/2_sc.png)
 * _KARS - tpm with zoomed row_
-![screenshot_3](https://github.com/AkhilKamath/ucsc-xena-client/blob/transcript-view/images/transcript_views/zoom.png)
+![screenshot_3](https://github.com/AkhilKamath/ucsc-xena-client/blob/transcript-view/images/transcript_views/3_sc.png)
 
 ### Links
 * [Link](https://xenabrowser.net/transcripts/) to the tool. (Production)
