@@ -1,4 +1,4 @@
-#About Google Summer of Code
+# About Google Summer of Code
 
 [Google Summer of Code](https://summerofcode.withgoogle.com) is a summer program that offers students stipends to develop software for open source projects.
 
