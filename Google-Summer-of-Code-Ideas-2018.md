@@ -10,6 +10,14 @@ If you have any questions about any of the ideas, please join our [Google Group]
 # Project ideas
 _[Refactor chart view](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas-2018#refactor-chart-view) An improvement project_
 
+_[Transcript View enhancement](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas-2018#transcript-view-enhancement) An improvement project_
+
+_[BRCAness View](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas-2018#brcaness-view) A new functionality project_
+
+_[Implement more extensive Google Analytics coverage ](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas-2018#implement-more-extensive-google-analytics-coverage) An improvement project_
+
+_[Write file format converters for common genomics files](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas-2018#write-file-format-converters-for-common-genomics-files) An exploratory project_
+
 ***
 ## Refactor chart view
 ### Background
@@ -24,4 +32,59 @@ A goal would be to add a violin plot to our current chart. This would likely req
 
 ### Difficulty: Difficult
 ### Required Skills: Javascript, React.js, Rx.js, CSS Material Design
+### Mentors: Brian Craft, Mary Goldman
+
+***
+## Transcript View enhancement
+### Background
+For GSoC 2017, Akhil Kamath coded the [Transcript View](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-2017---Transcript-View). This new visualization has been very well received and users are now requesting enhancements. Specifically, users want to be able to define their own subgroups such as patients with a certain mutation vs patients without this mutation. They also want to see protein domain annotations on the transcripts.
+
+### Goal
+1) Allow users to define their own subgroups. This will most likely require integration with the Visual Spreadsheet and our [filter capability](http://xena.ucsc.edu/highlighting-samples/). 
+2) Display protein domain annotations. This will require loading the data, most likely from [Uniprot](http://www.uniprot.org/) into our Xena Hub and then developing an API to call this data and display it.
+
+### Difficulty: Difficult
+### Required Skills: Javascript, React.js, Rx.js, H2 database
+### Mentors: Angela Brooks, Brian Craft
+
+***
+## BRCAness View
+### Background
+We have been developing [a new visualization to help clinicians determine what is high BRCAness](http://xena.ucsc.edu/brcaness/). Here is some education about [BRCAness](https://docs.google.com/presentation/d/1BpdvbpvJ3hmHeUyoD5id_fVgK1Up7olbk9hffQh7iDg) and some education about our [visualization](https://docs.google.com/presentation/d/1tY-V9ATz3naI1JS1epappOCHJO-zOwAkH2zTf8v0_jQ).
+
+### Goal
+Implement this visualization as a new view.
+
+### Difficulty: Difficult
+### Required Skills: Javascript, React.js, Rx.js
+### Mentors: Jing Zhu, Hannah Allegakoen, Brian Craft, Mary Goldman
+
+***
+## Implement more extensive Google Analytics coverage 
+### Background
+Google Analytics is a great way to track how users move through your application. In particular, we need to determine which features and datasets users typically use to know where to focus our future development efforts and to give more detailed reports to grant agencies.
+
+### Goal
+Implement more extensive Google Analytics coverage, including more functionality and determining which datasets are being viewed. 
+
+### Difficulty: Easy
+### Required Skills: Javascript
+### Mentors: Brian Craft, Mary Goldman
+
+***
+## Write file format converters for common genomics files
+### Background
+Xena users can easily install their own Xena Hub on their laptop and view data from it in the Xena Browser (http://xena.ucsc.edu/private-hubs/). While installing the hub and loading data into it are relatively easy, a barrier for some users is that their data is not formatted in a way that our Hubs recognize. An example of this is that their data is a list of sampleIDs, geneIDs and values, while the Xena format is a matrix with sampleIDs as one axis, geneIDs as the other axis and the values in the matrix. 
+
+Our users typically do not have the computational skills to convert from their format to ours. We need to convert it for them without making them use the command line.
+
+### Goal
+This project will involve:
+1) Researching the output formats of one to three RNAseq callers
+2) Writing a program in Clojure for our Xena Hub to convert this output format into eithera format that the Xena Hub recognizes or directly into the Xena Hub database itself.
+3) Writing a program to detect if the file the user is trying to upload is in one of the formats we convert
+4) Writing a new user flow through the Hub that lets users know what formats we accept and if we are converting a file for them
+
+### Difficulty: Medium
+### Required Skills: Java, JVM, Clojure, H2 database
 ### Mentors: Brian Craft, Mary Goldman
