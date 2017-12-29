@@ -8,3 +8,20 @@ Get familar with the UCSC Xena and it's codebase. Next, develop your project pro
 If you have any questions about any of the ideas, please email us at genome-cancer@soe.ucsc.edu.
 
 # Project ideas
+_[Refactor chart view](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas-2018#Refactor-chart-view) An improvement project_
+
+***
+## Refactor chart view
+### Background
+We have two main visualizations: our primary Visual Spreadsheet and the charts view which draws bar charts, box plots and scatter plots. Users select columns of data in the Visual Spreadsheet, which become options for the x- and y-axis in the chart view.
+
+Currently we use highcharts.js and bootstrap css for our chart view, which does not follow the main architecture of the rest of our site. Maintaining these differences takes time and energy from our team.
+
+### Goal
+Refactor this code to instead use a react-based library and the Material Design CSS. The functionality will remain exactly the same. 
+
+A goal would be to add a violin plot to our current chart. This would likely require the incorporation of another library which would need to be veted. This [github issue](https://github.com/ucscXena/ucsc-xena-client/issues/136) has some leads on libraries.
+
+### Difficulty: Difficult
+### Required Skills: Javascript, React, Rx, Material CSS
+### Mentors: Brian Craft, Mary Goldman
