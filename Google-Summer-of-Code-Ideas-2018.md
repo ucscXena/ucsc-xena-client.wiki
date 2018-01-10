@@ -22,7 +22,7 @@ _[Write file format converters for common genomics files](https://github.com/ucs
 ### Background
 We have two main visualizations: our primary Visual Spreadsheet and the charts view which draws bar charts, [box plots](https://xenabrowser.net/heatmap/?bookmark=3b4dd2fb39fab70324c5cda834abcbba) and [scatter plots](https://xenabrowser.net/heatmap/?bookmark=9103f57b048c31785504fcec5d2e29ae). Users select columns of data in the Visual Spreadsheet, which become options for the x- and y-axis in the chart view.
 
-Currently we use highcharts.js and bootstrap css for our chart view, which does not follow the main architecture of the rest of our site. Maintaining these differences takes time and energy from our team.
+Currently we use highcharts.js and bootstrap css for our chart view, which does not follow the architecture of the rest of our site. Maintaining these differences takes time and energy from our team.
 
 ![](https://drive.google.com/uc?id=1JPZcBZ9o2XSXUEUwcP684Q3XgYj_B0lg)
 
