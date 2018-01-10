@@ -29,7 +29,7 @@ Currently we use highcharts.js and bootstrap css for our chart view, which does 
 ### Goal
 Refactor this code to instead use a react-based library and the Material Design CSS. The functionality will remain exactly the same. 
 
-A goal would be to add a violin plot to our current chart. This would likely require the incorporation of another library which would need to be veted. This [github issue](https://github.com/ucscXena/ucsc-xena-client/issues/136) has some leads on libraries.
+A additional goal, if there is time, would be to add a violin plot to our current chart. This would likely require the incorporation of another library which would need to be veted. This [github issue](https://github.com/ucscXena/ucsc-xena-client/issues/136) has some leads on libraries.
 
 ### Difficulty: Difficult
 ### Required Skills: Javascript, React.js, Rx.js, CSS Material Design
