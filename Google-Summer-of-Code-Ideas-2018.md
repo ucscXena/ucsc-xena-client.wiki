@@ -29,7 +29,7 @@ Currently we use highcharts.js and bootstrap css for our chart view, which does 
 ### Goal
 Refactor this code to instead use a react-based library and the Material Design CSS. The functionality will remain exactly the same. 
 
-A additional goal, if there is time, would be to add a violin plot to our current chart. This would likely require the incorporation of another library which would need to be veted. This [github issue](https://github.com/ucscXena/ucsc-xena-client/issues/136) has some leads on libraries.
+An additional goal, if there is time, would be to add a violin plot to our current chart. This would likely require the incorporation of another library which would need to be veted. This [github issue](https://github.com/ucscXena/ucsc-xena-client/issues/136) has some leads on libraries.
 
 ### Difficulty: Difficult
 ### Required Skills: Javascript, React.js, Rx.js, CSS Material Design
@@ -55,8 +55,10 @@ For GSoC 2017, Akhil Kamath coded the [Transcript View](https://github.com/ucscX
 ### Background
 We have been developing [a new visualization to help clinicians determine what is high BRCAness](http://xena.ucsc.edu/brcaness/). Here is some education about [BRCAness](https://docs.google.com/presentation/d/1BpdvbpvJ3hmHeUyoD5id_fVgK1Up7olbk9hffQh7iDg) and some education about our [visualization](https://docs.google.com/presentation/d/1tY-V9ATz3naI1JS1epappOCHJO-zOwAkH2zTf8v0_jQ).
 
+![](http://xena.ucsc.edu/content/images/2017/11/Presentation1.png)
+
 ### Goal
-Implement this visualization as a new view.
+Implement this visualization as a new view, similar to the Transcript View.
 
 ### Difficulty: Difficult
 ### Required Skills: Javascript, React.js, Rx.js
@@ -65,7 +67,9 @@ Implement this visualization as a new view.
 ***
 ## Implement more extensive Google Analytics coverage 
 ### Background
-Google Analytics is a great way to track how users move through your application. In particular, we need to determine which features and datasets users typically use to know where to focus our future development efforts and to give more detailed reports to grant agencies.
+While we have some general knowledge of how users move through our application, we need some more specifics. In particular, we need to determine which features and datasets users typically use to know where to focus our future development efforts and to give more detailed reports to grant agencies.
+
+![](https://d1avok0lzls2w.cloudfront.net/uploads/blog/5582cdf1d150f8.39876085.jpg)
 
 ### Goal
 Implement more extensive Google Analytics coverage, including more functionality and determining which datasets are being viewed. 
