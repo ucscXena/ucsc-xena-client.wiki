@@ -24,6 +24,8 @@ We have two main visualizations: our primary Visual Spreadsheet and the charts v
 
 Currently we use highcharts.js and bootstrap css for our chart view, which does not follow the main architecture of the rest of our site. Maintaining these differences takes time and energy from our team.
 
+![](https://drive.google.com/uc?id=1JPZcBZ9o2XSXUEUwcP684Q3XgYj_B0lg)
+
 ### Goal
 Refactor this code to instead use a react-based library and the Material Design CSS. The functionality will remain exactly the same. 
 
