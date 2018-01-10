@@ -45,6 +45,7 @@ For GSoC 2017, Akhil Kamath coded the [Transcript View](https://github.com/ucscX
 ### Goal
 1) Allow users to define their own subgroups. This will most likely require integration with the Visual Spreadsheet and our [filter capability](http://xena.ucsc.edu/highlighting-samples/). 
 2) Display protein domain annotations. This will require loading the data, most likely from [Uniprot](http://www.uniprot.org/) into our Xena Hub and then developing an API to call this data and display it.
+3) Calculate statistical significance between two groups for each transcript, display the stats results.
 
 ### Difficulty: Difficult
 ### Required Skills: Javascript, React.js, Rx.js, H2 database
