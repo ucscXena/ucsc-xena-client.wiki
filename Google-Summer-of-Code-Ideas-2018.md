@@ -15,7 +15,7 @@ _[BRCAness View](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer
 
 _[Implement more extensive Google Analytics coverage ](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas-2018#implement-more-extensive-google-analytics-coverage) An improvement project_
 
-_[Web interface to load data into local Xena hub on laptop](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas-2018#web-interface-to-load-data-into-local-Xena-hub-on-laptop) An improvement project_ 
+_[Web interface to load data into local Xena hub on laptop](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas-2018#web-interface-to-load-data-into-local-xena-hub-on-laptop) An improvement project_ 
 
 
 ***
