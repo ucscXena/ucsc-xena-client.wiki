@@ -15,7 +15,8 @@ _[BRCAness View](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer
 
 _[Implement more extensive Google Analytics coverage ](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas-2018#implement-more-extensive-google-analytics-coverage) An improvement project_
 
-_[Write file format converters for common genomics files](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas-2018#write-file-format-converters-for-common-genomics-files) An exploratory project_
+_[Web interface to load data into local Xena hub on laptop](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas-2018#web-interface-to-load-data-into-local-Xena-hub-on-laptop) An improvement project_ 
+
 
 ***
 ## Refactor chart view
@@ -80,19 +81,17 @@ Implement more extensive Google Analytics coverage, including more functionality
 ### Mentors: Brian Craft, Mary Goldman
 
 ***
-## Write file format converters for common genomics files
+## Web interface to load data into local Xena hub on laptop
 ### Background
-Xena users can easily install their own Xena Hub on their laptop and view data from it in the Xena Browser (http://xena.ucsc.edu/private-hubs/). While installing the hub and loading data into it are relatively easy, a barrier for some users is that their data is not formatted in a way that our Hubs recognize. An example of this is that their data is a list of sampleIDs, geneIDs and values, while the Xena format is a matrix with sampleIDs as one axis, geneIDs as the other axis and the values in the matrix. 
-
-Our users typically do not have the computational skills to convert from their format to ours. We need to convert it for them without making them use the command line.
+The way users visualize their own data in Xena is to download a Hub on to their laptop, load their data into the Hub, and then use a web browser pointed at their laptop hub to visualize it. Currently users get a bit confused about loading the data into the Hub on their laptop since they are visualizing using a browser. Additionally we do not have much error handling on loading files.
 
 ### Goal
-This project will involve:
-1) Researching the output formats of one to three RNAseq callers
-2) Writing a program in Clojure for our Xena Hub to convert this output format into eithera format that the Xena Hub recognizes or directly into the Xena Hub database itself.
-3) Writing a program to detect if the file the user is trying to upload is in one of the formats we convert
-4) Writing a new user flow through the Hub that lets users know what formats we accept and if we are converting a file for them
+Move the data loading from the java hub into the browser and add in error handling.
+
+![UCSC Xena Logo](https://genome-cancer.ucsc.edu/download/public/get-xena/battle_slug_300.png)
+
+_Logo on our Hub_
 
 ### Difficulty: Medium
-### Required Skills: Java, JVM, Clojure, H2 database
+### Required Skills: Javascript
 ### Mentors: Brian Craft, Mary Goldman
