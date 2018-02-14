@@ -93,5 +93,5 @@ Move the data loading from the java hub into the browser and add in error handli
 _Logo on our Hub_
 
 ### Difficulty: Difficult
-### Required Skills: Javascript
+### Required Skills: Javascript, React.js, Rx.js,
 ### Mentors: Brian Craft, Mary Goldman
