@@ -146,7 +146,7 @@ Assess GraphQL solutions for clojure, such as Lacinia, and implement the new end
 ### Background
 UCSC Xena Browser is a web application, running in a browser. This limits the functionality of the application, for example, making it harder to perform CPU-intensive analysis, and restricting access to the file system.
 
-The electronjs project has made it possible to build cross-platform desktop applications using web technologies. Adapting UCSC Xena Browser to electron could provide a more powerful, and more secure platform for functional genomic analysis and visualization.
+The [electronjs](https://electronjs.org/) project has made it possible to build cross-platform desktop applications using web technologies. Adapting UCSC Xena Browser to electron could provide a more powerful, and more secure platform for functional genomic analysis and visualization.
 
 ### Goals
 Create an electron version of UCSC Xena Browser. Integrate the build with the UCSC Xena Browser code repository, so the web application and electron application share their core functionality.
