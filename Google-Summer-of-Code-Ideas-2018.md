@@ -135,7 +135,7 @@ Query languages are far more powerful than REST APIs for data-heavy applications
 ### Goals
 Develop a GraphQL endpoint for UCSC Xena Server. Assess the existing Xena queries and data types to develop GraphQL schemas that match the functionality and allow future growth.  Of particular interest is handling restriction (predicates), column-oriented responses, and aggregations.
 
-Assess GraphQL solutions for clojure, such as Lacinia, and implement the new endpoint in our clojure code base.
+Assess GraphQL solutions for clojure, such as [Lacinia](https://github.com/walmartlabs/lacinia), and implement the new endpoint in our clojure code base.
 
 ### Difficulty: Difficult
 ### Required Skills: clojure, JVM, functional programming, basics of query languages
