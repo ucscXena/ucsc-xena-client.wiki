@@ -130,7 +130,7 @@ Extend the Kaplan-Meier view to allow selection of different survival metrics, w
 ***
 ## GraphQL API for Xena server
 ### Background
-Query languages are far more powerful than REST APIs for data-heavy applications. The UCSC Xena Server was designed around a singular query language API, based on SQL. Since then, other projects have driven the development of similar query language API solutions, including Falcor and GraphQL. A lateral move from the UCSC Xena query language to GraphQL would allow easier development, access, and collaboration, by leveraging the large support base of GraphQL.
+Query languages are far more powerful than REST APIs for data-heavy applications. The UCSC Xena Server was designed around a singular query language API, based on SQL. Since then, other projects have driven the development of similar query language API solutions, including Falcor and GraphQL. A lateral move from the [UCSC Xena query language](https://ucscpublic.xenahubs.net/docs/web_api.html) to [GraphQL](http://graphql.org/) would allow easier development, access, and collaboration, by leveraging the large support base of GraphQL.
 
 ### Goals
 Develop a GraphQL endpoint for UCSC Xena Server. Assess the existing Xena queries and data types to develop GraphQL schemas that match the functionality and allow future growth.  Of particular interest is handling restriction (predicates), column-oriented responses, and aggregations.
