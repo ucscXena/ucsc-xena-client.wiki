@@ -109,7 +109,7 @@ _Logo on our Hub_
 ## Kaplan-Meier view enhancements
 ### Background
 
-The Kaplan-Meier view allows the user to compare the survival rates of different groups of patients. This helps identify genomic or phenotypic traits that affect survival.
+The [Kaplan-Meier view](http://xenabrowser.net/heatmap/?bookmark=20ac60405f8dbcfb61ce001bb12094a7) allows the user to compare the survival rates of different groups of patients. This helps identify genomic or phenotypic traits that affect survival.
 
 We currently support viewing a single KM plot at a time, via the column control drop-down. Some users need to view KM plots for a set of genes, probes, or transcripts. It is tedious work to view them one at a time.
 
