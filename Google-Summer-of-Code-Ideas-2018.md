@@ -92,6 +92,6 @@ Move the data loading from the java hub into the browser and add in error handli
 
 _Logo on our Hub_
 
-### Difficulty: Medium
+### Difficulty: Difficult
 ### Required Skills: Javascript
 ### Mentors: Brian Craft, Mary Goldman
