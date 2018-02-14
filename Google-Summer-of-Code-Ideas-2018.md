@@ -18,13 +18,13 @@ _[Implement more extensive Google Analytics coverage ](https://github.com/ucscXe
 
 _[Web interface to load data into local Xena hub on laptop](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas-2018#web-interface-to-load-data-into-local-xena-hub-on-laptop) An improvement project_ 
 
-_[Kaplan-Meier view enhancements](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas-2018#Kaplan-Meier-view-enhancements) An improvement project_
+_[Kaplan-Meier view enhancements](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas-2018#kaplan-meier-view-enhancements) An improvement project_
 
-_[GraphQL API for Xena server](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas-2018#GraphQL-API-for-Xena-server) A new functionality project_
+_[GraphQL API for Xena server](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas-2018#graphql-api-for-xena-server) A new functionality project_
 
-_[Adapt UCSC Xena Browser as an Electron desktop application](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas-2018#Adapt-UCSC-Xena-Browser-as-an-Electron-desktop-application) A new functionality project_
+_[Adapt UCSC Xena Browser as an Electron desktop application](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas-2018#adapt-ucsc-xena-browser-as-an-electron-desktop-application) A new functionality project_
 
-_[Matrix data clustering in spreadsheet view](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas-2018#Matrix-data-clustering-in-spreadsheet-view) A new functionality project_
+_[Matrix data clustering in spreadsheet view](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas-2018#matrix-data-clustering-in-spreadsheet-view) A new functionality project_
 
 
 ***
