@@ -11,11 +11,20 @@ _[Refactor chart view](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-
 
 _[Transcript View enhancement](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas-2018#transcript-view-enhancement) An improvement project_
 
+
 _[BRCAness View](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas-2018#brcaness-view) A new functionality project_
 
 _[Implement more extensive Google Analytics coverage ](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas-2018#implement-more-extensive-google-analytics-coverage) An improvement project_
 
 _[Web interface to load data into local Xena hub on laptop](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas-2018#web-interface-to-load-data-into-local-xena-hub-on-laptop) An improvement project_ 
+
+_[Kaplan-Meier view enhancements](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas-2018#Kaplan-Meier-view-enhancements) An improvement project_
+
+_[GraphQL API for Xena server](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas-2018#GraphQL-API-for-Xena-server) A new functionality project_
+
+_[Adapt UCSC Xena Browser as an Electron desktop application](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas-2018#Adapt-UCSC-Xena-Browser-as-an-Electron-desktop-application) A new functionality project_
+
+_[Matrix data clustering in spreadsheet view](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas-2018#Matrix-data-clustering-in-spreadsheet-view) A new functionality project_
 
 
 ***
@@ -95,3 +104,74 @@ _Logo on our Hub_
 ### Difficulty: Difficult
 ### Required Skills: Javascript, React.js, Rx.js,
 ### Mentors: Brian Craft, Mary Goldman
+
+***
+## Kaplan-Meier view enhancements
+### Background
+
+The Kaplan-Meier view allows the user to compare the survival rates of different groups of patients. This helps identify genomic or phenotypic traits that affect survival.
+
+We currently support viewing a single KM plot at a time, via the column control drop-down. Some users need to view KM plots for a set of genes, probes, or transcripts. It is tedious work to view them one at a time.
+
+Additionally, there are several different measures of survival.  We currently show overall survival, but the user may instead need recurrence-free survival, progression-free survival, etc.. 
+
+### Goals
+
+Extend the Kaplan-Meier view to support generating multiple plots at once. Multiple plots will be available when the user creates a column with a gene set, or a gene with multiple probes or transcripts. Whether the plots might be arranged in a grid, or placed on several pages, with "forward" and "back" controls, will depend on user testing.
+
+The view should also support PDF download with the plots arranged on multiple pages.
+
+Extend the Kaplan-Meier view to allow selection of different survival metrics, when they are available.
+
+### Difficulty: Moderate
+### Required Skills: Javascript, React.js, Redux, CSS Material Design
+### Mentors: Brian Craft, Mary Goldman
+
+***
+## GraphQL API for Xena server
+### Background
+Query languages are far more powerful than REST APIs for data-heavy applications. The UCSC Xena Server was designed around a singular query language API, based on SQL. Since then, other projects have driven the development of similar query language API solutions, including Falcor and GraphQL. A lateral move from the UCSC Xena query language to GraphQL would allow easier development, access, and collaboration, by leveraging the large support base of GraphQL.
+
+### Goals
+Develop a GraphQL endpoint for UCSC Xena Server. Assess the existing Xena queries and data types to develop GraphQL schemas that match the functionality and allow future growth.  Of particular interest is handling restriction (predicates), column-oriented responses, and aggregations.
+
+Assess GraphQL solutions for clojure, such as Lacinia, and implement the new endpoint in our clojure code base.
+
+### Difficulty: Difficult
+### Required Skills: clojure, JVM, functional programming, basics of query languages
+### Mentors: Brian Craft, Mary Goldman
+
+***
+## Adapt UCSC Xena Browser as an Electron desktop application
+### Background
+UCSC Xena Browser is a web application, running in a browser. This limits the functionality of the application, for example, making it harder to perform CPU-intensive analysis, and restricting access to the file system.
+
+The electronjs project has made it possible to build cross-platform desktop applications using web technologies. Adapting UCSC Xena Browser to electron could provide a more powerful, and more secure platform for functional genomic analysis and visualization.
+
+### Goals
+Create an electron version of UCSC Xena Browser. Integrate the build with the UCSC Xena Browser code repository, so the web application and electron application share their core functionality.
+
+### Difficulty: Difficult
+### Required Skills: javascript, reactjs, redux, node
+### Mentors: Brian Craft, Mary Goldman
+
+***
+## Matrix data clustering in spreadsheet view
+### Background
+UCSC Xena supports viewing gene expression for sets of genes in a single column. This is useful for understanding the effects of disease on a cell signaling pathway.
+
+Gene set columns are sorted by the expression of the left-most gene, sub-sorted by the next-left-most gene, and so-forth. This can help identify correlations, but is limited.
+
+Hierarchical clustering could provide more insights, by grouping genes and samples by similarity.
+
+### Goals
+Implement a "hierarchical clustering" sort option for matrix-oriented data (gene sets, probe sets, and probes or transcripts within a gene). This option will compute clustering over both dimensions (samples and genes), sort samples by the result (sorting order of the column is determined by the clustering result, currently, the sort order is the value of the leftmost sub-column), and re-order the gene list.
+
+All the computation will be done in the client. The clustering algorithm could be a clean implementation, or from an existing javascript library, if the dependencies are not onerous. In either case it must be well-tested, and performant. Familiarity with chrome devtools profiler will be helpful.
+
+The UI should convey to the user that the gene list is being re-ordered, which is not the case for our current sort options.
+
+### Difficulty: Moderate
+### Required Skills: javascript, reactjs, redux, algebra, performance analysis
+### Mentors: Brian Craft, Mary Goldman
+
