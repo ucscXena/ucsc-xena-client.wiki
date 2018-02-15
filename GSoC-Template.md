@@ -1,7 +1,8 @@
 # &lt;Your Proposal Title&gt;
 ## Project Proposal
 * A high-level description of what you plan to work on
-* Specific details, key aspects and anticipated challenges.
+* Specific details, key aspects and anticipated challenges
+* Tell us what, if any, research into this project you have done
 * Break the project down into smaller tasks, and **include an implementation plan and timeline**.
 
 ## Personal Background
@@ -17,4 +18,5 @@
 ## Your Availability
 * Do you have any school-related activities scheduled during the coding period?
 * Do you have a full- or part-time job or internship planned for this summer?
+* Any other plans during the coding period that might impact what hours or days you can work?
 * How many hours per week do you have for a summer project?
