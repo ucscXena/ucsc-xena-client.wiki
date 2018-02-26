@@ -64,12 +64,12 @@ For GSoC 2017, Akhil Kamath coded the [Transcript View](https://github.com/ucscX
 ***
 ## BRCAness View
 ### Background
-We have been developing [a new visualization to help clinicians determine what is high BRCAness](http://xena.ucsc.edu/brcaness/). Here is some education about [BRCAness](https://docs.google.com/presentation/d/1BpdvbpvJ3hmHeUyoD5id_fVgK1Up7olbk9hffQh7iDg) and some education about our [visualization](https://docs.google.com/presentation/d/1tY-V9ATz3naI1JS1epappOCHJO-zOwAkH2zTf8v0_jQ).
+We have been developing [a new visualization to help clinicians determine what is high BRCAness](http://xena.ucsc.edu/brcaness/). Here is some education about [BRCAness](https://docs.google.com/presentation/d/1BpdvbpvJ3hmHeUyoD5id_fVgK1Up7olbk9hffQh7iDg) and some education about our [visualization](https://docs.google.com/presentation/d/1vZau6zuah369vPt8fiUOV0Q3VOXZS9iaJ1t0K0vXKDk/edit).
 
 ![](http://xena.ucsc.edu/content/images/2017/11/Presentation1.png)
 
 ### Goal
-Implement this visualization as a new view, similar to the Transcript View.
+Implement this visualization as a new view, similar to the Transcript View. [Mock ups](https://docs.google.com/presentation/d/1HmQx1ILa_aWy3yL7zudeAp7VezuQqnec6lipKncOzPY)
 
 ### Difficulty: Difficult
 ### Required Skills: Javascript, React.js, Rx.js
