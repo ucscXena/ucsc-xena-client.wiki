@@ -115,6 +115,8 @@ We currently support viewing a single KM plot at a time, via the column control 
 
 Additionally, there are several different measures of survival.  We currently show overall survival, but the user may instead need recurrence-free survival, progression-free survival, etc.. 
 
+At last, showing CIs (confident intervals) for the KM lines, such as in https://i.stack.imgur.com/RyDau.png .
+
 ### Goals
 
 Extend the Kaplan-Meier view to support generating multiple plots at once. Multiple plots will be available when the user creates a column with a gene set, or a gene with multiple probes or transcripts. Whether the plots might be arranged in a grid, or placed on several pages, with "forward" and "back" controls, will depend on user testing.
