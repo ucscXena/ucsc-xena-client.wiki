@@ -1,7 +1,10 @@
-# Google Summer of Code 2018
-[Project Ideas](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas-2018)
+# Google Summer of Code 2019
+[Project Ideas](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas-2019)
 
 [Project Template](https://github.com/ucscXena/ucsc-xena-client/wiki/GSoC-Template)
+
+# Google Summer of Code 2018
+[Project Ideas](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas-2018)
 
 [Xena web loader](https://github.com/ucscXena/ucsc-xena-client/wiki/Xena-web-loader)
 
@@ -9,6 +12,3 @@
 [Project Ideas](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas-2017)
 
 [Transcript View](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-2017---Transcript-View)
-
-# Other
-[Ideas and problems to investigate](https://github.com/ucscXena/ucsc-xena-client/wiki/Ideas-to-pursue-and-Problems-to-investigate)
