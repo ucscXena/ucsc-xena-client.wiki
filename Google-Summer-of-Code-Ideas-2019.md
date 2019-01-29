@@ -7,11 +7,11 @@ Get familar with the UCSC Xena and it's codebase. Next, either develop your proj
 If you have any questions about any of the ideas, please join our [Google Group](https://groups.google.com/forum/#!forum/xena-google-summer-of-code) or send us a [private email](mailto:genome-cancer@soe.ucsc.edu).
 
 # Project ideas
-_[Refactor chart view](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas-2018#refactor-chart-view) An improvement project_
+_[Refactor chart view](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas-2019#refactor-chart-view) An improvement project_
 
-_[Implement more extensive Google Analytics coverage ](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas-2018#implement-more-extensive-google-analytics-coverage) An improvement project_
+_[Implement more extensive Google Analytics coverage ](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas-2019#implement-more-extensive-google-analytics-coverage) An improvement project_
 
-_Update GDC data ingestion pipeline and run_
+_[Update GDC data ingestion pipeline and run](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas-2019#Update-GDC-data-ingestion-pipeline-and-run) An improvement project_
 
 _Modify Xena Hub to be able to accept Microsoft Excel Files_
 
@@ -64,3 +64,24 @@ Implement more extensive Google Analytics coverage, including more functionality
 ### Mentors: Brian Craft, Mary Goldman
 
 ***
+## Update GDC data ingestion pipeline and run
+### Background
+The NCI's Genomic Data Commons (GDC) provides the cancer research community with a unified data repository that enables data sharing across cancer genomic studies in support of precision medicine. The GDC supports several cancer genome programs at the NCI Center for Cancer Genomics (CCG), including The Cancer Genome Atlas (TCGA) and Therapeutically Applicable Research to Generate Effective Treatments (TARGET). The GDC obtains validated datasets from NCI programs in which the strategies for tissue collection couples quantity with high quality. The GDC encourages data sharing in support of precision medicine. Tools are provided to guide data submissions by researchers and institutions.
+
+While we already visualize all the public data in the GDC, it is from approximately a year ago and their APIs have changed. We need to update our pipeline to accommodate these changes.
+
+### Goal
+Update our pipeline to download the data from the GDC and transform it so that it can be loaded into Xena. 
+
+![gdc logo](https://pbs.twimg.com/media/CkSy-PYWkAA_J4E.jpg)
+
+### Pointers
+GDC data: https://gdc-portal.nci.nih.gov/search/s?facetTab=cases
+
+GDC API: https://gdc.cancer.gov/developers/gdc-application-programming-interface-api
+
+Our current GDC pipeline: XXX
+
+### Difficulty: Easy
+### Required Skills: Python
+### Mentors: Jing Zhu
