@@ -13,7 +13,7 @@ _[Implement more extensive Google Analytics coverage ](https://github.com/ucscXe
 
 _[Update GDC data ingestion pipeline and run](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas-2019#Update-GDC-data-ingestion-pipeline-and-run) An improvement project_
 
-_[Modify Xena Hub to be able to accept Microsoft Excel Files](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas-2019#Modify-Xena-Hub-to-be-able-to-accept-Microsoft-Excel-Files_
+_[Modify Xena Hub to be able to accept Microsoft Excel Files](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas-2019#Modify-Xena-Hub-to-be-able-to-accept-Microsoft-Excel-Files) An improvement project_
 
 ***
 ## Refactor chart view
