@@ -13,7 +13,7 @@ _[Implement more extensive Google Analytics coverage ](https://github.com/ucscXe
 
 _[Update GDC data ingestion pipeline and run](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas-2019#Update-GDC-data-ingestion-pipeline-and-run) An improvement project_
 
-_Modify Xena Hub to be able to accept Microsoft Excel Files_
+_[Modify Xena Hub to be able to accept Microsoft Excel Files](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas-2019#Modify-Xena-Hub-to-be-able-to-accept-Microsoft-Excel-Files_
 
 ***
 ## Refactor chart view
@@ -71,16 +71,18 @@ Our current GDC pipeline: XXX
 ### Mentors: Jing Zhu
 
 ***
-## Web interface to load data into local Xena hub on laptop
+## Modify Xena Hub to be able to accept Microsoft Excel Files
 ### Background
 The way users visualize their own data in Xena is to download a Hub on to their laptop, load their data into the Hub, and then use a web browser pointed at their laptop hub to visualize it. Currently users must upload a .tsv (tab-delimited) file, but they typically have a Microsoft Excel file (.xls or .xlsx). Many users do not know how to convert their Excel file to tab-delimited.
-
-### Goal
-Support users loading their Microsoft Excel file.
 
 ![UCSC Xena Logo](https://genome-cancer.ucsc.edu/download/public/get-xena/battle_slug_300.png)
 
 _Logo on our Hub_
+
+### Goal
+Support users loading their Microsoft Excel file.
+
+An additional goal, if there is time, would be to support the loading of files from [GEO](https://www.ncbi.nlm.nih.gov/sites/GDSbrowser/), a popular database for microarray data.
 
 ### Difficulty: Medium
 ### Required Skills: Clojure, Java
