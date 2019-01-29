@@ -25,29 +25,13 @@ Currently we use highcharts.js and bootstrap css for our chart view, which does 
 ![](https://drive.google.com/uc?id=1JPZcBZ9o2XSXUEUwcP684Q3XgYj_B0lg)
 
 ### Goal
-Refactor this code to instead use a react-based library and the Material Design CSS. The functionality will remain exactly the same. 
+Refactor this code to instead use a react-based library and the Material Design CSS. The functionality will remain exactly the same. Students will need to evaluate possible libraries to determine which we should use.
 
 An additional goal, if there is time, would be to add a violin plot to our current chart. This would likely require the incorporation of another library which would need to be veted. This [github issue](https://github.com/ucscXena/ucsc-xena-client/issues/136) has some leads on libraries.
 
 ### Difficulty: Difficult
 ### Required Skills: Javascript, React.js, Rx.js, CSS Material Design
 ### Mentors: Brian Craft, Mary Goldman
-
-***
-## Transcript View enhancement
-### Background
-For GSoC 2017, Akhil Kamath coded the [Transcript View](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-2017---Transcript-View). This new visualization has been very well received and users are now requesting enhancements. Specifically, users want to be able to define their own subgroups such as patients with a certain mutation vs patients without this mutation. They also want to see protein domain annotations on the transcripts.
-
-![](https://drive.google.com/uc?id=1K7u7A1fiC9NDLdIAXzR7jvZfezLM2-QY)
-
-### Goal
-1) Allow users to define their own subgroups. This will most likely require integration with the Visual Spreadsheet and our [filter capability](http://xena.ucsc.edu/highlighting-samples/). 
-2) Display protein domain annotations. This will require loading the data, most likely from [Uniprot](http://www.uniprot.org/) into our Xena Hub and then developing an API to call this data and display it.
-3) Calculate statistical significance between two groups for each transcript, display the stats results.
-
-### Difficulty: Difficult
-### Required Skills: Javascript, React.js, Rx.js, H2 database
-### Mentors: Angela Brooks, Brian Craft
 
 ***
 ## Implement more extensive Google Analytics coverage 
@@ -85,3 +69,19 @@ Our current GDC pipeline: XXX
 ### Difficulty: Easy
 ### Required Skills: Python
 ### Mentors: Jing Zhu
+
+***
+## Web interface to load data into local Xena hub on laptop
+### Background
+The way users visualize their own data in Xena is to download a Hub on to their laptop, load their data into the Hub, and then use a web browser pointed at their laptop hub to visualize it. Currently users must upload a .tsv (tab-delimited) file, but they typically have a Microsoft Excel file (.xls or .xlsx). Many users do not know how to convert their Excel file to tab-delimited.
+
+### Goal
+Support users loading their Microsoft Excel file.
+
+![UCSC Xena Logo](https://genome-cancer.ucsc.edu/download/public/get-xena/battle_slug_300.png)
+
+_Logo on our Hub_
+
+### Difficulty: Medium
+### Required Skills: Clojure, Java
+### Mentors: Brian Craft, Mary Goldman
