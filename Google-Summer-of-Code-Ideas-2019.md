@@ -64,7 +64,7 @@ GDC data: https://gdc-portal.nci.nih.gov/search/s?facetTab=cases
 
 GDC API: https://gdc.cancer.gov/developers/gdc-application-programming-interface-api
 
-Our current GDC pipeline: XXX
+Our current GDC pipeline: https://github.com/yunhailuo/xena-GDC-ETL
 
 ### Difficulty: Easy
 ### Required Skills: Python
