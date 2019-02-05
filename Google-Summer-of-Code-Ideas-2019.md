@@ -2,7 +2,9 @@
 Google Summer of Code is a summer program that offers students stipends to develop software for open source projects.
 
 # How to apply
-Get familar with the UCSC Xena and it's codebase. Next, either develop your project proposal based on one of the ideas or come up with your own. If you are a prospective student interested in doing your Google Summer of Code (GSoC) project with us, please contact us as soon as possible. We will do our best to assist and guide you in the formulation of your GSoC project proposal.
+Get familar with the UCSC Xena and it's codebase. Next, take on some [help wanted issues]() and submit a pull request. This will help us see how we might work with you during the summer. 
+
+Finally, either develop your project proposal based on one of the ideas or come up with your own. If you are a prospective student interested in doing your Google Summer of Code (GSoC) project with us, please contact us as soon as possible. We will do our best to assist and guide you in the formulation of your GSoC project proposal.
 
 If you have any questions about any of the ideas, please join our [Google Group](https://groups.google.com/forum/#!forum/xena-google-summer-of-code) or send us a [private email](mailto:genome-cancer@soe.ucsc.edu).
 
@@ -25,7 +27,7 @@ Currently we use highcharts.js and bootstrap css for our chart view, which does 
 ![](https://drive.google.com/uc?id=1JPZcBZ9o2XSXUEUwcP684Q3XgYj_B0lg)
 
 ### Goal
-Refactor this code to instead use a react-based library and the Material Design CSS. The functionality will remain exactly the same. Students will need to evaluate possible libraries to determine which we should use.
+Refactor this code to instead use a react-based library and the Material Design CSS. The functionality will remain exactly the same. Students will need to evaluate possible libraries to determine which we should use. This will include determining what are the requirements for a library.
 
 An additional goal, if there is time, would be to add a violin plot to our current chart. This would likely require the incorporation of another library which would need to be veted. This [github issue](https://github.com/ucscXena/ucsc-xena-client/issues/136) has some leads on libraries.
 
@@ -68,7 +70,7 @@ Our current GDC pipeline: https://github.com/yunhailuo/xena-GDC-ETL
 
 ### Difficulty: Easy
 ### Required Skills: Python
-### Mentors: Jing Zhu
+### Mentors: Jing Zhu, Mary Goldman
 
 ***
 ## Modify Xena Hub to be able to accept Microsoft Excel Files
@@ -86,4 +88,4 @@ An additional goal, if there is time, would be to support the loading of files f
 
 ### Difficulty: Medium
 ### Required Skills: Clojure, Java
-### Mentors: Brian Craft, Mary Goldman
+### Mentors: Brian Craft, Mary Goldman, Jing Zhu, Holly Beale
