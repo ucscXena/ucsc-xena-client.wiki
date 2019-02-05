@@ -31,6 +31,8 @@ Refactor this code to instead use a react-based library. The functionality will 
 
 An additional goal, if there is time, would be to add a violin plot to our current chart. This would likely require the incorporation of another library which would need to be veted. This [github issue](https://github.com/ucscXena/ucsc-xena-client/issues/136) has some leads on libraries.
 
+Would also ideally add this feature as well: https://github.com/ucscXena/ucsc-xena-client/issues/163
+
 ### Difficulty: Difficult
 ### Required Skills: Javascript, React.js, Rx.js, some knowledge of basic statistics including t-test, ANOVA, Wilcox, Spearman, and Pearsons
 ### Mentors: Brian Craft, Mary Goldman
