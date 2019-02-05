@@ -9,13 +9,13 @@ Finally, either develop your project proposal based on one of the ideas or come 
 If you have any questions about any of the ideas, please join our [Google Group](https://groups.google.com/forum/#!forum/xena-google-summer-of-code) or send us a [private email](mailto:genome-cancer@soe.ucsc.edu).
 
 # Project ideas
-_[Refactor chart view](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas-2019#refactor-chart-view) An improvement project_
+_[Refactor chart view](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas-2019#refactor-chart-view) Risky/Exploratory_
 
-_[Implement more extensive Google Analytics coverage ](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas-2019#implement-more-extensive-google-analytics-coverage) An improvement project_
+_[Implement more extensive Google Analytics coverage ](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas-2019#implement-more-extensive-google-analytics-coverage) Low-hanging fruit_
 
-_[Update GDC data ingestion pipeline and run](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas-2019#Update-GDC-data-ingestion-pipeline-and-run) An improvement project_
+_[Update GDC data ingestion pipeline and run](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas-2019#Update-GDC-data-ingestion-pipeline-and-run) Infrastructure/Automation_
 
-_[Modify Xena Hub to be able to accept Microsoft Excel Files](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas-2019#Modify-Xena-Hub-to-be-able-to-accept-Microsoft-Excel-Files) An improvement project_
+_[Modify Xena Hub to be able to accept Microsoft Excel Files](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas-2019#Modify-Xena-Hub-to-be-able-to-accept-Microsoft-Excel-Files) Core development_
 
 ***
 ## Refactor chart view
@@ -68,7 +68,7 @@ GDC API: https://gdc.cancer.gov/developers/gdc-application-programming-interface
 
 Our current GDC pipeline: https://github.com/yunhailuo/xena-GDC-ETL
 
-### Difficulty: Easy
+### Difficulty: Medium
 ### Required Skills: Python
 ### Mentors: Jing Zhu, Mary Goldman
 
