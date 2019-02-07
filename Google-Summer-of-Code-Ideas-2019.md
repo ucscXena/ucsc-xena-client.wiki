@@ -18,6 +18,9 @@ _[Update GDC data ingestion pipeline and run](https://github.com/ucscXena/ucsc-x
 _[Modify Xena Hub to be able to accept Microsoft Excel Files](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas-2019#Modify-Xena-Hub-to-be-able-to-accept-Microsoft-Excel-Files) Core development_
 
 _[Enhance Xena Hub directly uses h5 single-cell RNAseq datafile](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas-2019#xena-hub-directly-uses-h5-single-cell-rnaseq-datafile) Core development_
+
+_[Change how Xena Hub stores metadata for phenotypic dataset](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas-2019#refactor-the-way-xena-hub-stores-metadata-for-phenotypic-data) Core development
+
 ***
 ## Refactor chart view
 ### Background
@@ -107,7 +110,7 @@ Enhance Xena Hub to directly use .h5 single-cell RNA-seq data file: support Xena
 
 
 ***
-## Refactor the way Xena Hub stores metadata for phenotypic data 
+## Refactor the way Xena Hub stores metadata for phenotypic dataset 
 
 ### Goal
 Change the way Xena Hub stores metadata for phenotypic data from a strict database schema method to store them in a blob of .json format text. We also anticipate changes are needed on the Xena Browser side as well to query the metadata.
