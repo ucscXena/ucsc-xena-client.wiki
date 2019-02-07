@@ -9,7 +9,7 @@ Finally, either develop your project proposal based on one of the ideas or come 
 If you have any questions about any of the ideas, please join our [Google Group](https://groups.google.com/forum/#!forum/xena-google-summer-of-code) or send us a [private email](mailto:genome-cancer@soe.ucsc.edu).
 
 # Project ideas
-_[Refactor chart view](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas-2019#refactor-chart-view) Refactor/Large amount of functionalities_
+_[Refactor chart view](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas-2019#refactor-chart-view) Refactor large number of functionalities_
 
 _[Implement more extensive Google Analytics coverage ](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas-2019#implement-more-extensive-google-analytics-coverage) Low-hanging fruit_
 
