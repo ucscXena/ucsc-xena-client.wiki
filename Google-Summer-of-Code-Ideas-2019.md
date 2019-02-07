@@ -19,7 +19,7 @@ _[Modify Xena Hub to be able to accept Microsoft Excel Files](https://github.com
 
 _[Enhance Xena Hub directly uses h5 single-cell RNAseq datafile](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas-2019#xena-hub-directly-uses-h5-single-cell-rnaseq-datafile) Core development_
 
-_[Change how Xena Hub stores metadata for phenotypic dataset](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas-2019#refactor-the-way-xena-hub-stores-metadata-for-phenotypic-data) Core development
+_[Change how Xena Hub stores metadata for phenotypic dataset](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas-2019#refactor-the-way-xena-hub-stores-metadata-for-phenotypic-data) Core development_
 
 ***
 ## Refactor chart view
