@@ -17,7 +17,7 @@ _[Update GDC data ingestion pipeline and run](https://github.com/ucscXena/ucsc-x
 
 _[Modify Xena Hub to be able to accept Microsoft Excel Files](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas-2019#Modify-Xena-Hub-to-be-able-to-accept-Microsoft-Excel-Files) Core development_
 
-_[Enhance Xena Hub directly uses h5 single-cell RNAseq datafile](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas-2019#xena-hub-directly-uses-h5-single-cell-rnaseq-datafile) Core development_
+_[Enhance Xena Hub to directly use h5 single-cell RNAseq datafile](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas-2019#xena-hub-directly-uses-h5-single-cell-rnaseq-datafile) Core development_
 
 _[Change how Xena Hub stores metadata for phenotypic dataset](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas-2019#refactor-the-way-xena-hub-stores-metadata-for-phenotypic-dataset) Core development_
 
