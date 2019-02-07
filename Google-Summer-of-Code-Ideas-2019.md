@@ -106,3 +106,13 @@ Enhance Xena Hub to directly use .h5 single-cell RNA-seq data file: support Xena
 ### Mentors: Brian Craft, Jing Zhu
 
 
+***
+## Refactor the way Xena Hub stores metadata for phenotypic data 
+
+### Goal
+Change the way Xena Hub stores metadata for phenotypic data from a strict database schema method to store them in a blob of .json format text. We also anticipate changes are needed on the Xena Browser side as well to query the metadata.
+
+### Difficulty: Difficult
+### Required Skills: Clojure, Java, Javascript
+### Mentors: Brian Craft, Jing Zhu
+
