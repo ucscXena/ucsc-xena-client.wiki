@@ -119,3 +119,15 @@ Change the way Xena Hub stores metadata for phenotypic data from a strict databa
 ### Required Skills: Clojure, Java, Javascript
 ### Mentors: Brian Craft, Jing Zhu
 
+***
+## Perform genome-wide analysis on Xena
+
+### Background
+Currently Xena KM and Chart analysis is popular, but users can only run these analysis one column at a time. Users have asked for functionality to run the same analysis, but on a genome-wide scale, or for all the lncRNA genes. Develop genome-wide analysis functionality for Xena. Possible approaches to explore are: run the analysis in Xena Browser, or run it using local Xena Hub or cloud resource and communicates results back to users through Xena Browser. Genomics data is stored in public Xena Hubs. User interface is on Xena Browser. 
+
+### Goal
+Run genome-wide analysis on Xena
+
+### Difficulty: Difficult, Risky
+### Required Skills: Clojure, Java, Javascript
+### Mentors: Jing Zhu
