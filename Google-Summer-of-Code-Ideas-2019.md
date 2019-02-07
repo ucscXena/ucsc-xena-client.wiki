@@ -21,6 +21,8 @@ _[Enhance Xena Hub directly uses h5 single-cell RNAseq datafile](https://github.
 
 _[Change how Xena Hub stores metadata for phenotypic dataset](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas-2019#refactor-the-way-xena-hub-stores-metadata-for-phenotypic-dataset) Core development_
 
+_[Perform genome-wide analysis on Xena](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas-2019#perform-genome-wide-analysis-on-xena) Core development_
+
 ***
 ## Refactor chart view
 ### Background
@@ -129,5 +131,5 @@ Currently Xena KM and Chart analysis is popular, but users can only run these an
 Run genome-wide analysis on Xena
 
 ### Difficulty: Difficult, Risky
-### Required Skills: Clojure, Java, Javascript
+### Required Skills: Clojure, Java, Javascript, very strong independent research skill, highly resourceful
 ### Mentors: Jing Zhu
