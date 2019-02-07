@@ -91,3 +91,17 @@ An additional goal, if there is time, would be to support the loading of files f
 ### Difficulty: Medium
 ### Required Skills: Clojure, Java
 ### Mentors: Brian Craft, Mary Goldman, Jing Zhu, Holly Beale
+
+***
+## Xena Hub directly uses h5 single-cell RNAseq datafile
+### Background
+Very large single cell RNAseq data file generated using 10x genomics platform (such as the 1.3 million cell dataset) is in h5 format.  Currently, we coverts .h5 files to txt format offline, essentially convert the sparse data into a much larger dense matrix data, then load the dense matrix data into xena hub.  .h5 files are already indexed, much smaller in size. The converted dense matrix data is much bigger and the wrangling process takes time.  Xena hub is implemented using Clojure, and Xena Browser is javascript.
+
+### Goal
+Enhance Xena Hub to directly use .h5 single-cell RNA-seq data file: support Xena hubs query using h5 files directly. We also anticipate some small changes on the Xena Browser side as well.
+
+### Difficulty: Difficult
+### Required Skills: Clojure, Java, Javascript
+### Mentors: Brian Craft, Jing Zhu
+
+
