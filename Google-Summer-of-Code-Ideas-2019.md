@@ -101,10 +101,15 @@ An additional goal, if there is time, would be to support the loading of files f
 ***
 ## Xena Hub directly uses h5 single-cell RNAseq datafile
 ### Background
-Very large single cell RNAseq data file generated using 10x genomics platform (such as the 1.3 million cell dataset) is in h5 format.  Currently, we coverts .h5 files to txt format offline, essentially convert the sparse data into a much larger dense matrix data, then load the dense matrix data into xena hub.  .h5 files are already indexed, much smaller in size. The converted dense matrix data is much bigger and the wrangling process takes time.  Xena hub is implemented using Clojure, and Xena Browser is javascript.
+Very large single cell RNAseq data file generated using 10x genomics platform (such as the 1.3 million cell dataset) is in h5 (HDF5) format.  Currently, we coverts .h5 files to txt format offline, essentially convert the sparse data into a much larger dense matrix data, then load the dense matrix data into xena hub.  .h5 files are already indexed, much smaller in size. The converted dense matrix data is much bigger and the wrangling process takes time.  Xena hub is implemented using Clojure, and Xena Browser is javascript.
+
+HDF5 Feature Barcode Matrix Format
+https://support.10xgenomics.com/single-cell-gene-expression/software/pipelines/latest/advanced/h5_matrices
 
 ### Goal
-Enhance Xena Hub to directly use .h5 single-cell RNA-seq data file: support Xena hubs query using h5 files directly. We also anticipate some small changes on the Xena Browser side as well.
+Enhance Xena Hub to directly use .h5 single-cell RNA-seq data file: support Xena hubs query using h5 files directly. We also anticipate some small changes on the Xena Browser side as well. 
+
+10x genomics produced .h5 file needs to be transposed first before use for our purpose. We have some of the transposed files made already.
 
 ### Difficulty: Difficult
 ### Required Skills: Clojure, Java, Javascript
