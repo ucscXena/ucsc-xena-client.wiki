@@ -149,7 +149,7 @@ We have been developing [a new visualization to help clinicians determine what i
 ![](http://xena.ucsc.edu/content/images/2017/11/Presentation1.png)
 
 ### Goal
-Implement this visualization as a new view. [Mock ups](https://docs.google.com/presentation/d/1HmQx1ILa_aWy3yL7zudeAp7VezuQqnec6lipKncOzPY)
+Implement this visualization as a new visualization [Mock ups](https://docs.google.com/presentation/d/1HmQx1ILa_aWy3yL7zudeAp7VezuQqnec6lipKncOzPY).
 The double density or histogram calculation is similar to the [Transcript View](https://github.com/ucscXena/ucsc-xena-client/tree/master/js/transcript_views)
 
 ### Difficulty: Medium
