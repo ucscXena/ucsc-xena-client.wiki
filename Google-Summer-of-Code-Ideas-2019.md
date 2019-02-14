@@ -151,7 +151,7 @@ We have been developing [a new visualization to help clinicians determine what i
 ### Goal
 Implement this visualization as a new view, similar to the Transcript View. [Mock ups](https://docs.google.com/presentation/d/1HmQx1ILa_aWy3yL7zudeAp7VezuQqnec6lipKncOzPY)
 
-### Difficulty: Difficult
+### Difficulty: Medium
 ### Required Skills: Javascript, React.js, Rx.js
 ### Mentors: Hannah Allegakoen, Brian Craft, Mary Goldman
 
