@@ -144,7 +144,7 @@ Run genome-wide analysis on Xena
 ***
 ## BRCAness View
 ### Background
-We have been developing [a new visualization to help clinicians determine what is high BRCAness](). Here is some education about [BRCAness](https://docs.google.com/presentation/d/1BpdvbpvJ3hmHeUyoD5id_fVgK1Up7olbk9hffQh7iDg) and some education about our [visualization](https://docs.google.com/presentation/d/1vZau6zuah369vPt8fiUOV0Q3VOXZS9iaJ1t0K0vXKDk/edit).
+We have been developing [a new visualization to help clinicians determine what is high BRCAness](https://github.com/ucscXena/ucsc-xena-client/wiki/BRCAness_Visualization.pdf). Here is some education about [BRCAness](https://docs.google.com/presentation/d/1BpdvbpvJ3hmHeUyoD5id_fVgK1Up7olbk9hffQh7iDg) and some education about our [visualization](https://docs.google.com/presentation/d/1vZau6zuah369vPt8fiUOV0Q3VOXZS9iaJ1t0K0vXKDk/edit).
 
 ![](http://xena.ucsc.edu/content/images/2017/11/Presentation1.png)
 
