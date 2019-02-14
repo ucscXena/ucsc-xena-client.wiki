@@ -23,6 +23,8 @@ _[Change how Xena Hub stores metadata for phenotypic dataset](https://github.com
 
 _[Perform genome-wide analysis on Xena](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas-2019#perform-genome-wide-analysis-on-xena) Core development_
 
+_[Develop BRCAness View](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas-2019#brcaness-view)New functionality_
+
 ***
 ## Refactor chart view
 ### Background
