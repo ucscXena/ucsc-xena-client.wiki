@@ -21,12 +21,12 @@ There are new types of data on GDC that is missing on Xena. New code are needed 
 * GISTIC - Copy Number Score
 * DNAcopy
 
-The current TCGA phenotype data on Xena has two sources: API and xml. We would like to only include data from the API path.
+
 
 ## Current GDC data on Xena
-https://gdc.xenahubs.net
-Some of the GDC API used might be out of date. We have not investigate this. 
+You can see the current xena GDC data at https://gdc.xenahubs.net.  Some of the GDC API used might be out of date. We have not investigate this. So we suggest the student to run existing code to figure out which API is broken and needs update.
 
+The current TCGA phenotype data on Xena was wrangled using two sources: GDC API and xml files. We would like to only include data from the API path, which will simplify the existing code. 
 
 ## About the code
 The current code is at https://github.com/yunhailuo/xena-GDC-ETL. 
