@@ -72,7 +72,7 @@ Update our pipeline to download the public tier data from the GDC and transform 
 ![gdc logo](https://pbs.twimg.com/media/CkSy-PYWkAA_J4E.jpg)
 
 ### Pointers
-GDC data: https://gdc-portal.nci.nih.gov/search/s?facetTab=cases
+GDC data: https://portal.gdc.cancer.gov/repository
 
 GDC API: https://gdc.cancer.gov/developers/gdc-application-programming-interface-api
 
