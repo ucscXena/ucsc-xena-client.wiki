@@ -13,6 +13,9 @@ We only need to import the **open** access data.
  <figcaption>screenshot from https://portal.gdc.cancer.gov/repository</figcaption>
 </figure>
 
+## About the code
+The current code is at https://github.com/yunhailuo/xena-GDC-ETL. 
+
 ## Programming language
 Python
 
