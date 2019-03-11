@@ -7,8 +7,10 @@
 This summer project will make the GDC data on Xena up-to-date with the latest GDC release (currently on release 15, https://docs.gdc.cancer.gov/Data/Release_Notes/Data_Release_Notes/). The current GDC data on Xena was last updated about 1.5 years ago (release 10). 
 
 We only import **open** access data.<br/>
-<img src="images/openaccess.png" alt="gdc data access" width="350" />
-screenshot from https://portal.gdc.cancer.gov/repository
+<figure>
+ <img src="images/openaccess.png" alt="gdc data access" width="350" />
+ <figcaption>screenshot from https://portal.gdc.cancer.gov/repository</figcaption>
+</figure>
 
 ## Programming language
 Python
