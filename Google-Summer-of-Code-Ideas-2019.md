@@ -78,6 +78,8 @@ GDC API: https://gdc.cancer.gov/developers/gdc-application-programming-interface
 
 Our current GDC pipeline: https://github.com/yunhailuo/xena-GDC-ETL
 
+More detail on the project: https://github.com/ucscXena/ucsc-xena-client/wiki/update-GDC-data-on-Xena
+
 ### Difficulty: Medium
 ### Required Skills: Python
 ### Mentors: Jing Zhu, Mary Goldman
