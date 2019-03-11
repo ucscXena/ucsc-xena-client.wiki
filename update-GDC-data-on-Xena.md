@@ -13,6 +13,8 @@ We only need to import the **open** access data.
  <figcaption>screenshot from https://portal.gdc.cancer.gov/repository</figcaption>
 </figure>
 
+Looking at https://portal.gdc.cancer.gov/repository, it seems that Xena is missing public data from the **FM** program
+
 ## About the code
 The current code is at https://github.com/yunhailuo/xena-GDC-ETL. 
 
