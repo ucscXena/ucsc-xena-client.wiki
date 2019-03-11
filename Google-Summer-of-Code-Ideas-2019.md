@@ -2,7 +2,7 @@
 Google Summer of Code is a summer program that offers students stipends to develop software for open source projects.
 
 # How to apply
-Get familar with the UCSC Xena and it's codebase. Next, take on some [client help wanted issues](https://github.com/ucscXena/ucsc-xena-client/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22) [hub help wanted issues](https://github.com/ucscXena/ucsc-xena-server/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22) and submit a pull request. This will help us see how we might work with you during the summer. 
+Get familiar with the UCSC Xena and it's codebase. The browser client javascript code base is at https://github.com/ucscXena/ucsc-xena-client. The data hub Clojure code base is at https://github.com/ucscXena/ucsc-xena-server. Next, take on some [client help wanted issues](https://github.com/ucscXena/ucsc-xena-client/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22) and [hub help wanted issues](https://github.com/ucscXena/ucsc-xena-server/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22) and submit a pull request. This will help us see how we might work with you during the summer. 
 
 Finally, either develop your project proposal based on one of the ideas or come up with your own. If you are a prospective student interested in doing your Google Summer of Code (GSoC) project with us, please contact us as soon as possible. We will do our best to assist and guide you in the formulation of your GSoC project proposal.
 
