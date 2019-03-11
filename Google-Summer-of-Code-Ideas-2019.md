@@ -62,12 +62,12 @@ Implement more extensive Google Analytics coverage, including more functionality
 ***
 ## Update GDC data ingestion pipeline and run
 ### Background
-The NCI's Genomic Data Commons (GDC) provides the cancer research community with a unified data repository that enables data sharing across cancer genomic studies in support of precision medicine. The GDC supports several cancer genome programs at the NCI Center for Cancer Genomics (CCG), including The Cancer Genome Atlas (TCGA) and Therapeutically Applicable Research to Generate Effective Treatments (TARGET). The GDC obtains validated datasets from NCI programs in which the strategies for tissue collection couples quantity with high quality. The GDC encourages data sharing in support of precision medicine. Tools are provided to guide data submissions by researchers and institutions.
+The NCI's Genomic Data Commons (GDC) provides the cancer research community with a unified data repository that enables data sharing across cancer genomic studies in support of precision medicine. The GDC supports several cancer genome programs at the NCI Center for Cancer Genomics (CCG), including The Cancer Genome Atlas (TCGA) and Therapeutically Applicable Research to Generate Effective Treatments (TARGET).
 
-While we already visualize all the public data in the GDC, it is from approximately a year ago and their APIs have changed. We need to update our pipeline to accommodate these changes.
+While we already visualize all the public data from TCGA and TARGET in the GDC, it is from approximately a year ago. New data is available on GDC, and GDC APIs is likely to have changed. We need to update our pipeline to accommodate both of these changes.
 
 ### Goal
-Update our pipeline to download the data from the GDC and transform it so that it can be loaded into Xena. 
+Update our pipeline to download the public tier data from the GDC and transform it so that it can be loaded into Xena. 
 
 ![gdc logo](https://pbs.twimg.com/media/CkSy-PYWkAA_J4E.jpg)
 
