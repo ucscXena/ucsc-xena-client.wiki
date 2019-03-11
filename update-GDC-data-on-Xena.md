@@ -4,7 +4,7 @@
 
 ## About the data
 
-This summer project will make the GDC data on Xena up-to-date with the latest GDC release (currently on release 15, https://docs.gdc.cancer.gov/Data/Release_Notes/Data_Release_Notes/). The current GDC data on Xena was last updated about 1.5 years ago (release 10). 
+This summer project will make the GDC data on Xena up-to-date with the latest GDC release (as of March 11, 2019 it is on release 15, https://docs.gdc.cancer.gov/Data/Release_Notes/Data_Release_Notes/). The current GDC data on Xena was last updated about 1.5 years ago (on release 10). 
 
 We only import **open** access data.
 <figure>
