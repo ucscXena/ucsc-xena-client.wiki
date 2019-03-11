@@ -16,7 +16,7 @@ screenshot from https://portal.gdc.cancer.gov/repository
 
 Looking at https://portal.gdc.cancer.gov/repository, it seems that Xena is missing public data from the **FM** program, which all belong to the phenotypic and clinical data category. There are significant more new data from the **TARGET** program.
 
-There are new types of data on GDC that is missing on Xena. New code are needed for these new data types.
+There are new types of data on GDC that is missing on Xena. New code are needed for these new data types, follow the pattern of existing wrangling code.
 * gene expression data STAR - Counts
 * GISTIC - Copy Number Score
 * DNAcopy
@@ -29,7 +29,7 @@ You can see the current xena GDC data at https://gdc.xenahubs.net.  Some of the 
 The current TCGA phenotype data on Xena was wrangled using two sources: GDC API and xml files. We would like to only include data from the API path, which will simplify the existing code. 
 
 ## About the code
-The current code is at https://github.com/yunhailuo/xena-GDC-ETL. 
+The current wrangling code is at https://github.com/yunhailuo/xena-GDC-ETL. 
 
 ## Programming language
 Python
