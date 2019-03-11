@@ -1,0 +1,15 @@
+## Goals and Milestones of the project
+1. update GDC data on Xena 
+2. update the GDC data wrangling pipeline
+
+## About the data
+
+This summer project will make the GDC data on Xena up-to-date with the latest GDC release (currently on release 15, https://docs.gdc.cancer.gov/Data/Release_Notes/Data_Release_Notes/). The current GDC data on Xena was last updated about 1.5 years ago (release 10). 
+
+We only import **open** access data. Screen shot from https://portal.gdc.cancer.gov/repository
+
+
+## Programming language
+Python
+
+
