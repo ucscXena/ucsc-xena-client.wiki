@@ -152,7 +152,9 @@ We have been developing [a new visualization to help clinicians determine what i
 
 ### Goal
 Implement this visualization as a new visualization [Mock up](https://docs.google.com/presentation/d/1HmQx1ILa_aWy3yL7zudeAp7VezuQqnec6lipKncOzPY).
-The double density or histogram calculation is similar to the [Transcript View](https://github.com/ucscXena/ucsc-xena-client/tree/master/js/transcript_views)
+The double density or histogram calculation is similar to the [Transcript View](https://github.com/ucscXena/ucsc-xena-client/tree/master/js/transcript_views).
+
+This would be a new visualization but still within the larger structure of our website, similar to our Transcript View (https://xenabrowser.net/transcripts/)
 
 ### Difficulty: Medium
 ### Required Skills: Javascript, React.js, Rx.js
