@@ -37,7 +37,7 @@ Currently we use highcharts.js for our chart view, which does not follow the arc
 ### Goal
 Refactor this code to instead use a react-based library. The functionality will remain exactly the same, including all statistical tests we currently perform. Students will need to evaluate possible libraries to determine which we should use. This will include determining what are the requirements for a library to work in our codebase.
 
-An additional goal, if there is time, would be to add a violin plot to our current chart. This would likely require the incorporation of another library which would need to be veted. This [github issue](https://github.com/ucscXena/ucsc-xena-client/issues/136) has some leads on libraries.
+An additional goal, if there is time, would be to add a [violin plot](https://github.com/ucscXena/ucsc-xena-client/issues/136) to our current chart . This would likely require the incorporation of another library which would need to be veted. This [github issue](https://github.com/ucscXena/ucsc-xena-client/issues/275) has some leads on libraries.
 
 Would also ideally add this feature as well: https://github.com/ucscXena/ucsc-xena-client/issues/163
 
