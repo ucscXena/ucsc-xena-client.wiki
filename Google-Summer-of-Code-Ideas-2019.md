@@ -28,7 +28,7 @@ _[Develop BRCAness View](https://github.com/ucscXena/ucsc-xena-client/wiki/Googl
 ***
 ## Refactor chart view
 ### Background
-We have two main visualizations: our primary Visual Spreadsheet and the charts view which draws bar charts, [box plots](https://xenabrowser.net/heatmap/?bookmark=3b4dd2fb39fab70324c5cda834abcbba) and [scatter plots](https://xenabrowser.net/heatmap/?bookmark=9103f57b048c31785504fcec5d2e29ae). Users select columns of data in the Visual Spreadsheet, which become options for the x- and y-axis in the chart view.
+We have two main visualizations: our primary Visual Spreadsheet and the charts view which draws bar charts, [box plots](https://xenabrowser.net/heatmap/?bookmark=3b4dd2fb39fab70324c5cda834abcbba) and [scatter plots](https://xenabrowser.net/heatmap/?bookmark=be9ace892275fa81257e7e03f2533b99). Users select columns of data in the Visual Spreadsheet, which become options for the x- and y-axis in the chart view.
 
 Currently we use highcharts.js for our chart view, which does not follow the architecture of the rest of our site. This is especially frustrating since it does not use our current state model. Maintaining these differences takes time and energy from our team.
 
