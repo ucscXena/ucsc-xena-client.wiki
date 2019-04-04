@@ -19,8 +19,6 @@ _[Modify Xena Hub to be able to accept Microsoft Excel Files](https://github.com
 
 _[Enhance Xena Hub to directly use h5 single-cell RNAseq datafile](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas-2019#xena-hub-directly-uses-h5-single-cell-rnaseq-datafile) Core development_
 
-_[Change how Xena Hub stores metadata for phenotypic dataset](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas-2019#refactor-the-way-xena-hub-stores-metadata-for-phenotypic-dataset) Core development_
-
 _[Perform genome-wide analysis on Xena](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas-2019#perform-genome-wide-analysis-on-xena) Core development_
 
 _[Develop BRCAness View](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas-2019#brcaness-view) New functionality_
@@ -119,16 +117,6 @@ Enhance Xena Hub to directly use .h5 single-cell RNA-seq data file: support Xena
 ### Required Skills: Clojure, Java, Javascript
 ### Mentors: Brian Craft, Jing Zhu
 
-
-***
-## Refactor the way Xena Hub stores metadata for phenotypic dataset 
-
-### Goal
-Change the way Xena Hub stores metadata for phenotypic data from a strict database schema method to store them in a blob of .json format text. We also anticipate changes are needed on the Xena Browser side as well to query the metadata.
-
-### Difficulty: Difficult
-### Required Skills: Clojure, Java, Javascript
-### Mentors: Brian Craft, Jing Zhu
 
 ***
 ## Perform genome-wide analysis on Xena
