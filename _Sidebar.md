@@ -1,6 +1,9 @@
 # UCSC Xena Roadmap
 [Roadmap](https://github.com/ucscXena/ucsc-xena-client/wiki/UCSC-Xena-Roadmap)
 
+# UCSC Xena Coding Guidelines
+[Coding Guidelines]()
+
 # Google Summer of Code 2019
 [Project Ideas](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas-2019)
 
