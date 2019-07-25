@@ -28,6 +28,18 @@ UCSC Xena Server Design
 
 https://github.com/ucscXena/ucsc-xena-server/blob/master/doc/design.rst
 
+Xena Database Schema
+
+https://github.com/ucscXena/ucsc-xena-server/blob/master/doc/schema.rst
+
+Web API
+
+https://github.com/ucscXena/ucsc-xena-server/blob/master/doc/web_api.rst
+
+Xena Web Console
+
+https://github.com/ucscXena/ucsc-xena-server/blob/master/doc/web_console.rst
+
 Command Line Tool
 
 https://github.com/ucscXena/ucsc-xena-server/blob/master/doc/command_line.rst
