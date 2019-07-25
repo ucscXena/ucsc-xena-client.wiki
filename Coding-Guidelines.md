@@ -23,7 +23,7 @@ Xena client updates to immutable state
 https://github.com/ucscXena/ucsc-xena-client/blob/master/docs/immutable-updates.md
 
 ## Xena Server (i.e. Xena Hub)
-Code Repo:
+Code Repo
 
 https://github.com/ucscXena/ucsc-xena-server
 
