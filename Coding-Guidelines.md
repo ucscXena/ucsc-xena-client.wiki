@@ -2,6 +2,10 @@
 
 ## Xena Client (i.e. Xena Browser)
 
+Code Repo
+
+https://github.com/ucscXena/ucsc-xena-client
+
 Xena client architecture overview
 
 https://github.com/ucscXena/ucsc-xena-client/blob/master/docs/overview.md
