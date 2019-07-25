@@ -4,7 +4,7 @@ Xena client architecture overview
 
 https://github.com/ucscXena/ucsc-xena-client/blob/master/docs/overview.md
 
-UCSC Xena Client How To
+Xena client How To
 
 https://github.com/ucscXena/ucsc-xena-client/blob/master/docs/howdoi.md
 
