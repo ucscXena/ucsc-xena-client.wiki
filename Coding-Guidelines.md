@@ -24,11 +24,11 @@ Javascript guidelines
     Additionally, generated or imported files may have different
     code styles.
 
- * Avoid use of mutable coding patterns (e.g. assignment, apart from variable
+ * Avoid use of mutable coding patterns (assignment, apart from variable
 initialization). If a mutable pattern is unavoidable, e.g. for performance
 reasons (as verified by a profiler), try to write a generic function that
-encapsulates the computation (the mutation must not be observable outside the
-scope of the function). underscore_ext.js is a good place to implement these
+encapsulates the computation. The mutation must not be observable outside the
+scope of the function. underscore_ext.js is a good place to implement these
 functions.
 
  * Avoid creating new classes. Use functions, immutable data structures
