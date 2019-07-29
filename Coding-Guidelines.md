@@ -12,7 +12,7 @@ Javascript guidelines
 
    In general, this will be
 
-   * 4 space hard tabs
+   * 4-space, hard tabs
    * camel-case identifiers
    * tuck closing braces (lisp style), except for code blocks
 
