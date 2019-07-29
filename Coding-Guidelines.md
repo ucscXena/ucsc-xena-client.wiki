@@ -6,21 +6,50 @@ Code Repo
 
 https://github.com/ucscXena/ucsc-xena-client
 
-Xena client architecture overview
+Javascript guidelines
+ * Review architecture, debugging, and howto docs
+ * Match the local code style in the file you are working on
 
-https://github.com/ucscXena/ucsc-xena-client/blob/master/docs/overview.md
+   In general, this will be
 
-Xena client How To
+   * 4 space hard tabs
+   * camel-case identifiers
+   * tuck closing braces (lisp style), except for code blocks
 
-https://github.com/ucscXena/ucsc-xena-client/blob/master/docs/howdoi.md
+    The linter will enforce other rules on commit.
+    Exceptions should be made when it improves comprehension, e.g.
+    if a 3rd party library exports snake-case identifiers, use
+    them as-is.
 
-Xena client architecture, details
+    Additionally, generated or imported files may have different
+    code styles.
 
-https://github.com/ucscXena/ucsc-xena-client/blob/master/docs/details.md
+ * Avoid use of mutable coding patterns (e.g. assignment, apart from variable
+initialization). If a mutable pattern is unavoidable, e.g. for performance
+reasons (as verified by a profiler), try to write a generic function that
+encapsulates the computation (the mutation must not be observable outside the
+scope of the function). underscore_ext.js is a good place to implement these
+functions.
 
-Xena client updates to immutable state
+ * Avoid creating new classes. Use functions, immutable data structures
+(via ehmutable.js), and ad hoc polymorphism (via multi.js).
 
-https://github.com/ucscXena/ucsc-xena-client/blob/master/docs/immutable-updates.md
+ * Prefer underscore and es6 collection methods to writing explicit loops.
+
+ * If you must write low-level, optimized code, don't make any changes without
+first running some performance profiles, e.g. with the chrome debugger.
+
+eslint will be run automatically on all commits. You will need
+to fix any linting errors before a commit will succeed.
+
+
+Doc links:
+
+ * [Architecture overview](docs/overview.md)
+ * [State updates, in detail](docs/immutable-updates.md)
+ * [Debug strategies, widget hierarchy, etc.](docs/details.md)
+ * [Writing an action handler](docs/howdoi.md)
+
 
 ## Xena Server (i.e. Xena Hub)
 Code Repo
