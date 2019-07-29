@@ -56,27 +56,16 @@ Code Repo
 
 https://github.com/ucscXena/ucsc-xena-server
 
-Introduction to UCSC Xena Server
+clojure guidelines
 
-https://github.com/ucscXena/ucsc-xena-server/blob/master/doc/intro.rst
+ * Lisp formatting is largely a solved problem. Use an appropriate editor plugin, such as vim-clojure-static.
+ * Avoid use of JNI.
 
-UCSC Xena Server Design
-
-https://github.com/ucscXena/ucsc-xena-server/blob/master/doc/design.rst
-
-Xena Database Schema
-
-https://github.com/ucscXena/ucsc-xena-server/blob/master/doc/schema.rst
-
-Web API
-
-https://github.com/ucscXena/ucsc-xena-server/blob/master/doc/web_api.rst
-
-Xena Web Console
-
-https://github.com/ucscXena/ucsc-xena-server/blob/master/doc/web_console.rst
-
-Command Line Tool
-
-https://github.com/ucscXena/ucsc-xena-server/blob/master/doc/command_line.rst
+Doc links:
+ * [Introduction to UCSC Xena Server](https://github.com/ucscXena/ucsc-xena-server/blob/master/doc/intro.rst)
+ * [UCSC Xena Server Design](https://github.com/ucscXena/ucsc-xena-server/blob/master/doc/design.rst)
+ * [Xena Database Schema](https://github.com/ucscXena/ucsc-xena-server/blob/master/doc/schema.rst)
+ * [Web API](https://github.com/ucscXena/ucsc-xena-server/blob/master/doc/web_api.rst)
+ * [Xena Web Console](https://github.com/ucscXena/ucsc-xena-server/blob/master/doc/web_console.rst)
+ * [Command Line Tool](https://github.com/ucscXena/ucsc-xena-server/blob/master/doc/command_line.rst)
 
