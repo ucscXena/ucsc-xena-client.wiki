@@ -9,6 +9,8 @@
 
 [Project Template](https://github.com/ucscXena/ucsc-xena-client/wiki/GSoC-Template)
 
+[Update GDC Data Ingestion Pipeline and Run](https://github.com/ucscXena/ucsc-xena-client/wiki/Update-GDC-Data-Ingestion-Pipeline-and-Run)
+
 # Google Summer of Code 2018
 [Project Ideas](https://github.com/ucscXena/ucsc-xena-client/wiki/Google-Summer-of-Code-Ideas-2018)
 
