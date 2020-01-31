@@ -9,7 +9,7 @@ Our vision is to make Xena Browser a single website for both single cell and bul
 * Use compressed data representation (finished)
 * Use binary data transfer (finished)
 * Use radix sort (finished)
-* Use web assembly (finished)
+* Use web assembly (nearly finished)
 * Use sparse matrix data representation in both hub and browser
 * Add testing code for the new single cell branch client code (ongoing)
 * Add sample/cell search and filter, subgroup, chart, pdf, and bookmark functionalities to the single-cell branch (ongoing)
