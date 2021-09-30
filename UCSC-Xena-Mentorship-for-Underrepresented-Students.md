@@ -17,4 +17,4 @@ We are a small team of 3:
 * We will provide a laptop for working on the project, as well as any cloud compute credits needed
 * Jing Zhu will be the lead mentor, with co-mentors Mary Goldman and Zia Isola.
 * Students are expected to meet weekly with the Xena Team and Jing Zhu
-* Students are expected to attend 3 RMI events a quarter
+* Students are expected to attend 3 (RMI)[https://ugr.ue.ucsc.edu/RMI] events a quarter
