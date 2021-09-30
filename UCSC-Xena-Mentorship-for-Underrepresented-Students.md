@@ -8,7 +8,7 @@ UCSC Xena helps biologists, both with and without computation skills, to visuali
 [Read more about UCSC Xena](https://www.nature.com/articles/s41587-020-0546-8)
 
 We are a team of 3 people: 
-* Jing Zhu - PI, software programmer, data wrangler
+* Jing Zhu - Principle Investigator, software programmer, data wrangler
 * Mary Goldman - UX design, outreach, writing
 * Brian Craft - lead software architect
 
