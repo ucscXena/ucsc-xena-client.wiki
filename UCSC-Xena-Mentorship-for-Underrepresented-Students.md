@@ -15,6 +15,6 @@ We are a team of 3 people:
 # More information
 * Interns must commit to 10-12 hours per week, schedule to be determined in consultation with the Xena mentor team.
 * We will provide a laptop for working on the project, as well as any cloud compute credits needed
-* Jing Zhu will be the lead mentor, with co-mentors Mary Goldman and Zia Isola.
+* Jing Zhu will be the lead mentor, with co-mentors Mary Goldman and [Zia Isola](https://ucscgenomics.soe.ucsc.edu/humans-of-bsoe-meet-zia-isola/), Director of the UCSC Genomics Institute Office of Diversity Programs.
 * Students are expected to meet weekly with the Xena Team and Jing Zhu
 * Students are expected to attend 3 [RMI](https://ugr.ue.ucsc.edu/RMI) events a quarter
