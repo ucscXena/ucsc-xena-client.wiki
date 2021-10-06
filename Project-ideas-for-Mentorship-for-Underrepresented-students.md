@@ -7,6 +7,9 @@ Read documentation on GSEA, run GSEA stand alone command line, report run time, 
 
 ## Required Skills: Be able to install java 11, run java program on command line, basic command line, basic python
 
+## Skills acquired through mentorship
+Able to read documentation and follow examples in documentation, how to download data from Xena, how to format data for GSEA. Become an intermediate user of GSEA
+
 ## Resources
 * GSEA website https://www.gsea-msigdb.org/gsea/index.jsp
 * GSEA user guide https://www.gsea-msigdb.org/gsea/doc/GSEAUserGuideFrame.html
