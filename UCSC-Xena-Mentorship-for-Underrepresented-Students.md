@@ -18,4 +18,4 @@ We are a team of 3 people:
 * Winter 2022 will be completely virtual with no in-person meetings, except for picking up the laptop. Future quarters will be evaluated on a per-quarter basis.
 * Jing Zhu will be the lead mentor, with co-mentors Mary Goldman and [Zia Isola](https://ucscgenomics.soe.ucsc.edu/humans-of-bsoe-meet-zia-isola/), Director of the UCSC Genomics Institute Office of Diversity Programs.
 * Students are expected to meet weekly with the Xena Team and Jing Zhu.
-* Students are expected to attend 3 [RMI](https://ugr.ue.ucsc.edu/RMI) events a quarter.
+* Students are expected to attend 3 [RMI](https://ucscgenomics.soe.ucsc.edu/diversity/uc-santa-cruz-genomics-institutes-research-mentoring-internship-program/) events a quarter.
