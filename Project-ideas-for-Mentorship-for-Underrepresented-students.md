@@ -16,7 +16,7 @@ Read documentation on GSEA, run GSEA stand alone command line, report run time, 
 
 # Add an option to run Xena Differential Gene Expression Analysis Jupyter Notebook Appyter for just TFs, non-coding RNAs.
 ## Motivation
-Some of probes in some datasets may not be displaying because they are not included in our probeMaps. Need to understand if this is a problem or not.
+Xena users like our Differential Gene Expression Analysis (DGE), but want to limit the analysis from all genes to only Transcription Factors (TF) or non-coding RNAs.
 
 ## Goal
 Jing will point students to where they can find the list of TFs and non-coding RNAs
