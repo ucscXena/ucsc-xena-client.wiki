@@ -80,7 +80,7 @@ Write a command line python program to evaluate all Xena dataset matrices (those
 * Familiarity with git, create a git repo, commit code
 
 ## Resource
-* Xena paper
+* Xena paper https://www.nature.com/articles/s41587-020-0546-8
 * xenaPython
 * Python
 * Git
