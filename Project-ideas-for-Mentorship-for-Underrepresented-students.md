@@ -57,9 +57,13 @@ This project needs you to build both the front-end UI element, as well as the ba
 
 ***
 
-# Ensure that our dataset probes are displaying correctly.
+# Data matrix and its associated probeMap overlap survey
+
 ## Motivation
-Some of our probes may not be displaying because they are not included in our probeMaps. Need to understand if this is a problem or not.
+Many of Xena's datasets are data matrix, e.g. exon expression, gene expression.  Often these matrix have an associated probeMap. Ideally the data matrix and its probeMap has a 100% match. But that's often not the case.  But we don't have know the extend of the mismatch. If there is a mismatch, those probes may not be displaying because they are not included in the probeMaps. 
+
+Need to understand if this is a problem or not.
+Ensure that our dataset probes are displaying correctly
 
 ## Goal
 Write a python program to evaluate all Xena dataset matrices (those that come with probeMaps) to determine the overlap of their probes with their associated probeMaps. Present results in a command line table-format Venn diagram.
