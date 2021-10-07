@@ -86,7 +86,8 @@ If there is more time, you convert the python program into a Google Collab Jupyt
 ## Resource
 * Xena paper https://www.nature.com/articles/s41587-020-0546-8
 * xenaPython https://github.com/ucscXena/xenaPython
-* Xena data format
+* Xena data format https://ucsc-xena.gitbook.io/project/local-xena-hub/data-format-specifications
+* Xena probeMap https://ucsc-xena.gitbook.io/project/local-xena-hub/loading-data-from-the-command-line#probemap
 * Python
 * Jupyter Notebook
 * Google Collab
