@@ -81,6 +81,6 @@ Write a command line python program to evaluate all Xena dataset matrices (those
 
 ## Resource
 * Xena paper https://www.nature.com/articles/s41587-020-0546-8
-* xenaPython
+* xenaPython https://github.com/ucscXena/xenaPython
 * Python
 * Git
