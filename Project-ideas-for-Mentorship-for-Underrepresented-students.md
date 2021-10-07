@@ -72,3 +72,14 @@ Write a command line python program to evaluate all Xena dataset matrices (those
 * % probe in probeMap found in data matrix
 
 ## Required Skills: basic command line, basic python
+
+## Skills acquired
+* Advanced python
+* Query Xena database, understand Xena data formats, using xenaPython API
+* Familiarity with git, create a git repo, commit code
+
+## Resource
+Xena paper
+xenaPython
+Python
+Git
