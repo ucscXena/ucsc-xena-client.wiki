@@ -1,4 +1,5 @@
 # Run [GSEA (Gene Set Enrichment Analysis)](https://www.gsea-msigdb.org/gsea/index.jsp)
+
 ## Motivation
 Xena users want to run GSEA from Xena but we don't know what exactly is involved with running it. Student will be investigating the feasibility of providing this functionality.
 
@@ -19,13 +20,20 @@ Able to read documentation and follow examples in documentation, how to download
 ***
 
 # Add an option to run Xena Differential Gene Expression Analysis Jupyter Notebook Appyter for just TFs, non-coding RNAs.
+
 ## Motivation
-Xena users like our Differential Gene Expression Analysis (DGE), but want to limit the analysis from all genes to only Transcription Factors (TF) or non-coding RNAs.
+Xena users like our Differential Gene Expression Analysis (DGE), but want to limit the analysis from genome-wide (all genes) to only Transcription Factors (TF) or non-coding RNAs.
 
 ## Goal
-Jing will point students to where they can find the list of TFs and non-coding RNAs
+
 
 ## Required Skills: basic command line, basic python, basic molecular biology
+
+## Skills needed to complete the project, could be acquired through mentorship
+understanding and basic coding in jupyter notebooks, understanding of the Appyter tool, how to add widgets to an Appyter app, be able to filter a list of genes, understanding of what are TFs and non-coding RNAs, ability to query outside databases to obtain list of TFs and non-coding RNAs, understand how to use previously created git repository
+
+## Resources
+Jing will point students to where they can find the list of TFs and non-coding RNAs
 
 ***
 
