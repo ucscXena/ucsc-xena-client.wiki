@@ -81,7 +81,7 @@ If there is still time, you further convert the python program into a Google Col
 * Query Xena database using xenaPython API
 * Understand Xena data formats
 * Jupyter Notebook
-* Google Collab
+* Google Colab
  
 ## Resource
 * Xena paper https://www.nature.com/articles/s41587-020-0546-8
