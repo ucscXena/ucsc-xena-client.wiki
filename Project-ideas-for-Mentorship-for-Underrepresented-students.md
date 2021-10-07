@@ -19,7 +19,7 @@ Able to read documentation and follow examples in documentation, how to download
 
 ***
 
-# Add an option to Xena's Differential Gene Expression Analysis Jupyter Notebook Appyter to run the analysis for just TFs, non-coding RNAs.
+# Add an option to Xena's Differential Gene Expression Analysis Jupyter notebook appyter to run the analysis for just TFs, non-coding RNAs.
 
 ## Motivation
 Xena users like our Differential Gene Expression Analysis (DEA), but want to limit the analysis from genome-wide (all genes) to only Transcription Factors (TF) or non-coding RNAs.
@@ -31,7 +31,7 @@ Xena users like our Differential Gene Expression Analysis (DEA), but want to lim
 
 ## Skills needed to complete the project, could be acquired through mentorship
 * Understanding and basic coding in jupyter notebooks
-* Understanding of the Appyter tool, how to add widgets to an Appyter app (be able to filter from a list of genes)
+* Understanding of the Appyter tool, be able to add widgets to an existing Appyter app (to filter from a list of genes)
 * Understanding of what are TFs and non-coding RNAs
 * Ability to dynamically obtain the list of TFs and non-coding RNAs stored in files
 * Understand and use Git code repository
