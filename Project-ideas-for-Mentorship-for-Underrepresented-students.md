@@ -25,16 +25,19 @@ Able to read documentation and follow examples in documentation, how to download
 Xena users like our Differential Gene Expression Analysis (DEA), but want to limit the analysis from genome-wide (all genes) to only Transcription Factors (TF) or non-coding RNAs.
 
 ## Goal
-You will add a new dropdown option under the "Advanced Parameters for Differential Gene Expression Analysis" section of the appyter to allow user to limit the analysis to just TFs or non-coding RNAs. The default selection is "all genes". This project needs you to build both the front-end UI element, as well as the backend functions. You need to have a good understanding of how appyter, jupyter notebook works, clone the existing Xena DEA appyter git code repo, deploy it on your own computer (your sandbox), modified the code, test in your own sandbox. 
+You will add a new dropdown option under the "Advanced Parameters for Differential Gene Expression Analysis" section of the appyter to allow user to limit the analysis to just TFs or non-coding RNAs. The default selection is "all genes".
+
+This project needs you to build both the front-end UI element, as well as the backend functions. You need to have a good understanding of how appyter and jupyter notebook work, clone the existing Xena DEA appyter git code repo, deploy it on your own computer (your sandbox), modified the code, test in your own sandbox. In order to fully test your code, you will also need to deploy your own Xena Browser client in in your own sandbox environment, and make minor modifications.
 
 ## Required Skills: basic command line, basic python, basic molecular biology
 
 ## Skills needed to complete the project, could be acquired through mentorship
 * Understanding and basic coding in jupyter notebooks
-* Understanding of the Appyter tool, be able to add widgets to an existing Appyter app (to filter from a list of genes)
+* Understanding of the Appyter tool, deploy Appyter, be able to add widgets to an existing Appyter app (to filter from a list of genes)
 * Understanding of what are TFs and non-coding RNAs
 * Ability to dynamically obtain the list of TFs and non-coding RNAs stored in files
-* Understand and use Git code repository
+* Understand and use of Git code repository
+* Install node, npm, and run your own Xena Browser sandbox 
 
 ## Resources
 
@@ -50,6 +53,7 @@ You will add a new dropdown option under the "Advanced Parameters for Differenti
 * non-coding RNAs
 * Jing will point students to where they can find the list of TFs and non-coding RNAs
 * Git
+* Xena Browser git repo: https://github.com/ucscXena/ucsc-xena-client
 
 ***
 
