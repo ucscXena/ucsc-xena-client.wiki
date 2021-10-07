@@ -19,10 +19,10 @@ Able to read documentation and follow examples in documentation, how to download
 
 ***
 
-# Add an option to run Xena Differential Gene Expression Analysis Jupyter Notebook Appyter for just TFs, non-coding RNAs.
+# Add an option to Xena Differential Gene Expression Analysis Jupyter Notebook Appyter to run the analysis for just TFs, non-coding RNAs.
 
 ## Motivation
-Xena users like our Differential Gene Expression Analysis (DGE), but want to limit the analysis from genome-wide (all genes) to only Transcription Factors (TF) or non-coding RNAs.
+Xena users like our Differential Gene Expression Analysis (DEA), but want to limit the analysis from genome-wide (all genes) to only Transcription Factors (TF) or non-coding RNAs.
 
 ## Goal
 
@@ -30,10 +30,24 @@ Xena users like our Differential Gene Expression Analysis (DGE), but want to lim
 ## Required Skills: basic command line, basic python, basic molecular biology
 
 ## Skills needed to complete the project, could be acquired through mentorship
-understanding and basic coding in jupyter notebooks, understanding of the Appyter tool, how to add widgets to an Appyter app, be able to filter a list of genes, understanding of what are TFs and non-coding RNAs, ability to query outside databases to obtain list of TFs and non-coding RNAs, understand how to use previously created git repository
+* Understanding and basic coding in jupyter notebooks
+* Understanding of the Appyter tool, how to add widgets to an Appyter app (be able to filter a list of genes, understanding of what are TFs and non-coding RNAs)
+* ability to query outside databases to obtain list of TFs and non-coding RNAs, 
+* Understand, use, and commit to existing created git repository
 
 ## Resources
-Jing will point students to where they can find the list of TFs and non-coding RNAs
+
+* Jupyter notebook
+* Appyter paper: https://www.sciencedirect.com/science/article/pii/S2666389921000234
+* Maayan lab original DEA appyter web site: https://appyters.maayanlab.cloud/#/Bulk_RNA_seq
+* Create Appyter documentation: https://appyters.maayanlab.cloud/#/creating-appyters/
+* Good tutorial to show you how to create an Appyter app: https://www.youtube.com/watch?v=IWyjxvDg8JQ
+* Intro to Appyter: https://appyters.maayanlab.cloud/#/what-is-an-appyter/
+* Xena DEA analysis website: http://analysis.xenahubs.net
+* Xena DEA code at Github: https://github.com/ucscXena/Xena_DE_Analysis_Pipeline
+* TFs
+* non-coding RNAs
+* Jing will point students to where they can find the list of TFs and non-coding RNAs
 
 ***
 
