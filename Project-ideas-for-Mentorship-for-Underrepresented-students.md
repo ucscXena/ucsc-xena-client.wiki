@@ -72,7 +72,7 @@ Write a command line python program to evaluate all Xena dataset matrices (those
 * % data matrix probe found in probeMap
 * % probe in probeMap found in data matrix
 
-If there is more time, you convert the python program into a Google Collab Jupyter Notebook program, share it with us, so that the Xena team can run it periodically through Collab 
+If there is more time, you convert the python program into a Google Colab Jupyter Notebook program, share it with us, so that the Xena team can run it periodically through Colab 
 
 ## Required Skills: basic command line, basic python
 
@@ -90,4 +90,4 @@ If there is more time, you convert the python program into a Google Collab Jupyt
 * Xena probeMap https://ucsc-xena.gitbook.io/project/local-xena-hub/loading-data-from-the-command-line#probemap
 * Python
 * Jupyter Notebook
-* Google Collab
+* Google Colaboratory (Colab) https://colab.research.google.com
