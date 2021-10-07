@@ -11,9 +11,10 @@ Read documentation on GSEA, install necessary software, run GSEA stand alone in 
 Able to read documentation and follow examples in documentation, how to download data from Xena, how to format data for GSEA. Become an intermediate user of GSEA
 
 ## Resources
+* GSEA paper https://www.pnas.org/content/102/43/15545
 * GSEA website https://www.gsea-msigdb.org/gsea/index.jsp
 * GSEA user guide https://www.gsea-msigdb.org/gsea/doc/GSEAUserGuideFrame.html
-* GSEA paper https://www.pnas.org/content/102/43/15545
+
 
 ***
 
