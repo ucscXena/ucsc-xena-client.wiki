@@ -76,7 +76,8 @@ Write a command line python program to evaluate all Xena dataset matrices (those
 
 ## Skills acquired
 * Advanced python
-* Query Xena database, understand Xena data formats, using xenaPython API
+* Query Xena database using xenaPython API
+* Understand Xena data formats
 * Familiarity with git, create a git repo, commit code
 
 ## Resource
