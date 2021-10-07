@@ -25,7 +25,7 @@ Able to read documentation and follow examples in documentation, how to download
 Xena users like our Differential Gene Expression Analysis (DEA), but want to limit the analysis from genome-wide (all genes) to only Transcription Factors (TF) or non-coding RNAs.
 
 ## Goal
-
+You will add a new dropdown option under the "Advanced Parameters for Differential Gene Expression Analysis" section of the appyter to allow user to limit the analysis to just TFs or non-coding RNAs. The default selection is "all genes". This project needs you to build both the front-end UI element, as well as the backend functions. You need to have a good understanding of how appyter, jupyter notebook works, clone the existing Xena DEA appyter git code repo, deploy it on your own computer (your sandbox), modified the code, test in your own sandbox. 
 
 ## Required Skills: basic command line, basic python, basic molecular biology
 
