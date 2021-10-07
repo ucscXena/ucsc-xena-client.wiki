@@ -11,7 +11,8 @@ Read documentation on GSEA, install necessary software, run GSEA stand alone in 
 ## Skills acquired through mentorship
 Able to read documentation and follow examples in documentation, how to download data from Xena, how to format data for GSEA. Become an intermediate user of GSEA
 
-## Resources
+## Resource
+
 * GSEA paper https://www.pnas.org/content/102/43/15545
 * GSEA website https://www.gsea-msigdb.org/gsea/index.jsp
 * GSEA user guide https://www.gsea-msigdb.org/gsea/doc/GSEAUserGuideFrame.html
@@ -40,7 +41,7 @@ This project needs you to build both the front-end UI element, as well as the ba
 * Understand and use of Git code repository
 * Install node, npm, and run your own Xena Browser sandbox 
 
-## Resources
+## Resource
 
 * Jupyter notebook
 * Appyter paper: https://www.sciencedirect.com/science/article/pii/S2666389921000234
@@ -77,6 +78,7 @@ If there is still time, you further convert the python program into a Google Col
 ## Required Skills: basic command line, basic python
 
 ## Skills acquired
+
 * Advanced python
 * Query Xena database using xenaPython API
 * Understand Xena data formats
@@ -84,6 +86,7 @@ If there is still time, you further convert the python program into a Google Col
 * Google Colab
  
 ## Resource
+
 * Xena paper https://www.nature.com/articles/s41587-020-0546-8
 * xenaPython https://github.com/ucscXena/xenaPython
 * Xena data format https://ucsc-xena.gitbook.io/project/local-xena-hub/data-format-specifications
