@@ -1,4 +1,4 @@
-# Run [GSEA (Gene set enrichment analysis)](https://www.gsea-msigdb.org/gsea/index.jsp)
+# Run [GSEA (Gene Set Enrichment Analysis)](https://www.gsea-msigdb.org/gsea/index.jsp)
 ## Motivation
 Xena users want to run GSEA from Xena but we don't know what exactly is involved with running it. Student will be investigating the feasibility of providing this functionality.
 
