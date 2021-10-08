@@ -11,38 +11,38 @@ Read documentation on GSEA, install necessary software, run GSEA stand alone in 
 ## Skills acquired through mentorship
 Able to read documentation and follow examples in documentation, how to download data from Xena, how to format data for GSEA. Become an intermediate user of GSEA
 
-## Resource
-* GSEA paper https://www.pnas.org/content/102/43/15545
-* GSEA website https://www.gsea-msigdb.org/gsea/index.jsp
-* GSEA user guide https://www.gsea-msigdb.org/gsea/doc/GSEAUserGuideFrame.html
-* java 11 download and installation http://jdk.java.net/java-se-ri/11
+## Resources to get started
+* GSEA paper: https://www.pnas.org/content/102/43/15545
+* GSEA website: https://www.gsea-msigdb.org/gsea/index.jsp
+* GSEA user guide: https://www.gsea-msigdb.org/gsea/doc/GSEAUserGuideFrame.html
+* java 11 download and installation: http://jdk.java.net/java-se-ri/11
 
 
 ***
 
-# Add an option to Xena's Differential Gene Expression Analysis Jupyter notebook appyter to run the analysis for just TFs, non-coding RNAs.
+# Add an option to Xena's Differential Gene Expression Analysis Jupyter notebook appyter to run the analysis for just TFs or non-coding RNAs, in addition to the current option of all genes.
 
 ## Motivation
 Xena users like our Differential Gene Expression Analysis (DEA), but want to limit the analysis from genome-wide (all genes) to only Transcription Factors (TF) or non-coding RNAs.
 
 ## Goal
-You will add a new dropdown option under the "Advanced Parameters for Differential Gene Expression Analysis" section of the appyter to allow user to limit the analysis to just TFs or non-coding RNAs. The default selection is "all genes".
+Add a new dropdown option under the "Advanced Parameters for Differential Gene Expression Analysis" section of the appyter to allow user to limit the analysis to just TFs or non-coding RNAs. The default selection is "all genes".
 
-This project needs you to build both the front-end UI element, as well as the backend functions. You need to have a good understanding of how appyter and jupyter notebook work, clone the existing Xena DEA appyter git code repo, deploy it on your own computer (your sandbox), modified the code, test in your own sandbox. In order to fully test your code, you will also need to deploy your own Xena Browser client in in your own sandbox environment, and make minor modifications.
+Student will need to build both the front-end UI element and the backend functions. Student will become comfortable with appyters, jupyter notebooks. They will clone the existing Xena DEA appyter git code repo, deploy it on their own computer (their sandbox), modify the code with additional functionality, and test in their own sandbox within a test version of the Xena Browser code.
 
 ## Required Skills: basic command line, basic python, basic molecular biology
 
 ## Skills needed to complete the project, could be acquired through mentorship
-* Understanding and basic coding in jupyter notebooks
-* Understanding of the Appyter tool, deploy Appyter, be able to add widgets to an existing Appyter app (to filter from a list of genes)
-* Understanding of what are TFs and non-coding RNAs
+* Basic coding in jupyter notebooks
+* Understand the Appyter tool. Be able to deploy Appyter and add widgets to an existing Appyter app (to filter from a list of genes)
+* Understand what are TFs and non-coding RNAs
 * Ability to dynamically obtain the list of TFs and non-coding RNAs stored in files
-* Understand and use of Git code repository
+* Understand and use a Git code repository
 * Install node, npm, and run your own Xena Browser sandbox 
 
-## Resource
+## Resources to get started
 
-* Jupyter notebook
+* Jupyter notebook: coming
 * Appyter paper: https://www.sciencedirect.com/science/article/pii/S2666389921000234
 * Maayan lab original DEA appyter web site: https://appyters.maayanlab.cloud/#/Bulk_RNA_seq
 * Create Appyter documentation: https://appyters.maayanlab.cloud/#/creating-appyters/
@@ -50,10 +50,9 @@ This project needs you to build both the front-end UI element, as well as the ba
 * Intro to Appyter: https://appyters.maayanlab.cloud/#/what-is-an-appyter/
 * Xena DEA analysis website: http://analysis.xenahubs.net
 * Xena DEA code at Github: https://github.com/ucscXena/Xena_DE_Analysis_Pipeline
-* TFs
-* non-coding RNAs
-* Jing will point students to where they can find the list of TFs and non-coding RNAs
-* Git
+* TFs: coming
+* non-coding RNAs: coming
+* Git: coming
 * Xena Browser git repo: https://github.com/ucscXena/ucsc-xena-client
 
 ***
@@ -62,17 +61,17 @@ This project needs you to build both the front-end UI element, as well as the ba
 
 ## Motivation
 
-Many Xena's datasets are data matrix of probes by samples, e.g. exon expression, gene expression.  Often these matrices have an associated probeMap that specifies the probe to gene mapping, and where the probes are on the genome. Ideally the data matrix and its probeMap has a 100% match. But that's often not the case.  But we don't have know the extend of the mismatch. If there is a mismatch, those probes may not be displaying on the browser because they are not included in the probeMaps. In addition, large mismatch indicates the associated probeMap is wrong, and needs to be updated. Therefore, we need to have a clear picture of the overlap status between data matrix and the probeMap for all Xena data matrixes.
+Many of Xena's datasets are data matrix of probes by samples, e.g. exon expression, gene expression.  Often these matrices have an associated probeMap that specifies the probe to gene mapping, and where the probes are on the genome. Ideally the data matrix and its probeMap has a 100% match. But that's often not the case.  But we don't have know the extend of the mismatch. If there is a mismatch, those probes may not be displaying on the browser because they are not included in the probeMaps. In addition, large mismatch indicates the associated probeMap is wrong and may need to be updated. Therefore, we need to have a clear picture of the overlap status between data matrix and the probeMap for all Xena data matrixes.
 
 ## Goal
-Write a command line python program to evaluate all Xena dataset matrices (those that come with probeMaps) to determine the overlap of their probes with their associated probeMaps. Present results in a table-format, saved as an output file with the following columns
+Write a command line python program to evaluate all Xena dataset matrices with probeMaps to determine the overlap of their probes with their associated probeMaps. Present results in a table-format, saved as an output file with the following columns:
 * Name of the data matrix
 * Data hub of the data matrix
 * Name of the probeMap
 * % data matrix probe found in probeMap
 * % probe in probeMap found in data matrix
 
-If there is still time, you further convert the python program into a Google Colab Jupyter Notebook program, share it with us, so that the Xena team can run it periodically through Colab 
+Student may optionally convert the python program into a Google Colab Jupyter Notebook program, so that the Xena team can run it periodically through Colab 
 
 ## Required Skills: basic command line, basic python
 
@@ -84,12 +83,12 @@ If there is still time, you further convert the python program into a Google Col
 * Jupyter Notebook
 * Google Colab
  
-## Resource
+## Resources to get started
 
-* Xena paper https://www.nature.com/articles/s41587-020-0546-8
-* xenaPython https://github.com/ucscXena/xenaPython
-* Xena data format https://ucsc-xena.gitbook.io/project/local-xena-hub/data-format-specifications
-* Xena probeMap https://ucsc-xena.gitbook.io/project/local-xena-hub/loading-data-from-the-command-line#probemap
-* Python
-* Jupyter Notebook
-* Google Colaboratory (Colab) https://colab.research.google.com
+* Xena paper: https://www.nature.com/articles/s41587-020-0546-8
+* xenaPython: https://github.com/ucscXena/xenaPython
+* Xena data format: https://ucsc-xena.gitbook.io/project/local-xena-hub/data-format-specifications
+* Xena probeMap: https://ucsc-xena.gitbook.io/project/local-xena-hub/loading-data-from-the-command-line#probemap
+* Python: coming
+* Jupyter Notebook:
+* Google Colaboratory (Colab): https://colab.research.google.com
