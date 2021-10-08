@@ -15,7 +15,12 @@ We are a team of 3 people:
 # More information
 * Interns must commit to 10-12 hours per week, schedule to be determined in consultation with the Xena mentor team.
 * We will provide a laptop for working on the project, as well as any cloud compute credits needed.
+* We will provide quarterly scholarship for participating student. 
 * Winter 2022 will be completely virtual with no in-person meetings, except for picking up the laptop. Future quarters will be evaluated on a per-quarter basis.
 * Jing Zhu will be the lead mentor, with co-mentors Mary Goldman and [Zia Isola](https://ucscgenomics.soe.ucsc.edu/humans-of-bsoe-meet-zia-isola/), Director of the UCSC Genomics Institute Office of Diversity Programs.
 * Students are expected to meet weekly with the Xena Team and Jing Zhu.
 * Students are expected to attend 3 [RMI](https://ucscgenomics.soe.ucsc.edu/diversity/uc-santa-cruz-genomics-institutes-research-mentoring-internship-program/) events a quarter.
+* Quarterly evaluation is required for both student and mentor.
+
+# Length of mentorship
+Each student enter the mentorship initially for one academic quarter.  If the first quarter works out for both the student and mentor, student will be offered to continue to stay on, with a strong possibility to last till graduation. Continuation is conditioned upon mutually satisfactory quarterly evaluation.
