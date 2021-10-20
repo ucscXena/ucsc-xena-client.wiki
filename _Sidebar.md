@@ -6,6 +6,8 @@
 
 [Project Ideas](https://github.com/ucscXena/ucsc-xena-client/wiki/Project-ideas-for-Mentorship-for-Underrepresented-students)
 
+[Resources](https://github.com/ucscXena/ucsc-xena-client/wiki/Resources-for-Xena-Mentorship)
+
 # Google Summer of Code projects
 [2019: Update GDC Data Ingestion Pipeline and Run](https://github.com/ucscXena/ucsc-xena-client/wiki/Update-GDC-Data-Ingestion-Pipeline-and-Run)
 
