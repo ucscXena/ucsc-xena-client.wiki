@@ -1,21 +1,27 @@
 # Run [GSEA (Gene Set Enrichment Analysis)](https://www.gsea-msigdb.org/gsea/index.jsp)
 
 ## Motivation
+
 Xena users want to run GSEA from Xena but we don't know what exactly is involved with running it. Student will be investigating the feasibility of providing this functionality.
 
 ## Goal
+
 Read documentation on GSEA, install necessary software, run GSEA stand alone in command line mode, report run time, memory usage, and format of results. Evaluate GSEA on datasets of various sample sizes, e.g. a TCGA BRCA gene expression dataset (~1K samples) between ER+ and ER-, TCGA GBM gene expression (~500 samples) dataset, etc
 
 ## Required Skills: Be able to install java 11 (if not already on your computer), run java program on command line, basic command line, basic python
 
-## Skills acquired through mentorship
-Able to read documentation and follow examples in documentation, how to download data from Xena, how to format data for GSEA. Become an intermediate user of GSEA
+## Skills needed to complete the project, either acquired during mentorship or from previous experience
+
+* Able to read documentation and follow examples in documentation
+* How to download data from Xena
+* How to format data for GSEA
+* Become an intermediate user of GSEA
 
 ## Resources to get started
+
 * GSEA paper: https://www.pnas.org/content/102/43/15545
 * GSEA website: https://www.gsea-msigdb.org/gsea/index.jsp
 * GSEA user guide: https://www.gsea-msigdb.org/gsea/doc/GSEAUserGuideFrame.html
-* java 11 download and installation: http://jdk.java.net/java-se-ri/11
 
 
 ***
@@ -23,16 +29,19 @@ Able to read documentation and follow examples in documentation, how to download
 # Add an option to Xena's Differential Gene Expression Analysis Jupyter notebook appyter to run the analysis for just TFs or non-coding RNAs, in addition to the current option of all genes.
 
 ## Motivation
+
 Xena users like our Differential Gene Expression Analysis (DEA), but want to limit the analysis from genome-wide (all genes) to only Transcription Factors (TF) or non-coding RNAs.
 
 ## Goal
+
 Add a new dropdown option under the "Advanced Parameters for Differential Gene Expression Analysis" section of the appyter to allow user to limit the analysis to just TFs or non-coding RNAs. The default selection is "all genes".
 
 Student will need to build both the front-end UI element and the backend functions. Student will become comfortable with appyters, jupyter notebooks. They will clone the existing Xena DEA appyter git code repo, deploy it on their own computer (their sandbox), modify the code with additional functionality, and test in their own sandbox within a test version of the Xena Browser code.
 
 ## Required Skills: basic command line, basic python, basic molecular biology
 
-## Skills needed to complete the project, could be acquired through mentorship
+## Skills needed to complete the project, either acquired during mentorship or from previous experience
+
 * Basic coding in jupyter notebooks
 * Understand the Appyter tool. Be able to deploy Appyter and add widgets to an existing Appyter app (to filter from a list of genes)
 * Understand what are TFs and non-coding RNAs
@@ -42,7 +51,6 @@ Student will need to build both the front-end UI element and the backend functio
 
 ## Resources to get started
 
-* Jupyter notebook: coming
 * Appyter paper: https://www.sciencedirect.com/science/article/pii/S2666389921000234
 * Maayan lab original DEA appyter web site: https://appyters.maayanlab.cloud/#/Bulk_RNA_seq
 * Create Appyter documentation: https://appyters.maayanlab.cloud/#/creating-appyters/
@@ -52,7 +60,6 @@ Student will need to build both the front-end UI element and the backend functio
 * Xena DEA code at Github: https://github.com/ucscXena/Xena_DE_Analysis_Pipeline
 * TFs: coming
 * non-coding RNAs: coming
-* Git: coming
 * Xena Browser git repo: https://github.com/ucscXena/ucsc-xena-client
 
 ***
@@ -64,6 +71,7 @@ Student will need to build both the front-end UI element and the backend functio
 Many of Xena's datasets are data matrix of probes by samples, e.g. exon expression, gene expression.  Often these matrices have an associated probeMap that specifies the probe to gene mapping, and where the probes are on the genome. Ideally the data matrix and its probeMap has a 100% match. But that's often not the case.  But we don't have know the extend of the mismatch. If there is a mismatch, those probes may not be displaying on the browser because they are not included in the probeMaps. In addition, large mismatch indicates the associated probeMap is wrong and may need to be updated. Therefore, we need to have a clear picture of the overlap status between data matrix and the probeMap for all Xena data matrixes.
 
 ## Goal
+
 Write a command line python program to evaluate all Xena dataset matrices with probeMaps to determine the overlap of their probes with their associated probeMaps. Present results in a table-format, saved as an output file with the following columns:
 * Name of the data matrix
 * Data hub of the data matrix
@@ -75,7 +83,7 @@ Student may optionally convert the python program into a Google Colab Jupyter No
 
 ## Required Skills: basic command line, basic python
 
-## Skills acquired
+## Skills needed to complete the project, either acquired during mentorship or from previous experience
 
 * Advanced python
 * Query Xena database using xenaPython API
@@ -89,6 +97,4 @@ Student may optionally convert the python program into a Google Colab Jupyter No
 * xenaPython: https://github.com/ucscXena/xenaPython
 * Xena data format: https://ucsc-xena.gitbook.io/project/local-xena-hub/data-format-specifications
 * Xena probeMap: https://ucsc-xena.gitbook.io/project/local-xena-hub/loading-data-from-the-command-line#probemap
-* Python: coming
-* Jupyter Notebook:
 * Google Colaboratory (Colab): https://colab.research.google.com
