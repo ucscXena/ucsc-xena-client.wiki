@@ -8,7 +8,7 @@ Xena users want to run GSEA from Xena but we don't know what exactly is involved
 
 Read documentation on GSEA, install necessary software, run GSEA stand alone in command line mode, report run time, memory usage, and format of results. Evaluate GSEA on datasets of various sample sizes, e.g. a TCGA BRCA gene expression dataset (~1K samples) between ER+ and ER-, TCGA GBM gene expression (~500 samples) dataset, etc
 
-## Required Skills: Be able to install java 11 (if not already on your computer), run java program on command line, basic command line, basic python
+## Required Skills: Be able to install java 11 (if not already on your computer), run java program on command line, basic command line, basic python. Will NOT required coding in java.
 
 ## Skills needed to complete the project, either acquired during mentorship or from previous experience
 
