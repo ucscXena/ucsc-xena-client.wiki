@@ -16,7 +16,7 @@ We are a team of 3 people:
 * Brian Craft - lead software architect
 
 # More information
-* Interns must commit to 10-12 hours per week, schedule to be determined in consultation with the Xena mentor team.
+* Interns must commit to 10-15 hours per week, schedule to be determined in consultation with the Xena mentor team.
 * We will provide a laptop for working on the project, as well as any cloud compute credits needed.
 * We will provide a quarterly stipend for participating student ($3,500 for an academic quarter and $4,500 for a summer quarter)
 * Winter 2022 will be completely virtual with no in-person meetings, except for picking up the laptop. Future quarters will be evaluated on a per-quarter basis.
