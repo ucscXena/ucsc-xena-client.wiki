@@ -1,27 +1,26 @@
-# Run [GSEA (Gene Set Enrichment Analysis)](https://www.gsea-msigdb.org/gsea/index.jsp)
+# Run [blitzGSEA (Gene Set Enrichment Analysis)](https://pubmed.ncbi.nlm.nih.gov/35143610/)
 
 ## Motivation
 
-Xena users want to run GSEA from Xena but we don't know what exactly is involved with running it. Student will be investigating the feasibility of providing this functionality.
+Xena users want to run GSEA from Xena. We are currently investigating running GSEA for Xena users by collecting run time and memory usage statistics. To compare, the student will be investigating running blitzGSEA, which is touted as being faster than [GSEA](https://www.gsea-msigdb.org/gsea/index.jsp). Student will test if this is so.
 
 ## Goal
 
-Read documentation on GSEA, install necessary software, run GSEA stand alone in command line mode, report run time, memory usage, and format of results. Evaluate GSEA on datasets of various sample sizes, e.g. a TCGA BRCA gene expression dataset (~1K samples) between ER+ and ER-, TCGA GBM gene expression (~500 samples) dataset, etc
+Read documentation on blitzGSEA, install necessary software, run blitzGSEA stand alone in command line mode, report run time, memory usage, and format of results. Evaluate blitzGSEA on datasets of various sample sizes, e.g. a TCGA BRCA gene expression dataset (~1K samples) between ER+ and ER-, TCGA GBM gene expression (~500 samples) dataset, etc
 
-## Required Skills: Be able to install java 11 (if not already on your computer), run java program on command line, basic command line, basic python. Will NOT required coding in java.
+## Required Skills: Be able to run a python program, basic command line, basic python. 
 
 ## Skills needed to complete the project, either acquired during mentorship or from previous experience
 
 * Able to read documentation and follow examples in documentation
 * How to download data from Xena
-* How to format data for GSEA
-* Become an intermediate user of GSEA
+* How to format data for blitzGSEA
+* Become an intermediate user of blitzGSEA
 
 ## Resources to get started
 
-* GSEA paper: https://www.pnas.org/content/102/43/15545
-* GSEA website: https://www.gsea-msigdb.org/gsea/index.jsp
-* GSEA user guide: https://www.gsea-msigdb.org/gsea/doc/GSEAUserGuideFrame.html
+* blitzGSEA paper: https://pubmed.ncbi.nlm.nih.gov/35143610/
+* blitzGSEA github: https://github.com/MaayanLab/blitzgsea
 
 
 ***
