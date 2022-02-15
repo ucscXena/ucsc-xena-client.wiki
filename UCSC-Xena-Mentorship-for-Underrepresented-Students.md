@@ -24,6 +24,7 @@ We are a team of 3 people:
 
 # Expectations
 * Students are expected to be able to work and learn independently with some guidance from mentors.
+* Students are expected to have some programming experience, either from a class or self-taught.
 * Students are not expected to know how to do all aspects of a project but they *are* expected to attempt to research answer questions on their own and to frequently ask questions.
 * Students are expected to meet weekly with Jing Zhu and to check in at least twice a week on Slack.
 * Students are expected to attend 3 [RMI](https://ucscgenomics.soe.ucsc.edu/diversity/uc-santa-cruz-genomics-institutes-research-mentoring-internship-program/) events a quarter.
