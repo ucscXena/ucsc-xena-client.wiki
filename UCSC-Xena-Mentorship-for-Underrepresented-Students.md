@@ -21,9 +21,13 @@ We are a team of 3 people:
 * We will provide a quarterly stipend for participating student ($3,500 for an academic quarter and $4,500 for a summer quarter)
 * Winter 2022 will be completely virtual with no in-person meetings, except for picking up the laptop. Future quarters will be evaluated on a per-quarter basis.
 * Jing Zhu will be the lead mentor, with co-mentors Mary Goldman and [Zia Isola](https://ucscgenomics.soe.ucsc.edu/humans-of-bsoe-meet-zia-isola/), Director of the UCSC Genomics Institute Office of Diversity Programs.
-* Students are expected to meet weekly with the Xena Team and Jing Zhu.
+
+# Expectations
+* Students are expected to be able to work and learn independently with some guidance from mentors.
+* Students are not expected to know how to do all aspects of a project but they *are* expected to attempt to research answer questions on their own and to frequently ask questions.
+* Students are expected to meet weekly with Jing Zhu and to check in at least twice a week on Slack.
 * Students are expected to attend 3 [RMI](https://ucscgenomics.soe.ucsc.edu/diversity/uc-santa-cruz-genomics-institutes-research-mentoring-internship-program/) events a quarter.
-* Quarterly evaluation is required for both student and mentor.
+* Two evaluations are required for both student and mentor each quarter: one at the mid-point and another at the end of the quarter.
 
 # Length of mentorship
 Each student enter the mentorship initially for one academic quarter.  If the first quarter works out for both the student and mentor, student will be offered to continue to stay on, with a strong possibility to last till graduation. Continuation is conditioned upon mutually satisfactory quarterly evaluation.
