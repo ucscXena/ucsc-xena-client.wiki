@@ -14,7 +14,8 @@ Xena users want to run GSEA from Xena. We are currently investigating running GS
 **2. Evaluate blitzGSEA results on TCGA Breast Cancer differential gene expression dataset (500 samples) between ER+ and ER-, between basal and luminal subtypes**
 * > Mentor will provide the two differential gene expression signature files
 * > Mentor will provide three genesets files which all need to be reformatted according to blitzGSEA input requirement.
-* > Run total of six analyses ( 2 signatures x 3 genesets files) using the script you create above and provide mentor the 6 sets of results.
+* > Run total of six analyses ( 2 signatures x 3 genesets files) using the script you create above and provide mentor the 6 sets of results. 
+* > Record run time and memory usage of the 6 runs. Hint: use GNU time command line tool.
 * > Mentor and mentee evaluate the results together to check if they are biologically sound.
 
 **3. Investigate enrichr libraries**
