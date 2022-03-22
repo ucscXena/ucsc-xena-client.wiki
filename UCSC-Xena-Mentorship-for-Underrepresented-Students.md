@@ -33,7 +33,7 @@ We are a team of 3 people:
 * Students are expected to check in at least twice a week on Slack.
 * Two evaluations are required for both student and mentor each quarter: one at the mid-point and another at the end of the quarter.
 
-* If a student is in the [RMI](https://ucscgenomics.soe.ucsc.edu/diversity/uc-santa-cruz-genomics-institutes-research-mentoring-internship-program/) program, students are expected to attend 3 events a quarter. If not, it is recommended.
+* If a student is in the [RMI](https://ucscgenomics.soe.ucsc.edu/diversity/uc-santa-cruz-genomics-institutes-research-mentoring-internship-program/) program, students are expected to attend 3 events a quarter. If not, attending RMI events are recommended.
 
 # Length of mentorship
 Each student enter the mentorship initially for one academic quarter.  If the first quarter works out for both the student and mentor, student will be offered to continue to stay on, with a strong possibility to last till graduation. Continuation is conditioned upon mutually satisfactory quarterly evaluation.
