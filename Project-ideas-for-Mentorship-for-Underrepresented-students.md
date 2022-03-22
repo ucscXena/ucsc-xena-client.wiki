@@ -7,10 +7,10 @@ Xena users want to run GSEA from Xena. We are currently investigating running GS
 ## Goals and Tasks
 
 * Read documentation on blitzGSEA, install blitzGSEA module, run blitzGSEA using the documentation example. Present to the mentor:
-** how to run blitzGSEA, function call to you use to run the analysis, hint: result = blitz.gsea(signature, library)
-** input are needed to run blitz.gsea , you need to show the file format for signature data file (e.g.  "ageing_muscle_gtex.tsv").
-** Show the "library" data format 
-** What type of results are available.  Hint: check out the object "result", maybe the even the code, to see what you can find about "result", that can be generated as output. In the original GSEA, there is a table of stats for all the genesets in the library, is this also available?   
+* > how to run blitzGSEA, function call to you use to run the analysis, hint: result = blitz.gsea(signature, library)
+* > input are needed to run blitz.gsea , you need to show the file format for signature data file (e.g.  "ageing_muscle_gtex.tsv").
+* > Show the "library" data format 
+* > What type of results are available.  Hint: check out the object "result", maybe the even the code, to see what you can find about "result", that can be generated as output. In the original GSEA, there is a table of stats for all the genesets in the library, is this also available?   
  
 * Evaluate blitzGSEA on datasets of various sample sizes, e.g. a TCGA BRCA gene expression dataset (~1K samples) between ER+ and ER-, TCGA GBM gene expression (~500 samples) dataset, etc
 
