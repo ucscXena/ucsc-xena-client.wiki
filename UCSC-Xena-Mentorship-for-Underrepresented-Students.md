@@ -30,7 +30,7 @@ We are a team of 3 people:
 * Students are expected to have some programming experience, either from a class or self-taught.
 * Students are not expected to know how to do all aspects of a project but they *are* expected to attempt to research answer questions on their own and to frequently ask questions.
 * Students are expected to meet weekly with Jing Zhu and to check in at least twice a week on Slack.
-* If a student is in the [RMI] (https://ucscgenomics.soe.ucsc.edu/diversity/uc-santa-cruz-genomics-institutes-research-mentoring-internship-program/) program, students are expected to attend 3 events a quarter. If not, it is recommended.
+* If a student is in the [RMI](https://ucscgenomics.soe.ucsc.edu/diversity/uc-santa-cruz-genomics-institutes-research-mentoring-internship-program/) program, students are expected to attend 3 events a quarter. If not, it is recommended.
 * Two evaluations are required for both student and mentor each quarter: one at the mid-point and another at the end of the quarter.
 
 # Length of mentorship
