@@ -10,7 +10,7 @@ Read documentation on blitzGSEA, install necessary software, run blitzGSEA stand
 
 ## Required Skills
 * Be able to run a python program, basic command line.
-* Intermediate python fluency, have the ability to read the [blitzGSEA code] (https://github.com/MaayanLab/blitzgsea)
+* Intermediate python fluency, have the ability to read the [blitzGSEA code](https://github.com/MaayanLab/blitzgsea)
 * Able to read documentation and follow examples in documentation
 * Able to read blitzGSEA paper and understand most of it, ask questions for the part that don't understand.
 
