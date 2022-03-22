@@ -9,7 +9,8 @@ Xena users want to run GSEA from Xena. We are currently investigating running GS
 Read documentation on blitzGSEA, install necessary software, run blitzGSEA stand alone in command line mode, report run time, memory usage, and format of results. Evaluate blitzGSEA on datasets of various sample sizes, e.g. a TCGA BRCA gene expression dataset (~1K samples) between ER+ and ER-, TCGA GBM gene expression (~500 samples) dataset, etc
 
 ## Required Skills: 
-* Be able to run a python program, basic command line, basic python scripting. 
+* Be able to run a python program, basic command line.
+* Intermediate python fluency
 * Able to read documentation and follow examples in documentation
 * Able to read blitzGSEA paper and understand most of it, ask questions for the part that don't understand.
 
