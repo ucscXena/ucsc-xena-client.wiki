@@ -31,7 +31,8 @@ We are a team of 3 people:
 * Students are not expected to know how to do all aspects of a project but they *are* expected to attempt to research answer questions on their own and to frequently ask questions.
 * Students are expected to meet weekly with Jing Zhu to present weekly work progress using a mix of slide presentation and screenshots of the results, as well as show follow up (e.g. problems fixed) based on feedbacks given from the previous meeting(s) or through slack.  
 * Students are expected to check in at least twice a week on Slack.
-* At the beginning of a project, students are expected to write a proposal of the project after discussing with mentor, proposal final draft need to be approved by mentor. At the end of a project, students are expected to add a result section to complete a report, which also need to be approved by the mentor. A discussion section can also be added if there are additional thoughts, alternative method etc.  
+* Proposal and report: 
+At the beginning of a project, students are expected to write a proposal of the project after discussing with mentor, proposal (introduction section for why do you do this project, timeline section for plan of work), final draft need to be approved by mentor. At the end of a project, students are expected to add a result section to complete a report, which also need to be approved by the mentor. A discussion section can also be added if there are additional thoughts, alternative method etc.  
 * Two evaluations are required for both student and mentor each quarter: one at the mid-point and another at the end of the quarter.
 
 * If a student is in the [RMI](https://ucscgenomics.soe.ucsc.edu/diversity/uc-santa-cruz-genomics-institutes-research-mentoring-internship-program/) program, students are expected to attend 3 events a quarter. If not, attending RMI events are recommended.
