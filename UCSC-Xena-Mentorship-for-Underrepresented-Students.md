@@ -29,7 +29,7 @@ We are a team of 3 people:
 * Students are expected to be able to work and learn independently with some guidance from mentors.
 * Students are expected to have some programming experience, either from a class or self-taught.
 * Students are not expected to know how to do all aspects of a project but they *are* expected to attempt to research answer questions on their own and to frequently ask questions.
-* Students are expected to meet weekly with Jing Zhu to present weekly work progress using a mix of slide presentation and screenshots of the results, as well as show follow up (e.g. problems fixed) based on feedbacks given from the previous meeting(s) or through slack.  
+* Students are expected to meet weekly with Jing Zhu to present weekly work progress using a mix of slide presentation and screenshots of the results, as well as follow up on feedbacks given from the previous meeting(s) or through slack (e.g. problems fixed).  
 * Students are expected to check in at least twice a week on Slack.
 * Proposal and report: 
 At the beginning of a project, students are expected to write a proposal of the project after discussing with mentor, proposal (introduction section for why do you do this project, timeline section for plan of work), final draft need to be approved by mentor. At the end of a project, students are expected to add a result section to complete a report, which also need to be approved by the mentor. A discussion section can also be added if there are additional thoughts, alternative method etc.  
