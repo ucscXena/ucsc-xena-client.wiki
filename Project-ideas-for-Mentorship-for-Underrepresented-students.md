@@ -4,9 +4,15 @@
 
 Xena users want to run GSEA from Xena. We are currently investigating running GSEA for Xena users by collecting run time and memory usage statistics. To compare, the student will be investigating running blitzGSEA, which is touted as being much faster than [original GSEA](https://www.gsea-msigdb.org/gsea/index.jsp). Student will test if this is so, and record runtime and memory usage. Since blitzGSEA is a different tool, we also need to evaluate the results produced by blitzGSEA, to help us to determine whether we can use the results it produces, do they make biological sense. Student will run blitzGSEA, investigate what types of results can be generated, present the results. Student will work with mentor together to evaluate if the results makes biology sense.
 
-## Goals
+## Goals and Tasks
 
-Read documentation on blitzGSEA, install necessary software, run blitzGSEA stand alone in command line mode, report run time, memory usage, and format of results. Evaluate blitzGSEA on datasets of various sample sizes, e.g. a TCGA BRCA gene expression dataset (~1K samples) between ER+ and ER-, TCGA GBM gene expression (~500 samples) dataset, etc
+* Read documentation on blitzGSEA, install blitzGSEA module, run blitzGSEA using the documentation example. Present to the mentor:
+** how to run blitzGSEA, function call to you use to run the analysis, hint: result = blitz.gsea(signature, library)
+** input are needed to run blitz.gsea , you need to show the file format for signature data file (e.g.  "ageing_muscle_gtex.tsv").
+** Show the "library" data format 
+** What type of results are available.  Hint: check out the object "result", maybe the even the code, to see what you can find about "result", that can be generated as output. In the original GSEA, there is a table of stats for all the genesets in the library, is this also available?   
+ 
+* Evaluate blitzGSEA on datasets of various sample sizes, e.g. a TCGA BRCA gene expression dataset (~1K samples) between ER+ and ER-, TCGA GBM gene expression (~500 samples) dataset, etc
 
 ## Required Skills
 * Be able to run a python program, basic command line.
