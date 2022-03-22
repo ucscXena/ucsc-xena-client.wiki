@@ -17,6 +17,7 @@ Read documentation on blitzGSEA, install necessary software, run blitzGSEA stand
 * How to download data from MsigDB and other geneset databases
 * How to format download geneset data as input for blitzGSEA
 * Become an intermediate user of blitzGSEA
+* Measure cpu and memory usaage
 
 ## Resources to get started
 
