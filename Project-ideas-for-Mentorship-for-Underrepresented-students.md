@@ -18,7 +18,7 @@ Xena users want to run GSEA from Xena. We are currently investigating running GS
 * > Mentor and mentee evaluate the results together to check if they are biologically sound.
 
 **3. Investigate enrichr libraries**
-* >In the doc, blitz.enrichr.print_libraries() function list available gene set libraries in Enrichr. Present to the mentor the list of library. Check out blitz.enrichr.get_library("KEGG_2021_Human") function to see what info you can get regarding each of the libraries, such as any descriptive name of the library, number of genesets in each library.
+* >In the doc, blitz.enrichr.print_libraries() function list available gene set libraries in Enrichr. Present to the mentor the list of libraries. Check out blitz.enrichr.get_library("KEGG_2021_Human") function to see what info you can get regarding each of the libraries, such as any descriptive name of the library, number of genesets in each library.
 
 ## Required Skills
 * Be able to run a python program, basic command line, basic python scripting
