@@ -6,12 +6,12 @@ Xena users want to run GSEA from Xena. We are currently investigating running GS
 
 ## Goals and Tasks
 
-* Read documentation on blitzGSEA, install blitzGSEA module, run blitzGSEA using the documentation example. Present to the mentor:
+1.  Read documentation on blitzGSEA, install blitzGSEA module, run blitzGSEA using the documentation example. Present to the mentor:
 * > how to run blitzGSEA, function call to you use to run the analysis, hint: result = blitz.gsea(signature, library)
 * > what inputs are needed to run blitz.gsea , show the file format for signature data file (e.g.  "ageing_muscle_gtex.tsv"), and show the "library" data format
 * > What type of results are available.  Hint: The doc shows a few plots, is there some non-graphically results that can be generated? Check out the object "result", maybe the even the code, to see what you can find about "result". In the original GSEA, there is a table of stats for all the genesets in the library, can you get this full table? If so, write a script needed to generate the full table result.
  
-* Evaluate blitzGSEA results on TCGA Breast Cancer differential gene expression dataset (500 samples) between ER+ and ER-, between basal and luminal subtypes
+2. Evaluate blitzGSEA results on TCGA Breast Cancer differential gene expression dataset (500 samples) between ER+ and ER-, between basal and luminal subtypes
 * > Mentor will provide the two differential gene expression signature files
 * > Mentor will provide three genesets files which all need to be reformatted to blitzGSEA input requirements.
 * > Run total of six analysis runs ( 2 signatures x 3 genesets files) using scripts you wrote above and provide mentor the 6 sets of results.
