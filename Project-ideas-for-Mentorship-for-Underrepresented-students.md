@@ -26,10 +26,11 @@ Xena users want to run GSEA from Xena. We are currently investigating running GS
 * blitzGSEA paper: https://pubmed.ncbi.nlm.nih.gov/35143610/
 * blitzGSEA github: https://github.com/MaayanLab/blitzgsea
 
-## Example of the original GSEA output (pre-ranked method)
+## Example of the original GSEA output
 https://drive.google.com/drive/u/1/folders/1WWDIgOm69K8mnX5cwfOronVJYuJl_aEm
+
 Download the folder to you laptop.
-Table of statistics:
+Table of statistics: open the file _index.html_ in your web browser, click on the link labeled "_enrichment results in html_" (there are two in index.html)
 A detailed output for geneset: 
 
 ## Required Skills
