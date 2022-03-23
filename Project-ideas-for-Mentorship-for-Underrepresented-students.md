@@ -9,7 +9,7 @@ Xena users want to run GSEA from Xena. We are currently investigating running GS
 **1.  Read blitzGSEA documentation, install blitzGSEA module, run blitzGSEA using the documentation example. Present to the mentor:**
 * > How to run blitzGSEA, what function call to use to run the analysis, hint: result = blitz.gsea(signature, library)
 * > What inputs are needed to run blitz.gsea, show the file format for signature data file (e.g.  "ageing_muscle_gtex.tsv"), and show the "library" data format
-* > What type of results are available.  Hint: The doc shows a few plots, any non-graphically results that can be generated? Check out the object "result", maybe the even the code, to see what you can find out about "result". In the original GSEA, there is a [table of statistics](#TOS) for all the genesets in a given library, can you get this full table? If so, write a script to generate the full table result. In the original GSEA, for each of the most significant genesets, there is a detail output [link to a single geneset output, mentor will provide], is something like this available? If not, can you write a script to generate a similar output, for a single geneset? 
+* > What type of results are available.  Hint: The doc shows a few plots, any non-graphically results that can be generated? Check out the object "result", maybe the even the code, to see what you can find out about "result". In the original GSEA, there is a [table of statistics](#TOS) for all the genesets in a given library, can you get this full table? If so, write a script to generate the full table result. In the original GSEA, for each of the most significant genesets, there is a [detail output](#Detail), is something like this available? If not, can you write a script to generate a similar output, for a single geneset? 
  
 **2. Evaluate blitzGSEA results on TCGA Breast Cancer differential gene expression dataset (500 samples) between ER+ and ER-, between basal and luminal subtypes**
 * > Mentor will provide the two differential gene expression signature files. Hint: check to see if reformat is needed.
@@ -28,13 +28,13 @@ Xena users want to run GSEA from Xena. We are currently investigating running GS
 
 ## Example of the original GSEA output
 https://drive.google.com/drive/u/1/folders/1WWDIgOm69K8mnX5cwfOronVJYuJl_aEm Download the folder "**example GSEA pre-ranked output**" to you laptop
-
-* Table of statistics: in the folder, open the file "**index.html**" in your web browser, click on the link labeled "**enrichment results in html**" (there are two), and you will see this table
-<div id="TOS"></div>
+<div name="TOS"></div>
+Table of statistics: in the folder, open the file "index.html" in your web browser, click on the link labeled "enrichment results in html" (there are 2), and you will see this table
 
 ![image](https://user-images.githubusercontent.com/999493/159811956-55a17248-6259-434d-a893-08de3aa1e08f.png)
 
-* A detailed output for a single geneset: in the full table above, click on one of the "**Details...**" links (there are 20). There are two parts that are important: the first is the graphical output (left screenshot); the second is the list of genes, sorted by rank in the input differential gene expression signature (right screenshot).
+<div name="Detail"></div>
+A detailed output for a single geneset: in the full table above, click on one of the "**Details...**" links (there are 20). There are two parts that are important: the first is the graphical output (left screenshot); the second is the list of genes, sorted by rank in the input differential gene expression signature (right screenshot).
 <img src="https://user-images.githubusercontent.com/999493/159812226-4659f7e5-27cc-4814-91ef-3fe9cefedb03.png" width="45%"/> <img src="https://user-images.githubusercontent.com/999493/159812247-f5ec1c31-3ced-4b3f-b282-629308f0fa48.png" width="45%"/> 
 
 
