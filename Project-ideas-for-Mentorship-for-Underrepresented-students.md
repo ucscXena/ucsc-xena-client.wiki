@@ -30,10 +30,13 @@ Xena users want to run GSEA from Xena. We are currently investigating running GS
 https://drive.google.com/drive/u/1/folders/1WWDIgOm69K8mnX5cwfOronVJYuJl_aEm
 
 Download the folder "**example GSEA pre-ranked output**" to you laptop
-* Table of statistics: open the file "**index.html**" in your web browser, click on the link labeled "**enrichment results in html**" (there are two), and you will see the table
+* Table of statistics: open the file "**index.html**" in your web browser, click on the link labeled "**enrichment results in html**" (there are two), and you will see this table
 ![image](https://user-images.githubusercontent.com/999493/159811956-55a17248-6259-434d-a893-08de3aa1e08f.png)
 
-* A detailed output for a single geneset: in the full table above, click on one of the "**Details...**" links (there are 20).
+* A detailed output for a single geneset: in the full table above, click on one of the "**Details...**" links (there are 20). There are two parts that are important, the first is the graphical ouput
+![image](https://user-images.githubusercontent.com/999493/159812226-4659f7e5-27cc-4814-91ef-3fe9cefedb03.png)
+The second is the list of genes, sorted by rank in the input differential gene expression signature 
+![image](https://user-images.githubusercontent.com/999493/159812247-f5ec1c31-3ced-4b3f-b282-629308f0fa48.png)
 
 ## Required Skills
 * Be able to run a python program, basic command line, basic python scripting
