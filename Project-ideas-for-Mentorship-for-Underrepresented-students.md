@@ -31,7 +31,7 @@ https://drive.google.com/drive/u/1/folders/1WWDIgOm69K8mnX5cwfOronVJYuJl_aEm
 
 Download the folder "**example GSEA pre-ranked output**" to you laptop
 * Table of statistics: open the file "**index.html**" in your web browser, click on the link "**labeled _enrichment results**" in html (there are two), and you will see the table
-* A detailed output for geneset: 
+* A detailed output for a single geneset: in the full table above, click on one of the "**Details...**" links (there are 20).
 
 ## Required Skills
 * Be able to run a python program, basic command line, basic python scripting
