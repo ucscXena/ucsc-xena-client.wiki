@@ -2,7 +2,7 @@
 
 ## Motivation
 
-Xena users want to run GSEA from Xena. We are currently investigating running GSEA for Xena users by collecting run time and memory usage statistics. To compare, the student will be investigating running blitzGSEA, which is touted as being much faster than [original GSEA](https://www.gsea-msigdb.org/gsea/index.jsp). Student will test if this is so, and record runtime and memory usage. Since blitzGSEA is a different tool, we also need to evaluate the results produced by blitzGSEA, to help us to determine whether we can use the results it produces, do they make biological sense. Student will run blitzGSEA, investigate what types of results can be generated, present the results. Student will work with mentor together to evaluate if the results make biology sense.
+Xena users want to run GSEA from Xena. We are currently investigating running GSEA for Xena users by collecting run time and memory usage statistics. To compare, the student will be investigating running blitzGSEA, which is touted as being much faster than [original GSEA](https://www.gsea-msigdb.org/gsea/index.jsp). Student will test if this is so, and record runtime and memory usage. Since blitzGSEA is a different tool, we also need to evaluate the results produced by blitzGSEA, to help us to determine whether we can use the results it produces, whether they make biological sense. Student will run blitzGSEA, investigate what types of results can be generated, and present the results. Student will work with mentor together to evaluate if the results make biology sense.
 
 ## Goals and Tasks
 
