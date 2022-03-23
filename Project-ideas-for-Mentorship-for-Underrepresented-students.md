@@ -33,11 +33,8 @@ Download the folder "**example GSEA pre-ranked output**" to you laptop
 * Table of statistics: open the file "**index.html**" in your web browser, click on the link labeled "**enrichment results in html**" (there are two), and you will see this table
 ![image](https://user-images.githubusercontent.com/999493/159811956-55a17248-6259-434d-a893-08de3aa1e08f.png)
 
-* A detailed output for a single geneset: in the full table above, click on one of the "**Details...**" links (there are 20). There are two parts that are important: the first is the graphical output; the second is the list of genes, sorted by rank in the input differential gene expression signature.
-1             |  2
-:-------------------------:|:-------------------------:
-![image](https://user-images.githubusercontent.com/999493/159812226-4659f7e5-27cc-4814-91ef-3fe9cefedb03.png) |  ![image](https://user-images.githubusercontent.com/999493/159812247-f5ec1c31-3ced-4b3f-b282-629308f0fa48.png)
-
+* A detailed output for a single geneset: in the full table above, click on one of the "**Details...**" links (there are 20). There are two parts that are important: the first is the graphical output (left screenshot); the second is the list of genes, sorted by rank in the input differential gene expression signature (right screenshot).
+<img src="https://user-images.githubusercontent.com/999493/159812226-4659f7e5-27cc-4814-91ef-3fe9cefedb03.png" width="45%"/> <img src="https://user-images.githubusercontent.com/999493/159812247-f5ec1c31-3ced-4b3f-b282-629308f0fa48.png" width="45%"/> 
 
 
 ## Required Skills
