@@ -34,7 +34,7 @@ Table of statistics: in the folder, open the file "index.html" in your web brows
 ![image](https://user-images.githubusercontent.com/999493/159811956-55a17248-6259-434d-a893-08de3aa1e08f.png)
 
 <div name="Detail"></div>
-A detailed output for a single geneset: from the full html table above, click on one of links labeled "Details..." (there are 20). There are two parts in the geneset detail are important: the first (left screenshot)is the graphical output; the second (right screenshot) is the list of genes and their associated differential gene expression scores, sorted by the score. Scores are from the input differential gene expression signature file 
+A detailed output for a single geneset: from the full html table above, click on one of links labeled "Details..." (there are 20). There are two parts in the geneset detail are important: the first (left screenshot) is the graphical output; the second (right screenshot) is the list of genes and their associated differential gene expression scores, sorted by the score. Scores are from the input differential gene expression signature file.
 
 <img src="https://user-images.githubusercontent.com/999493/159812226-4659f7e5-27cc-4814-91ef-3fe9cefedb03.png" width="45%"/> <img src="https://user-images.githubusercontent.com/999493/159812247-f5ec1c31-3ced-4b3f-b282-629308f0fa48.png" width="45%"/> 
 
