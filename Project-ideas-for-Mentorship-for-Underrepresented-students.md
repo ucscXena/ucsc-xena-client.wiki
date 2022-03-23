@@ -29,9 +29,9 @@ Xena users want to run GSEA from Xena. We are currently investigating running GS
 ## Example of the original GSEA output
 https://drive.google.com/drive/u/1/folders/1WWDIgOm69K8mnX5cwfOronVJYuJl_aEm
 
-Download the folder "example GSEA pre-ranked output" to you laptop
-* Table of statistics: open the file "**index.html**" in your web browser, click on the link "**labeled _enrichment results**" in html (there are two)
-A detailed output for geneset: 
+Download the folder "**example GSEA pre-ranked output**" to you laptop
+* Table of statistics: open the file "**index.html**" in your web browser, click on the link "**labeled _enrichment results**" in html (there are two), and you will see the table
+* A detailed output for geneset: 
 
 ## Required Skills
 * Be able to run a python program, basic command line, basic python scripting
