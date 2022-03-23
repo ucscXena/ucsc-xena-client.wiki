@@ -7,9 +7,9 @@ Xena users want to run GSEA from Xena. We are currently investigating running GS
 ## Goals and Tasks
 
 **1.  Read blitzGSEA documentation, install blitzGSEA module, run blitzGSEA using the documentation example. Present to the mentor:**
-* > how to run blitzGSEA, what function call to use to run the analysis, hint: result = blitz.gsea(signature, library)
-* > what inputs are needed to run blitz.gsea, show the file format for signature data file (e.g.  "ageing_muscle_gtex.tsv"), and show the "library" data format
-* > What type of results are available.  Hint: The doc shows a few plots, any non-graphically results that can be generated? Check out the object "result", maybe the even the code, to see what you can find about "result". In the original GSEA, there is a table [link to the table, mentor will provide] of statistics for all the genesets in the library, can you get this full table? If so, write a script to generate the full table result. In the original GSEA, for each geneset, there is a detail output for the most significant genesets [link to a single geneset output, mentor will provide], is something like this available? If not, can you write a script to generate a similar output, for a single geneset? 
+* > How to run blitzGSEA, what function call to use to run the analysis, hint: result = blitz.gsea(signature, library)
+* > What inputs are needed to run blitz.gsea, show the file format for signature data file (e.g.  "ageing_muscle_gtex.tsv"), and show the "library" data format
+* > What type of results are available.  Hint: The doc shows a few plots, any non-graphically results that can be generated? Check out the object "result", maybe the even the code, to see what you can find out about "result". In the original GSEA, there is a table [link to the table, mentor will provide] of statistics for all the genesets in a given library, can you get this full table? If so, write a script to generate the full table result. In the original GSEA, for each of the most significant genesets, there is a detail output [link to a single geneset output, mentor will provide], is something like this available? If not, can you write a script to generate a similar output, for a single geneset? 
  
 **2. Evaluate blitzGSEA results on TCGA Breast Cancer differential gene expression dataset (500 samples) between ER+ and ER-, between basal and luminal subtypes**
 * > Mentor will provide the two differential gene expression signature files. Hint: check to see if reformat is needed.
@@ -20,6 +20,17 @@ Xena users want to run GSEA from Xena. We are currently investigating running GS
 
 **3. Investigate enrichr libraries**
 * >In the doc, blitz.enrichr.print_libraries() function list available gene set libraries in Enrichr. Present to the mentor the list of libraries. Check out blitz.enrichr.get_library("KEGG_2021_Human") function to see what info you can get regarding each of the libraries, such as any descriptive name of the library, number of genesets in each library.
+
+## Resources to get started
+
+* blitzGSEA paper: https://pubmed.ncbi.nlm.nih.gov/35143610/
+* blitzGSEA github: https://github.com/MaayanLab/blitzgsea
+
+## Example of the original GSEA output (pre-ranked method)
+https://drive.google.com/drive/u/1/folders/1WWDIgOm69K8mnX5cwfOronVJYuJl_aEm
+Download the folder to you laptop.
+Table of statistics:
+A detailed output for geneset: 
 
 ## Required Skills
 * Be able to run a python program, basic command line, basic python scripting
@@ -33,10 +44,6 @@ Xena users want to run GSEA from Xena. We are currently investigating running GS
 * Become an intermediate user of blitzGSEA
 * Measure cpu and memory usage
 
-## Resources to get started
-
-* blitzGSEA paper: https://pubmed.ncbi.nlm.nih.gov/35143610/
-* blitzGSEA github: https://github.com/MaayanLab/blitzgsea
 
 
 ***
