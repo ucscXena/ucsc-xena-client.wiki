@@ -12,7 +12,7 @@ Xena users want to run GSEA from Xena. We are currently investigating running GS
 * > What type of results are available.  Hint: The doc shows a few plots, any non-graphically results that can be generated? Check out the object "result", maybe the even the code, to see what you can find out about "result". In the original GSEA, there is a [table of statistics](#TOS) for all the genesets in a given library, can you get this full table? If so, write a script to generate the full table result. In the original GSEA, for each of the most significant genesets, there is a [detailed output](#Detail), is something like this available? If not, can you write a script to generate a similar output, for a single geneset? 
  
 **2. Evaluate blitzGSEA results on TCGA Breast Cancer differential gene expression dataset (500 samples) between ER+ and ER-, between basal and luminal subtypes**
-* > Mentor will provide the two differential gene expression signature files. Hint: check to see if reformat is needed.
+* > Mentor provides [two differential gene expression signature files](https://drive.google.com/drive/u/1/folders/13OerQH38lJ-0A7Hd_QYnC7nI5PE0opPA). Hint: check to see if reformat is needed.
 * > Mentor provides [three genesets library files](https://drive.google.com/drive/u/1/folders/15SWKrd_CRgsIxLreQdiyu-aD9ibCe04a) which all need to be reformatted according to blitzGSEA input requirement.
 * > Run total of six analyses ( 2 signatures x 3 genesets libraries) using the script you create above and provide mentor the 6 sets of results. 
 * > Record run time and memory usage of the 6 runs. Hint: use [GNU time](https://www.gnu.org/software/time/) command line tool, -v option will print out the memory usage and various timing parameters 
