@@ -1,4 +1,4 @@
-# Run [blitzGSEA (Gene Set Enrichment Analysis)](https://pubmed.ncbi.nlm.nih.gov/35143610/)
+# Evaluate [blitzGSEA (Gene Set Enrichment Analysis)](https://pubmed.ncbi.nlm.nih.gov/35143610/)
 
 ## Motivation
 
