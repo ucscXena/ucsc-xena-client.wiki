@@ -1,3 +1,13 @@
+# Add Gene Set Enrichment Analysis capability to the Xena Browser
+
+## Motivation
+
+Xena users want to run Gene Set Enrichment Analysis (GSEA) from Xena. We have evaluated a new python implementation called [blitzGSEA](https://pubmed.ncbi.nlm.nih.gov/35143610/) as a much faster, memory efficient, and consistent alternative to the widely-used [java GSEA implementation](https://www.gsea-msigdb.org/gsea/index.jsp) developed by the Broad Institute. The detailed evaluation is [here]().
+
+The Xena team has recently developed an approach to add genome-wide analysis capability to the Xena Browser. We leveraged the [Appyter]() framework developed by the Ma'ayan lab. Using this approach, we enabled Xena users to run genome-wide difference gene expression (DE) analysis on any user-defined subgroups of samples they build using the Xena Browser.
+
+The goal of this project is to add Gene Set Enrichment Analysis capability to the Xena Browser, by using the same Appyter approach, in a similar way as how Xena DE analysis is developed.
+
 # Evaluate [blitzGSEA (Gene Set Enrichment Analysis)](https://pubmed.ncbi.nlm.nih.gov/35143610/)
 
 ## Motivation
