@@ -10,16 +10,21 @@ The goal of this project is to add Gene Set Enrichment Analysis capability to th
 
 ## Goals and Tasks
 
-**1. Learn the Appyter framework
+**1. Learn the Appyter framework**
 * > Go to Appyter main site https://appyters.maayanlab.cloud, and check out the "Bulk RNA-seq analysis pipeline" appyter and a couple of others to see get a sense of how Appyter looks like, how people run it.
 * > Go to the "create appyter" site https://appyters.maayanlab.cloud/#/creating-appyters/, go through the video tutorial. Hint: watch the video first before read the writeup section on the page, it will make it easier to understand and follow the write up. The first parts of the tutorial are background. Starting "set up section" on 18:10 (https://www.youtube.com/watch?v=IWyjxvDg8JQ&t=1090s), the instructor starts to teach you step by step how to create an appyter, so you need to really pay attention start here.
-* > Follow the video tutorial, build your own tryout Appyter.
+* > Follow the video tutorial, build your own test Appyter. 
 
-2. 
+**2. Learn a real-world Appyter example "Bulk RNA-seq analysis pipeline"** 
+* > You 
+
 
 ## Resources
 * Create your Appyter doc: https://appyters.maayanlab.cloud/#/creating-appyters/
-* Appyter paper: Appyters: turning Jupyter Notebooks into data-driven web apps. https://doi.org/10.1016/j.patter.2021.100213 
+* Appyter paper: Appyters: turning Jupyter Notebooks into data-driven web apps. https://doi.org/10.1016/j.patter.2021.100213
+* Appyters developed by the Ma'ayan lab: https://github.com/MaayanLab/appyter-catalog
+* Appyter framework code, this is the actual engineering framework, which is different from the actual Appyters that bioinformaticians developed: https://github.com/MaayanLab/appyter
+
 
 # Evaluate [blitzGSEA (Gene Set Enrichment Analysis)](https://pubmed.ncbi.nlm.nih.gov/35143610/)
 
