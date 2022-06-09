@@ -4,9 +4,13 @@
 
 Xena users want to run Gene Set Enrichment Analysis (GSEA) from Xena. We have evaluated a new python implementation called [blitzGSEA](https://pubmed.ncbi.nlm.nih.gov/35143610/) as a much faster, memory efficient, and consistent alternative to the widely-used [java GSEA implementation](https://www.gsea-msigdb.org/gsea/index.jsp) developed by the Broad Institute. The detailed evaluation is [here](https://github.com/callylin/xena_blitzGSEA).
 
-The Xena team has recently developed an approach to add genome-wide analysis capability to the Xena Browser. We leveraged the [Appyter](https://appyters.maayanlab.cloud/) framework developed by the Ma'ayan lab. Using this approach, we enabled Xena users to run genome-wide difference gene expression (DE) analysis on any user-defined subgroups of samples they build using the Xena Browser.
+The Xena team has recently developed an approach to add genome-wide analysis capability to the Xena Browser. We leveraged the [Appyter](https://appyters.maayanlab.cloud) framework developed by the Ma'ayan lab. Using this approach, we enabled Xena users to run genome-wide difference gene expression (DE) analysis on any user-defined subgroups of samples they build using the Xena Browser.
 
 The goal of this project is to add Gene Set Enrichment Analysis capability to the Xena Browser, by using the same Appyter approach as the Xena DE analysis. A similar user interface and a similar way users initiate blitzGSEA from the Xena Browser are expected. Student will also develop blitzGSEA specific output section in the Appyter. 
+
+## Background and Clarification on Appyter
+Appyter sometimes is referred to the specific software framework (i.e. code) that enable users to execute bioinformatics workflows without coding.  Appyters extend the Jupyter Notebook language to support external, end-user configurable variables, which permit constructing output Python code with jinja2, declaration of injectable variables by means of pre-defined, or extendable "fields", and a mechanism to turn the Jupyter Notebook language into full-stack web-based applications. Such Appyter web-based applications facilitate users to submit their data via the web-based form, satisfying the defined fields followed by rendering and execution of a standard Jupyter Notebook given that input.
+
 
 ## Goals and Tasks
 
