@@ -9,6 +9,13 @@ The Xena team has recently developed an approach to add genome-wide analysis cap
 The goal of this project is to add Gene Set Enrichment Analysis capability to the Xena Browser, by using the same Appyter approach as the Xena DE analysis. A similar user interface and a similar way users initiate blitzGSEA from the Xena Browser are expected. Student will also develop blitzGSEA specific output section in the Appyter. 
 
 ## Goals and Tasks
+1. Learn the Appyter framework
+* > Go to Appyter main site https://appyters.maayanlab.cloud, and check out the "Bulk RNA-seq analysis pipeline" appyter and a couple of others to see get a sense of how Appyter looks like, how people run it.
+* > Go to the "create appyter" site https://appyters.maayanlab.cloud/#/creating-appyters/, go through the video tutorial. The first parts of the tutorial are background. Starting "set up section" on 18:10 (https://www.youtube.com/watch?v=IWyjxvDg8JQ&t=1090s), the instructor starts to teach you step by step how to create an appyter, so you need to really pay attention start here.
+
+## Resources
+* Create your Appyter doc: https://appyters.maayanlab.cloud/#/creating-appyters/
+* Appyter paper: Appyters: turning Jupyter Notebooks into data-driven web apps. https://doi.org/10.1016/j.patter.2021.100213 
 
 # Evaluate [blitzGSEA (Gene Set Enrichment Analysis)](https://pubmed.ncbi.nlm.nih.gov/35143610/)
 
