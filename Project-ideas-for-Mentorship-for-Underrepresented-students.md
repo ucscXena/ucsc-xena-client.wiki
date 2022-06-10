@@ -23,7 +23,7 @@ Appyter sometimes also means an Appyter analysis tool, such as the "Bulk RNA-seq
 * > Follow the video tutorial, build your own toy Appyter. 
 
 **2. Understand a real-world Appyter example "Bulk RNA-seq analysis pipeline"** 
-It is important to understand this Appyter because the Xene DE Appyter is derived from this, and you will see overall very similar code structure.
+It is important to understand this Appyter because the Xene DE Appyter is derived from this, a typical bread-and-butter Appyter with no Xena extension. You will see the overall code, file, and directory structure needed to build a standard Appyter.
 * > Git clone the Appyter catalog code repo, https://github.com/MaayanLab/appyter-catalog. The "Bulk RNA-seq analysis pipeline" Appyter is part of the repo in directory appyters/Bulk_RNA_seq, also at https://github.com/MaayanLab/appyter-catalog/tree/main/appyters/Bulk_RNA_seq
 * > Deploy "Bulk RNA-seq analysis pipeline" Appyter on your laptop. You should rely on the skills you learn earlier building your toy Appyter, such as how to run the command line to start the Appyter, set up your environment etc. 
 * > Once you have your new "toy" Appyter deployed, take a look of the code in "appyters/Bulk_RNA_seq", 
@@ -38,10 +38,10 @@ It is important to understand this Appyter because you will learn how to connect
 **4. Develop XenaBlitzGSEA Appyter**
 
 ## Resources
-* Create your Appyter doc: https://appyters.maayanlab.cloud/#/creating-appyters/
+* Create your Appyter doc and video tutorial: https://appyters.maayanlab.cloud/#/creating-appyters/
 * Appyter paper: Appyters: turning Jupyter Notebooks into data-driven web apps. https://doi.org/10.1016/j.patter.2021.100213
 * Appyters developed by the Ma'ayan lab: https://github.com/MaayanLab/appyter-catalog
-* Appyter framework code, this is the actual engineering framework, which is different from the actual Appyters that bioinformaticians developed: https://github.com/MaayanLab/appyter
+* Appyter framework code, this is the actual engineering framework code repo, which is different from the analysis Appyters code repo: https://github.com/MaayanLab/appyter
 
 
 # Evaluate [blitzGSEA (Gene Set Enrichment Analysis)](https://pubmed.ncbi.nlm.nih.gov/35143610/)
