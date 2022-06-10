@@ -30,17 +30,14 @@ It is important to understand this Appyter because the Xene DE Appyter is derive
 * > Once you have your new "toy" Appyter deployed, take a look of the code in "appyters/Bulk_RNA_seq", 
 make sure you understand the relationship between the web form and the code, understand the code, functions of different files, file directory structure. For example, "requirements.txt" is for required python libraries, the "set.R" file is for the needed R libraries. The main file is RNA_seq_Analysis_Pipeline.ipynb. util.py file has a lot of python code for support functions. Try to understand as much of the code as possible. 
 
-** 3. Deploy your own Xena Browser on localhost **
-To build a Appyter with Xena Browser connection, you need to slightly modify the Xena Browser code, so you need to run the Xena Browser on localhost on your own computer 
+**3. Deploy your own Xena Browser on localhost**
+To build a Appyter with Xena Browser connection, you need to slightly modify the Xena Browser code, so you need to have your own Xena Browser on localhost on your own computer for testing out your code change 
 * > Git clone the Xena-client (i.e. Xena Browser) code repo: https://github.com/ucscXena/ucsc-xena-client
 * > You need have "node" and "npm" installed: https://nodejs.org/en/download/, follow build instruction (except for the brew install part since you already installed node and npm. If successful, the browser should be at http://localhost:8080
 
 **4. Learn the Xena DE Appyter**
 It is important to understand this Appyter because you will learn how to connect the Xena Browser with an Appyter.
 * > Git clone the Xena DE Appyter code repo: https://github.com/ucscXena/Xena_DE_Analysis_Pipeline
-
-* > Run your own Xena Browser on localhost. You will need to install 
-
 
 **5. Develop XenaBlitzGSEA Appyter**
 
