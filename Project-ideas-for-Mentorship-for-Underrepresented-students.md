@@ -35,7 +35,8 @@ make sure you understand the relationship between the web form and the code, und
 **3. Deploy your own Xena Browser on localhost**
 To build a Appyter with Xena Browser connection, you need to slightly modify the Xena Browser code, so you need to have your own Xena Browser on localhost on your own computer for testing out your code change. Mentor might need to walk student through this. 
 * > Git clone the Xena-client (i.e. Xena Browser) code repo: https://github.com/ucscXena/ucsc-xena-client
-* > You need have "node" and "npm" installed: https://nodejs.org/en/download/, follow build instruction (except for the brew install part since you already installed node and npm. If successful, the browser should be at http://localhost:8080
+* > You need have "node" and "npm" installed: https://nodejs.org/en/download/ first. Hint type "node -v" to see the installed version or check if you already have npm and node installed
+* > Follow Xena Browser build instruction on the code depo (except for the brew install part since you already installed node and npm). If successful, the browser should be at http://localhost:8080
 
 **4. Understand the Xena DE Appyter**
 It is important to understand this Appyter because it is an example of how to connect Appyter to the Xena Browser. This is quite complicated and we anticipate that the mentor most likely need to walk the student through this. 
@@ -62,5 +63,6 @@ There are a few main things to modify:
 * Xena DE Appyter code repo: https://github.com/ucscXena/Xena_DE_Analysis_Pipeline
 * Xena Browser code repo: https://github.com/ucscXena/ucsc-xena-client
 * R : https://www.r-project.org/
+* node and npm: https://nodejs.org/en/download/
 
 
