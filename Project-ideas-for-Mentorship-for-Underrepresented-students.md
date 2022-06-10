@@ -41,7 +41,7 @@ To build a Appyter with Xena Browser connection, you need to slightly modify the
 **4. Understand the Xena DE Appyter**
 It is important to understand this Appyter because it is an example of how to connect Appyter to the Xena Browser. This is quite complicated and we anticipate that the mentor most likely need to walk the student through this. 
 * > Git clone the Xena DE Appyter code repo: https://github.com/ucscXena/Xena_DE_Analysis_Pipeline
-* > On the Appyter side, an example of the Appyter code that receives event message from the Xena Browser is here: https://github.com/ucscXena/Xena_DE_Analysis_Pipeline/blob/master/templates/fields/CategoryMultiChoiceField.j2#L21 . These are all in the javascript section (the script tag) in the customized field definitions. The key variable to look for is "event", "event.data".
+* > On the Appyter side, an example of the Appyter code that receives posted event message from the Xena Browser is here: https://github.com/ucscXena/Xena_DE_Analysis_Pipeline/blob/master/templates/fields/CategoryMultiChoiceField.j2#L21 . These are all in the javascript section (the script tag) in the customized field definitions. The key variable to look for is "event", "event.data".
 * > On the Xena Browser side, the code that opens a new window for the Appyter form, and send an event payload to that window through the "postMessage" across-window/tab communication mechanism is in the onDiff function: https://github.com/ucscXena/ucsc-xena-client/blob/master/js/views/Column.js#L725. The key variables to look for are "payload" and "notebook".
 
 **5. Develop XenaBlitzGSEA Appyter**
