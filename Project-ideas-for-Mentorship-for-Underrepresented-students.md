@@ -34,6 +34,9 @@ It is important to understand this Appyter because you will learn how to connect
 * > Git clone the Xena DE Appyter code repo: https://github.com/ucscXena/Xena_DE_Analysis_Pipeline
 * > Git clone the Xena-client (i.e. Xena Browser) code repo: https://github.com/ucscXena/ucsc-xena-client
 
+
+**4. Develop XenaBlitzGSEA Appyter**
+
 ## Resources
 * Create your Appyter doc: https://appyters.maayanlab.cloud/#/creating-appyters/
 * Appyter paper: Appyters: turning Jupyter Notebooks into data-driven web apps. https://doi.org/10.1016/j.patter.2021.100213
