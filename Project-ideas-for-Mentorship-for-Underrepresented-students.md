@@ -28,7 +28,7 @@ This project is to create a new analysis Appyter to run blitzGSEA that will be i
 It is important to understand this Appyter because the Xene DE Appyter is derived from this. Note that the "Bulk RNA-seq analysis pipeline" Appyter is a typical bread-and-butter Appyter with no Xena extension (i.e. you upload your own data to it, rather than having the Xena Browser set the location of the data file and data subgroups). You will see the overall code, file, and directory structure needed to build a standard Appyter.
 * > Git clone the Appyter catalog code repo, https://github.com/MaayanLab/appyter-catalog. The "Bulk RNA-seq analysis pipeline" Appyter is part of the repo in directory appyters/Bulk_RNA_seq, also at https://github.com/MaayanLab/appyter-catalog/tree/main/appyters/Bulk_RNA_seq
 * > Deploy "Bulk RNA-seq analysis pipeline" Appyter on your laptop. You should rely on the skills you learn earlier building your toy Appyter, such as how to run the command line to start the Appyter, set up your environment etc.
-* > Since this Appyter uses some R based tools, you will need to install R, and install the few R based tools. Some of these could be tricky especially if you need to compile it. set.R file has the list of R based tools needed.
+* > Since this Appyter uses some R based tools, you will need to install R (https://www.r-project.org/), and install the few R based bioinformatics tools. Some of these bioinformatics tools could be tricky especially if you need to compile it. set.R file has the list of R based tools needed.
 * > Once you have your new "toy" Appyter deployed, take a look of the code in "appyters/Bulk_RNA_seq", 
 make sure you understand the relationship between the web form and the code, understand the overall structure of the code, functions of different files, file directory structure. For example, "requirements.txt" is for required python libraries, the "set.R" file is for the needed R libraries. The main file is RNA_seq_Analysis_Pipeline.ipynb. util.py file has a lot of python code for support functions. Try to understand as much of the code as possible. 
 
@@ -61,5 +61,6 @@ There are a few main things to modify:
 * Appyter framework code, this is the actual engineering framework code repo, which is different from the analysis Appyters code repo: https://github.com/MaayanLab/appyter
 * Xena DE Appyter code repo: https://github.com/ucscXena/Xena_DE_Analysis_Pipeline
 * Xena Browser code repo: https://github.com/ucscXena/ucsc-xena-client
+* R : https://www.r-project.org/
 
 
