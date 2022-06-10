@@ -42,11 +42,13 @@ It is important to understand this Appyter because you will learn how to connect
 * > On the Xena Browser side, the code that opens a new window for the Appyter form, and send an event payload to that window through the "postMessage" across-window/tab communication mechanism is in the onDiff function: https://github.com/ucscXena/ucsc-xena-client/blob/master/js/views/Column.js#L725. The key variables to look for are "payload" and "notebook".
 
 **5. Develop XenaBlitzGSEA Appyter**
-In order to run blitzGSEA, you need to first get the differential gene expression signature, which is the first part of the current Xena DE Appyter. In addition, XenaBlitzGSEA and Xena DE Appyters should have the same parameters posted from the Xena Browser. Therefore the most efficient strategy to develop the XenaBlitzGSEA Appyter is to start with the existing Xena DE Appyter, and modify it.
-There are a few main things to modify:
-* > replace the second part of the c
+In order to run blitzGSEA, you need to first get the differential gene expression signature, which is the first part of the current Xena DE Appyter. In addition, XenaBlitzGSEA and Xena DE Appyters should have the same parameters posted from the Xena Browser. Therefore the most efficient strategy to develop the XenaBlitzGSEA Appyter is to start with the existing Xena DE Appyter, and modify it. In this way, you already have the overall code and directory structure.
 
-You can git clone the Xena DE Appyter code, change the directory name, and then start modifying the code.
+There are a few main things to modify:
+* > Minor modification in the Xena Browser code, replace the new window website from analysis.xenahubs.net to your localhost where you run your  XenaBlitzGSEA Appyter, such as http://localhost:5000
+* > The second part of the Xena DE Appyter main .ipynb file are pathway analysis using enrichr method. Replace this with blitzGSEA. I think the output include the top table, a way to download the top table (use the same method user download full differential gene expression data in the earlier section of the .ipynb file. A more challenging part is to allow user to select from one of the top table geneset, then dynamically display the detailed information of that gene set (running sum figure, the genes in the geneset sorted by DE signature score, and if they are part core (the most significant DE genes). 
+* > Most of the form will stay the same. Simplify the "Advanced Parameters for Differential Gene Expression Analysis" by removing the Enrichr analysis and L1000 small molecule analysis parameters. You will still keep the differential gene expression analysis parameters in this section. You should add a new section called "GSEA libraries", to provide users the ability to select which library to run GSEA on. You can model this section using the "Enrichr Libraries" dropdown selection.
+* > At the end, you need to clean up the code, removing the code that are not longer needed.
 
 ## Resources
 * Create your Appyter doc and video tutorial: https://appyters.maayanlab.cloud/#/creating-appyters/
