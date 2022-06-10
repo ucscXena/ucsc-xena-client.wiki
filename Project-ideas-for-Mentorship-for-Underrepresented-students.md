@@ -29,6 +29,10 @@ It is important to understand this Appyter because the Xene DE Appyter is derive
 * > Once you have your new "toy" Appyter deployed, take a look of the code in "appyters/Bulk_RNA_seq", 
 make sure you understand the relationship between the web form and the code, understand the code, functions of different files, file directory structure. For example, "requirements.txt" is for required python libraries, the "set.R" file is for the needed R libraries. The main file is RNA_seq_Analysis_Pipeline.ipynb. util.py file has a lot of python code for support functions. Try to understand as much of the code as possible. 
 
+**3. Learn the Xena DE Appyter**
+It is important to understand this Appyter because you will learn how to connect the Xena Browser with an Appyter.
+* > Git clone the Xena DE Appyter code repo: https://github.com/ucscXena/Xena_DE_Analysis_Pipeline
+* > Git clone the Xena-client (i.e. Xena Browser) code repo: https://github.com/ucscXena/ucsc-xena-client
 
 ## Resources
 * Create your Appyter doc: https://appyters.maayanlab.cloud/#/creating-appyters/
