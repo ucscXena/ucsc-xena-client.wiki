@@ -45,16 +45,18 @@ It is important to understand this Appyter because you will learn how to connect
 In order to run blitzGSEA, you need to first get the differential gene expression signature, which is the first part of the current Xena DE Appyter. In addition, XenaBlitzGSEA and Xena DE Appyters should have the same parameters posted from the Xena Browser. Therefore the most efficient strategy to develop the XenaBlitzGSEA Appyter is to start with the existing Xena DE Appyter, and modify it. In this way, you already have the overall code and directory structure.
 
 There are a few main things to modify:
-* > Minor modification in the Xena Browser code, replace the new window website from analysis.xenahubs.net to your localhost where you run your  XenaBlitzGSEA Appyter, such as http://localhost:5000
+* > Minor modification in the Xena Browser code, replace the new window website from analysis.xenahubs.net to your localhost where you run your  XenaBlitzGSEA Appyter, such as http://localhost:5000 
 * > The second part of the Xena DE Appyter main .ipynb file are pathway analysis using enrichr method. Replace this with blitzGSEA. I think the output include the top table, a way to download the top table (use the same method user download full differential gene expression data in the earlier section of the .ipynb file. A more challenging part is to allow user to select from one of the top table geneset, then dynamically display the detailed information of that gene set (running sum figure, the genes in the geneset sorted by DE signature score, and if they are part core (the most significant DE genes). 
 * > Most of the form will stay the same. Simplify the "Advanced Parameters for Differential Gene Expression Analysis" by removing the Enrichr analysis and L1000 small molecule analysis parameters. You will still keep the differential gene expression analysis parameters in this section. You should add a new section called "GSEA libraries", to provide users the ability to select which library to run GSEA on. You can model this section using the "Enrichr Libraries" dropdown selection.
-* > At the end, you need to clean up the code, removing the code that are not longer needed.
+* > At the end, you need to clean up the code, removing the code that are not longer needed (since you start off by duplicating the original Xena DE Appyter, there will be some unused code) 
 
 ## Resources
 * Create your Appyter doc and video tutorial: https://appyters.maayanlab.cloud/#/creating-appyters/
 * Appyter paper: Appyters: turning Jupyter Notebooks into data-driven web apps. https://doi.org/10.1016/j.patter.2021.100213
 * Appyters developed by the Ma'ayan lab: https://github.com/MaayanLab/appyter-catalog
 * Appyter framework code, this is the actual engineering framework code repo, which is different from the analysis Appyters code repo: https://github.com/MaayanLab/appyter
+* Xena DE Appyter code repo: https://github.com/ucscXena/Xena_DE_Analysis_Pipeline
+* Xena Browser code repo: https://github.com/ucscXena/ucsc-xena-client
 
 
 # Evaluate [blitzGSEA (Gene Set Enrichment Analysis)](https://pubmed.ncbi.nlm.nih.gov/35143610/)
