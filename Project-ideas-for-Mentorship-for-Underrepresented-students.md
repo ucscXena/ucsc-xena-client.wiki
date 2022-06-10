@@ -13,17 +13,17 @@ Appyter sometimes is referred to the specific software framework (i.e. code) tha
 
 We further extended this framework. In addition to users submitting their data (data file, or parameter configuration) only via the web-based form, we developed the capability to submit data through another program (here the other program is the Xena Browser). With this, we can initiate an Appyter webform with pre-filled parameters, such as the location of the data file, or choices of parameters such as user-defined subgroups of samples. This is key to connect the Xena Browser with a Appyter analysis tool (here appyter means the specific bioinformatic tool such as DE analysis appyter, not the appyter framework).
 
-Appyter sometimes also means an Appyter analysis tool, such as the "Bulk RNA-seq analysis pipeline" Appyter, the "Xena DE analysis" Appyter. These are the individual tools built using the Appyter framework. To create an analysis Appyter, you use the framework, need to have basic understanding of the framework, but you don't need to develop the framework, don't need to be an developer for the framework.  Most creators of analysis Appyters are bioinformaticians that are decent python programmers and understand the bioinformatic algorithms they use in the Appyter.
+Appyter sometimes also means an Appyter analysis tool, such as the "Bulk RNA-seq analysis pipeline" Appyter, the "Xena DE analysis" Appyter, etc. These are the individual tools built using the Appyter framework. To create an analysis Appyter, you use the framework, need to have basic understanding of the framework, but you don't need to develop the framework, don't need to be an developer for the framework.  This project is to create a new analysis Appter to run blitzGSEA that are initiated from the Xena Browser, on any user-defined subgroups of samples. 
 
 ## Goals and Tasks
 
 **1. Learn the Appyter framework**
 * > Go to Appyter main site https://appyters.maayanlab.cloud, and check out the "Bulk RNA-seq analysis pipeline" Appyter and a couple of others to see get a sense of how Appyter looks like, how people run it.
 * > Go to the "create appyter" site https://appyters.maayanlab.cloud/#/creating-appyters/, go through the video tutorial. Hint: watch the video first before read the writeup section on the page, it will make it easier to understand and follow the write up. The first parts of the tutorial are background. Starting "set up section" on 18:10 (https://www.youtube.com/watch?v=IWyjxvDg8JQ&t=1090s), the instructor starts to teach you step by step how to create an appyter, so you need to really pay attention start here.
-* > Follow the video tutorial, build your own test Appyter. 
+* > Follow the video tutorial, build your own toy Appyter. 
 
-**2. Learn a real-world Appyter example "Bulk RNA-seq analysis pipeline"** 
-* > You 
+**2. Learn a real-world analysis Appyter example "Bulk RNA-seq analysis pipeline"** 
+* > Download the  
 
 
 ## Resources
