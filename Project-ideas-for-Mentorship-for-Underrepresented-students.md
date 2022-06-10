@@ -42,6 +42,11 @@ It is important to understand this Appyter because you will learn how to connect
 * > On the Xena Browser side, the code that opens a new window for the Appyter form, and send an event payload to that window through the "postMessage" across-window/tab communication mechanism is in the onDiff function: https://github.com/ucscXena/ucsc-xena-client/blob/master/js/views/Column.js#L725. The key variables to look for are "payload" and "notebook".
 
 **5. Develop XenaBlitzGSEA Appyter**
+In order to run blitzGSEA, you need to first get the differential gene expression signature, which is the first part of the current Xena DE Appyter. In addition, XenaBlitzGSEA and Xena DE Appyters should have the same parameters posted from the Xena Browser. Therefore the most efficient strategy to develop the XenaBlitzGSEA Appyter is to start with the existing Xena DE Appyter, and modify it.
+There are a few main things to modify:
+* > replace the second part of the c
+
+You can git clone the Xena DE Appyter code, change the directory name, and then start modifying the code.
 
 ## Resources
 * Create your Appyter doc and video tutorial: https://appyters.maayanlab.cloud/#/creating-appyters/
