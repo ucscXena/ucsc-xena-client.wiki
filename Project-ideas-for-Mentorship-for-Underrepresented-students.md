@@ -6,7 +6,7 @@ Xena users want to run Gene Set Enrichment Analysis (GSEA) from Xena. We have ev
 
 The Xena team has recently developed an approach to add genome-wide analysis capability to the Xena Browser. We leveraged the [Appyter](https://appyters.maayanlab.cloud) framework developed by the Ma'ayan lab. Using this approach, we enabled Xena users to run genome-wide difference gene expression (DE) analysis on any user-defined subgroups of samples they build using the Xena Browser.
 
-The goal of this project is to develop a Gene Set Enrichment Analysis Appyer to the Xena Browser, using the same approach as the Xena DE analysis Appyter. A similar user interface, user experience, and a similar way users initiate blitzGSEA from the Xena Browser are expected. 
+The goal of this project is to develop a Gene Set Enrichment Analysis Appyer for the Xena Browser, using the same approach as the Xena DE analysis Appyter. A similar user interface, user experience, and a similar way users initiate blitzGSEA from the Xena Browser are expected. 
 
 ## Background on Appyter and the Xena extension
 Appyter is sometimes referred to the software framework (i.e. code) that enable users to execute bioinformatics workflows without coding.  Appyters extend the Jupyter Notebook language to support external, end-user configurable variables, which permit constructing output Python code with jinja2, declaration of injectable variables by means of pre-defined, or extendable "fields", and a mechanism to turn the Jupyter Notebook language into full-stack web-based applications. Such Appyter web-based applications facilitate users to submit their data via the web-based form, satisfying the defined fields followed by rendering and execution of a standard Jupyter Notebook given that input.  
