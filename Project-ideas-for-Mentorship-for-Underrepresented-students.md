@@ -38,6 +38,8 @@ To build a Appyter with Xena Browser connection, you need to slightly modify the
 **4. Learn the Xena DE Appyter**
 It is important to understand this Appyter because you will learn how to connect the Xena Browser with an Appyter.
 * > Git clone the Xena DE Appyter code repo: https://github.com/ucscXena/Xena_DE_Analysis_Pipeline
+* > On the side of the Appyter, an example of the code that receives event message from the Xena Browser is here: https://github.com/ucscXena/Xena_DE_Analysis_Pipeline/blob/master/templates/fields/CategoryMultiChoiceField.j2#L21 . They are all in these customized fields.
+* > On the Xena Browser side, 
 
 **5. Develop XenaBlitzGSEA Appyter**
 
