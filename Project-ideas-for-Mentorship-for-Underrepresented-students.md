@@ -20,22 +20,29 @@ Appyter sometimes also means an Appyter analysis tool, such as the "Bulk RNA-seq
 **1. Learn the Appyter framework**
 * > Go to Appyter main site https://appyters.maayanlab.cloud, and check out the "Bulk RNA-seq analysis pipeline" Appyter and a couple of others to see get a sense of how Appyter looks like, how people run it.
 * > Go to the "create appyter" site https://appyters.maayanlab.cloud/#/creating-appyters/, go through the video tutorial. Hint: watch the video first before read the writeup section on the page, it will make it easier to understand and follow the write up. The first parts of the tutorial are background. Starting "set up section" on 18:10 (https://www.youtube.com/watch?v=IWyjxvDg8JQ&t=1090s), the instructor starts to teach you step by step how to create an appyter, so you need to really pay attention start here.
-* > Follow the video tutorial, build your own toy Appyter. 
+* > Follow the video tutorial, build your own toy Appyter, and run the Appyter it on your computer localhost.  
 
 **2. Understand a real-world Appyter example "Bulk RNA-seq analysis pipeline"** 
 It is important to understand this Appyter because the Xene DE Appyter is derived from this, a typical bread-and-butter Appyter with no Xena extension. You will see the overall code, file, and directory structure needed to build a standard Appyter.
 * > Git clone the Appyter catalog code repo, https://github.com/MaayanLab/appyter-catalog. The "Bulk RNA-seq analysis pipeline" Appyter is part of the repo in directory appyters/Bulk_RNA_seq, also at https://github.com/MaayanLab/appyter-catalog/tree/main/appyters/Bulk_RNA_seq
-* > Deploy "Bulk RNA-seq analysis pipeline" Appyter on your laptop. You should rely on the skills you learn earlier building your toy Appyter, such as how to run the command line to start the Appyter, set up your environment etc. 
+* > Deploy "Bulk RNA-seq analysis pipeline" Appyter on your laptop. You should rely on the skills you learn earlier building your toy Appyter, such as how to run the command line to start the Appyter, set up your environment etc.
+* > Since this Appyter uses some R based tools, you will need to install R, and install the few R based tools. Some of these could be tricky especially if you need to compile it. set.R file has the list of R based tools needed.
 * > Once you have your new "toy" Appyter deployed, take a look of the code in "appyters/Bulk_RNA_seq", 
 make sure you understand the relationship between the web form and the code, understand the code, functions of different files, file directory structure. For example, "requirements.txt" is for required python libraries, the "set.R" file is for the needed R libraries. The main file is RNA_seq_Analysis_Pipeline.ipynb. util.py file has a lot of python code for support functions. Try to understand as much of the code as possible. 
 
-**3. Learn the Xena DE Appyter**
+** 4. Deploy your own Xena Browser on localhost
+To build a Appyter with Xena Browser connection, you need to slightly modify the Xena Browser code, so you need to run the Xena Browser on localhost on your own computer 
+* > Git clone the Xena-client (i.e. Xena Browser) code repo: https://github.com/ucscXena/ucsc-xena-client
+* > You need have "npm" and "node" installed.
+
+**4. Learn the Xena DE Appyter**
 It is important to understand this Appyter because you will learn how to connect the Xena Browser with an Appyter.
 * > Git clone the Xena DE Appyter code repo: https://github.com/ucscXena/Xena_DE_Analysis_Pipeline
-* > Git clone the Xena-client (i.e. Xena Browser) code repo: https://github.com/ucscXena/ucsc-xena-client
+
+* > Run your own Xena Browser on localhost. You will need to install 
 
 
-**4. Develop XenaBlitzGSEA Appyter**
+**5. Develop XenaBlitzGSEA Appyter**
 
 ## Resources
 * Create your Appyter doc and video tutorial: https://appyters.maayanlab.cloud/#/creating-appyters/
