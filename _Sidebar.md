@@ -4,7 +4,9 @@
 # Mentorship for Underrepresented Students
 [Mentorship description](https://github.com/ucscXena/ucsc-xena-client/wiki/UCSC-Xena-Mentorship-for-Underrepresented-Students)
 
-[Project Ideas](https://github.com/ucscXena/ucsc-xena-client/wiki/Project-ideas-for-Mentorship-for-Underrepresented-students)
+[Current Project Ideas](https://github.com/ucscXena/ucsc-xena-client/wiki/Project-ideas-for-Mentorship-for-Underrepresented-students)
+
+[Previous Project Ideas](https://github.com/ucscXena/ucsc-xena-client/wiki/Previous-project-ideas-from-Spring-2022)
 
 [Resources](https://github.com/ucscXena/ucsc-xena-client/wiki/Resources-for-Xena-Mentorship)
 
