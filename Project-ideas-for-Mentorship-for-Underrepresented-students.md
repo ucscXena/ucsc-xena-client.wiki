@@ -22,9 +22,11 @@ Appyter sometimes also means an Appyter analysis tool, such as the "Bulk RNA-seq
 * > Go to the "create appyter" site https://appyters.maayanlab.cloud/#/creating-appyters/, go through the video tutorial. Hint: watch the video first before read the writeup section on the page, it will make it easier to understand and follow the write up. The first parts of the tutorial are background. Starting "set up section" on 18:10 (https://www.youtube.com/watch?v=IWyjxvDg8JQ&t=1090s), the instructor starts to teach you step by step how to create an appyter, so you need to really pay attention start here.
 * > Follow the video tutorial, build your own toy Appyter. 
 
-**2. Learn a real-world analysis Appyter example "Bulk RNA-seq analysis pipeline"** 
-* > Download the  
-
+**2. Understand a real-world Appyter example "Bulk RNA-seq analysis pipeline"** 
+It is important to understand this Appyter because the Xene DE Appyter is derived from this, and you will see overall very similar code structure.
+* > Git clone the Appyter catalog code repo, https://github.com/MaayanLab/appyter-catalog. The "Bulk RNA-seq analysis pipeline" Appyter is part of the repo in directory appyters/Bulk_RNA_seq, also at https://github.com/MaayanLab/appyter-catalog/tree/main/appyters/Bulk_RNA_seq
+* > Take a look of the code in "appyters/Bulk_RNA_seq", and understand the code, functions of different files, file directory structure. For example, "requirements.txt" is for required python libraries, the "set.R" file is for the needed R libraries. The main file is RNA_seq_Analysis_Pipeline.ipynb. util.py file has a lot of python code for support functions.
+* > Deploy "Bulk RNA-seq analysis pipeline" Appyter on your laptop. You should rely on the skills you learn earlier building your toy Appyter, such as how to run the command line to start the Appyter, set up your environment etc.
 
 ## Resources
 * Create your Appyter doc: https://appyters.maayanlab.cloud/#/creating-appyters/
