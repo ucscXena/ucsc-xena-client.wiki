@@ -1,3 +1,10 @@
+# Deploy Xena Gene Set Enrichment Analysis Appyter on the Xena Browser
+
+## Motivation
+
+Xena Gene Set Enrichment Analysis Appyter (Xena GSEA Appyter) has been successfully developed. We now want to deploy the appyter on the production Xena Browser.  The approach we will use is to use Docker to deploy the appyter on a AWS EC2 server. Once deployed, we will connect the production Xena Browser to the appyter running on AWS.
+
+
 # Develop a Xena Gene Set Enrichment Analysis Appyter for the Xena Browser
 
 ## Motivation
