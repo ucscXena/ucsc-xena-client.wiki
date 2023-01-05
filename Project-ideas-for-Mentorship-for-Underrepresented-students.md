@@ -10,12 +10,15 @@ Xena Gene Set Enrichment Analysis Appyter (Xena GSEA Appyter) has been successfu
 Download docker to your laptop: for Mac, you can use and download the docker desktop 
 https://www.docker.com/. I am not really sure to use the intel chip version or apple chip version. I am thinking it is probably safer to use the Intel chip version because of the R bioinformatics libraries (such as limma_voom) the DEA part of the appyter needs.
 
-Play with it and use the quick start guide and other online tutorials to learn how to:
+Play with it and use the Quick Start Guide and other online tutorials to learn how to:
 * Start and shutdown docker daemon (on mac, docker desktop) on your system
-* What is a docker image. What is a docker container.  Use command line to list you docker images on your system, your docker containers on your system.  how to run an existing docker 
+* What is a docker image. What is a docker container.  Use command line to list you docker images on your system, your docker containers on your system.  Build a docker image if you have the code ready.   Run/Start a docker container if you have the docker image.  
+* Understand how to "Persist the DB" (https://docs.docker.com/get-started/05_persisting_data/)
 
 ## Resources
-https://www.docker.com/
+https://www.docker.com/blog/getting-started-with-docker-desktop/
+https://docs.docker.com/get-started/
+https://docs.docker.com/get-started/05_persisting_data/
 
 # Develop a Xena Gene Set Enrichment Analysis Appyter for the Xena Browser
 
