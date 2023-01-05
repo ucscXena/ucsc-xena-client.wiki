@@ -4,6 +4,17 @@
 
 Xena Gene Set Enrichment Analysis Appyter (Xena GSEA Appyter) has been successfully developed. We now want to deploy the appyter on the production Xena Browser.  The approach we will use is to use Docker to deploy the appyter on a AWS EC2 server. Once deployed, we will connect the production Xena Browser to the appyter running on AWS.
 
+## Goals and Tasks
+**1. learn the basics of Docker**
+
+Download docker to your laptop: for mac, you can use and download the docker desktop
+
+Play with it to learn how to:
+* Start and shutdown docker daemon on your system
+* What is a docker image. What is a docker container.  Use command line to list you docker images on your system, your docker containers on your system.  how to run an existing docker 
+
+## Resources
+
 
 # Develop a Xena Gene Set Enrichment Analysis Appyter for the Xena Browser
 
