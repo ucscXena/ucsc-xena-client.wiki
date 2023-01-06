@@ -12,12 +12,12 @@ https://www.docker.com/. I am not really sure to use the intel chip version or a
 
 Play with it and use the Quick Start Guide and other online tutorials to learn how to:
 * Start and shutdown docker daemon (on mac, docker desktop) on your system
-* What is a docker image. What is a docker container.  Use command line to list you docker images on your system, your docker containers on your system.  Build a docker image if you have the code ready.   Run/Start a docker container if you have the docker image.  
+* What is a docker image. What is a docker container.  Use command line to list you docker images on your system, your docker containers on your system.  Build a docker image if you have the code ready.   Run/Start a docker container if you have the docker image. Remove an image.
 * Understand how to "Persist the DB" (https://docs.docker.com/get-started/05_persisting_data/)
 
 **2. Work on AWS EC2**
 
-With the help of the mentor, start to get familiar with working on AWS EC2. Get set up with tools you need such as a text editor you need. Install and set up docker on EC2, and do the similar things you just did on you laptop, list docker images, containers, start and stop a container.
+With the help of the mentor, start to get familiar with working on AWS EC2. Get set up with tools you need such as a text editor you need. Install and set up docker on EC2, and do the similar things you just did on you laptop, list docker images, containers, start and stop a container. Build and remove an image. 
 
 ## Resources
 https://www.docker.com/blog/getting-started-with-docker-desktop/
