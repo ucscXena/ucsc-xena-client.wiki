@@ -19,6 +19,9 @@ Play with it and use the Quick Start Guide and other online tutorials to learn h
 
 With the help of the mentor, start to get familiar with working on AWS EC2. Get set up with tools you need such as a text editor you need. Install and set up docker on EC2, and do the similar things you just did on you laptop, list docker images, containers, start and stop a container. Build and remove an image. 
 
+**3. Work with mentor to build the Xena GSEA appyter image on AWS EC2**
+
+
 ## Resources
 https://www.docker.com/blog/getting-started-with-docker-desktop/
 https://docs.docker.com/get-started/
