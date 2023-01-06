@@ -5,7 +5,7 @@
 Xena Gene Set Enrichment Analysis Appyter (Xena GSEA Appyter) has been successfully developed. We now want to deploy the appyter on the production Xena Browser.  The approach we will use is to use Docker to deploy the appyter on a AWS EC2 server. Once deployed, we will connect the production Xena Browser to the appyter running on AWS.
 
 ## Goals and Tasks
-**1. learn the basics of Docker**
+**1. Learn the basics of Docker**
 
 Download docker to your laptop: for Mac, you can use and download the docker desktop 
 https://www.docker.com/. I am not really sure to use the intel chip version or apple chip version. I am thinking it is probably safer to use the Intel chip version because of the R bioinformatics libraries (such as limma_voom) the DEA part of the appyter needs.
@@ -14,6 +14,10 @@ Play with it and use the Quick Start Guide and other online tutorials to learn h
 * Start and shutdown docker daemon (on mac, docker desktop) on your system
 * What is a docker image. What is a docker container.  Use command line to list you docker images on your system, your docker containers on your system.  Build a docker image if you have the code ready.   Run/Start a docker container if you have the docker image.  
 * Understand how to "Persist the DB" (https://docs.docker.com/get-started/05_persisting_data/)
+
+**2. Work on AWS EC2**
+
+With the help of the mentor, start to get familiar with working on AWS EC2. Get set up with tools you need such as a text editor you need. Install and set up docker on EC2, and do the similar things you just did on you laptop, list docker images, containers, start and stop a container.
 
 ## Resources
 https://www.docker.com/blog/getting-started-with-docker-desktop/
