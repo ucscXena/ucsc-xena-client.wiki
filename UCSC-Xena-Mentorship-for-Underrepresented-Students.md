@@ -13,23 +13,24 @@ UCSC Xena helps biologists, both with and without computation skills, to visuali
 
 [Read more about UCSC Xena](https://www.nature.com/articles/s41587-020-0546-8)
 
-We are a team of 3 people: 
+We are a team of 4 people: 
 * Jing Zhu - Principle Investigator, software programmer, data wrangler
 * Mary Goldman - UX design, outreach, writing
 * Brian Craft - lead software architect
+* Cally Lin - bioinformatics programmer
 
 # More information
 * Interns must commit to 15 hours per week for an academic quarter and 20 hours per week for a summer quarter. Note that you can take the internship as a 5-credit course. The schedule will be determined in consultation with the Xena mentor team.
 * We will provide a laptop for working on the project, as well as any cloud compute credits needed.
 * We will provide a quarterly stipend for participating student ($3,500 for an academic quarter and $4,500 for a summer quarter)
-* Winter 2022 will be completely virtual with no in-person meetings, except for picking up the laptop. Future quarters will be evaluated on a per-quarter basis.
-* Jing Zhu will be the lead mentor, with co-mentors Mary Goldman and [Zia Isola](https://ucscgenomics.soe.ucsc.edu/humans-of-bsoe-meet-zia-isola/), Director of the UCSC Genomics Institute Office of Diversity Programs.
+* It will be completely virtual with no in-person meetings, except for picking up the laptop, if needed
+* Jing Zhu will be the lead mentor, with co-mentors Mary Goldman, Cally Lin, and [Zia Isola](https://ucscgenomics.soe.ucsc.edu/humans-of-bsoe-meet-zia-isola/), Director of the UCSC Genomics Institute Office of Diversity Programs.
 
 # Expectations
 * Students are expected to be able to work and learn independently with some guidance from mentors.
 * Students are expected to have some programming experience, either from a class or self-taught.
 * Students are not expected to know how to do all aspects of a project but they *are* expected to attempt to research answer questions on their own and to frequently ask questions.
-* Students are expected to meet weekly with Jing Zhu to present weekly work progress using a mix of slide presentation and screenshots of the results, as well as to follow up (e.g. problems fixed) on feedbacks given from the previous meeting(s) or through slack.  
+* Students are expected to meet weekly with our team to present weekly work progress using a mix of slide presentation and screenshots of the results, as well as to follow up (e.g. problems fixed) on feedbacks given from the previous meeting(s) or through slack.  
 * Students are expected to check in at least twice a week on Slack.
 * Students are expected to have a single google doc serving as their lab notebook, this is for students themselves to record what has been done, the results, the commands that used, screenshots of outputs etc. 
 * Proposal and report: 
