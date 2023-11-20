@@ -1,22 +1,30 @@
 UCSC Xena is a tool for biologists to view and explore public and their private cancer genomics data using a web browser. If you have questions or feedback about this roadmap, please submit an issue (https://github.com/ucscXena/ucsc-xena-client/issues) on GitHub. Please note: this roadmap is subject to change.
  
-_Last updated: January 31, 2019_
+_Last updated: November 20, 2023_
 
 # Single-cell genomics
 Our vision is to make Xena Browser a single website for both single cell and bulk sample data visualization. Production Xena is currently supporting bulk sample data, so supporting single-cell is a priority. This will require significant performance upgrades for viewing matrix data. Our goal is to handle at least 1 million cells per dataset. 
 
-## Performance improvement
+## Xena data hubs
 * Use compressed data representation (finished)
 * Use binary data transfer (finished)
 * Use radix sort (finished)
-* Use web assembly (nearly finished)
-* Use sparse matrix data representation in both hub and browser
-* Add testing code for the new single cell branch client code (ongoing)
-* Add sample/cell search and filter, subgroup, chart, pdf, and bookmark functionalities to the single-cell branch (ongoing)
-* Browser backward compatible with existing hubs (v1)
-* Upgrade production Xena Browser with single-cell branch client
+* Use web assembly (finished)
+* Use sparse matrix data representation in both hub and browser (finished)
+* Upgrade development hubs with new hub software (finished)
+* Browser backward compatible with existing hubs (finished)
 * Upgrade production public hubs with new hub software (v2)
 * Release new installable Xena hub software (v2)
+
+## Xena Browser
+* Interview users to create designs (finished)
+* Finish preliminary designs for single cell visualizations with user feedback (finished)
+* Add ability to visualize spatial genomics data (finished)
+* Add ability to visualize image data (finished)
+* Add ability to visualize UMAP/tSNE data (finished)
+* Add testing code for the new single cell branch client code (ongoing)
+* Add sample/cell search and filter, subgroup, chart, pdf, and bookmark functionalities to the single-cell branch (ongoing)
+* Upgrade production Xena Browser with single-cell branch client (v2)
 
 ## Single-cell data ingestion
 * Update data from [HCA Data Portal](https://prod.data.humancellatlas.org/) (finished)
@@ -46,12 +54,11 @@ We will focus on integrating with transcriptome analysis tools:
 * [RSEM](http://deweylab.github.io/RSEM/) (Li and Dewey 2011)
 * [HTSeq](https://htseq.readthedocs.io/en/release_0.11.1/) (Anders 2015)
 
-
 # Improve the usability and expansion of browser functionality
 These usability improvements and expansions are in response to user research and feedback.
 
 ## Chart user interface
-Through user feedback and usability studies we have highlighted our Chart user interface as needing extensive refactoring. In particular, users do not understand how the controls correspond with the visualization, making it difficult to know which control to manipulate to achieve the desired state. Wireframes are still in development.
+Through user feedback and usability studies we have highlighted improvements to our Chart user interface that will help users to explore data with many categories, including Dot plots and Ridge plots. Wireframes are still in development.
 
 Related github issues:
 * https://github.com/ucscXena/ucsc-xena-client/issues/368
@@ -78,9 +85,6 @@ Currently we cluster genes/probes for our data matrix view. This allows users to
 Our PDF downloads are great for users looking to user our visualizations in publications or presentations. Currently we only allow users to download the canvas, or the 'spreadsheet' part of the visualization. We want to expand this to include the SVG graphics at the top of a column that help give genomic context to the visualization.
 https://github.com/ucscXena/ucsc-xena-client/issues/142
 
-## Sample/cell search and filter user interface
-Through user feedback and usability studies we have highlighted our search and filter interface as needing extensive refactoring. In particular, users do not find this feature and also do not realize the power of this functionality and where it would fit within their analysis. Wireframes have been developed and are awaiting user acceptance testing.
-
 # Support new longitudinal GDC datasets
 Many of the newest GDC datasets have longitudinal data on patients. Our goal is to support this data, allowing users to fully explore this data.
 
@@ -98,10 +102,11 @@ Develop a new visualization for this type of data. Will likely be a new tab on o
 # Public data resource updates
 We are continually updating and adding new datasets to our portal. Below is our current priorities:
 
-* Add data from [KidsFirst](https://kidsfirstdrc.org/about/)
+* Add data from [KidsFirst](https://kidsfirstdrc.org/about/) (finished)
     * open-access data
     * enable ability to compare to GTEx and TCGA
-* Continually update data from [GDC Data Portal](https://gdc.cancer.gov/)
+* Release PCAWG data after marker paper publication (finished)
+* Update data from [GDC Data Portal](https://gdc.cancer.gov/)
     * open-access data
     * explore possibility of viewing controlled-access data through NCI CRDC authentication mechanism 
 * Add data from [CPTAC Data Portal](https://proteomics.cancer.gov/data-portal) (mass spec)
@@ -111,7 +116,6 @@ We are continually updating and adding new datasets to our portal. Below is our 
 * Add data from [TCPA Data Portal](https://tcpaportal.org/tcpa/index.html) (reverse phase protein array) 
     * protein abundance
     * phosphoprotein abundance
-* Release PCAWG data after marker paper publication
 * Update data from [GTEx Data Portal](https://gtexportal.org/home/)
 * Update data from [CCLE Data Portal](https://portals.broadinstitute.org/ccle)
 * Add [Sanger Cell Line data](https://cancer.sanger.ac.uk/cell_lines)
