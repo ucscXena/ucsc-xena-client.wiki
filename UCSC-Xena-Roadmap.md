@@ -27,7 +27,7 @@ Our vision is to make Xena Browser a single website for both single cell and bul
 * Upgrade production Xena Browser with single-cell branch client (v2)
 
 ## Single-cell data ingestion
-* Update data from [HCA Data Portal](https://prod.data.humancellatlas.org/) (finished)
+* Update data from [HCA Data Portal](https://data.humancellatlas.org/) (ongoing)
     * Supported data type: gene expression estimates and meta-data
     * In anticipation of HCA major data release in the later part of 2019 or early 2020 generated using new secondary analysis, we need to build new data ingestion pipeline
 * Add cancer scRNA-seq data from publications
@@ -61,11 +61,9 @@ These usability improvements and expansions are in response to user research and
 Through user feedback and usability studies we have highlighted improvements to our Chart user interface that will help users to explore data with many categories, including Dot plots and Ridge plots. Wireframes are still in development.
 
 Related github issues:
-* https://github.com/ucscXena/ucsc-xena-client/issues/368
 * https://github.com/ucscXena/ucsc-xena-client/issues/377
 * https://github.com/ucscXena/ucsc-xena-client/issues/389
 * https://github.com/ucscXena/ucsc-xena-client/issues/440
-* https://github.com/ucscXena/ucsc-xena-client/issues/276
 * https://github.com/ucscXena/ucsc-xena-client/issues/193
 
 ## Multi-panel KM plot
@@ -75,8 +73,6 @@ Related github issues:
 * https://github.com/ucscXena/ucsc-xena-client/issues/356
 * https://github.com/ucscXena/ucsc-xena-client/issues/396
 * https://github.com/ucscXena/ucsc-xena-client/issues/414
-* https://github.com/ucscXena/ucsc-xena-client/issues/278
-* https://github.com/ucscXena/ucsc-xena-client/issues/274
 
 ## Cluster in the sample/cell dimension
 Currently we cluster genes/probes for our data matrix view. This allows users to see how different groups of genes/probes are regulated similarly. We want to expand this code functionality to also be able to cluster samples/cells. This will allow users to perform 2D hierarchical clustering of samples/cells and genes based on genomic data in a Xena column. The time and compute needed to perform the clustering will increase with the sample or cell number. Thus, the functionality is likely only available under certain sample/cell number threshold and work together with sample/cell search and filtering functionality.
@@ -92,12 +88,12 @@ Many of the newest GDC datasets have longitudinal data on patients. Our goal is 
 Develop a new visualization for this type of data. Will likely be a new tab on our browser (as opposed to attempting to integrate it into the current Visual Spreadsheet paradigm)
 
 ## GDC longitudinal data ingestion
+* MMRF-COMMPASS
+    * https://github.com/ucscXena/xena-GDC-ETL/issues/88 (data is already on the browser)
+    * https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/study.cgi?study_id=phs000748.v7.p4
 * HCMI
     * https://github.com/ucscXena/xena-GDC-ETL/issues/71
-    * https://ocg.cancer.gov/programs/hcmi/research
-* MMRF-COMMPASS
-    * https://github.com/ucscXena/xena-GDC-ETL/issues/88
-    * https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/study.cgi?study_id=phs000748.v7.p4
+    * https://www.cancer.gov/ccg/research/functional-genomics/hcmi
 
 # Public data resource updates
 We are continually updating and adding new datasets to our portal. Below is our current priorities:
@@ -109,7 +105,7 @@ We are continually updating and adding new datasets to our portal. Below is our 
 * Update data from [GDC Data Portal](https://gdc.cancer.gov/)
     * open-access data
     * explore possibility of viewing controlled-access data through NCI CRDC authentication mechanism 
-* Add data from [CPTAC Data Portal](https://proteomics.cancer.gov/data-portal) (mass spec)
+* Add data from [PDC Data Portal](https://proteomic.datacommons.cancer.gov/pdc/) (mass spec)
     * protein abundance
     * phosphoprotein abundance
     * ensure that can be visualized next to GDC data from the same cohort
