@@ -1,6 +1,6 @@
 UCSC Xena is a tool for biologists to view and explore public and their private cancer genomics data using a web browser. If you have questions or feedback about this roadmap, please submit an issue (https://github.com/ucscXena/ucsc-xena-client/issues) on GitHub. Please note: this roadmap is subject to change.
  
-_Last updated: November 20, 2023_
+_Last updated: November 21, 2023_
 
 # Single-cell genomics
 Our vision is to make Xena Browser a single website for both single cell and bulk sample data visualization. Production Xena is currently supporting bulk sample data, so supporting single-cell is a priority. This will require significant performance upgrades for viewing matrix data. Our goal is to handle at least 1 million cells per dataset. 
@@ -80,6 +80,9 @@ Currently we cluster genes/probes for our data matrix view. This allows users to
 ## Add gene annotations to PDF download
 Our PDF downloads are great for users looking to user our visualizations in publications or presentations. Currently we only allow users to download the canvas, or the 'spreadsheet' part of the visualization. We want to expand this to include the SVG graphics at the top of a column that help give genomic context to the visualization.
 https://github.com/ucscXena/ucsc-xena-client/issues/142
+
+# Provide REST API for Xena data hubs
+Users often download our data, either files through our S3 bucket or slices of the data through our python package or UCSCXenaTools R package. A REST API would provide a more consistent interface to our data hubs and further increase access to our data.
 
 # Support new longitudinal GDC datasets
 Many of the newest GDC datasets have longitudinal data on patients. Our goal is to support this data, allowing users to fully explore this data.
