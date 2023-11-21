@@ -61,16 +61,22 @@ These usability improvements and expansions are in response to user research and
 Through user feedback and usability studies we have highlighted improvements to our Chart user interface that will help users to explore data with many categories, including Dot plots and Ridge plots. Wireframes are still in development.
 
 Related github issues:
+* https://github.com/ucscXena/ucsc-xena-client/issues/444
+* https://github.com/ucscXena/ucsc-xena-client/issues/558
+* https://github.com/ucscXena/ucsc-xena-client/issues/556
+* https://github.com/ucscXena/ucsc-xena-client/issues/557
+* https://github.com/ucscXena/ucsc-xena-client/issues/555
 * https://github.com/ucscXena/ucsc-xena-client/issues/377
 * https://github.com/ucscXena/ucsc-xena-client/issues/389
 * https://github.com/ucscXena/ucsc-xena-client/issues/440
 * https://github.com/ucscXena/ucsc-xena-client/issues/193
-* https://github.com/ucscXena/ucsc-xena-client/issues/444
+
 
 ## Multi-panel KM plot
 Currently users are able to run and generate one Kaplan Meier analysis and graft at a time. Through user research we have found that users frequently want to run multiple analyses at a time, such as on multiple genes or across multiple cancer types. We currently have a prototype of this functionality that has passed User Acceptance testing. It is ready for implementation.
 
 Related github issues: 
+* https://github.com/ucscXena/ucsc-xena-client/issues/559
 * https://github.com/ucscXena/ucsc-xena-client/issues/356
 * https://github.com/ucscXena/ucsc-xena-client/issues/396
 * https://github.com/ucscXena/ucsc-xena-client/issues/414
