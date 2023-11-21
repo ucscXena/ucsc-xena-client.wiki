@@ -65,6 +65,7 @@ Related github issues:
 * https://github.com/ucscXena/ucsc-xena-client/issues/389
 * https://github.com/ucscXena/ucsc-xena-client/issues/440
 * https://github.com/ucscXena/ucsc-xena-client/issues/193
+* https://github.com/ucscXena/ucsc-xena-client/issues/444
 
 ## Multi-panel KM plot
 Currently users are able to run and generate one Kaplan Meier analysis and graft at a time. Through user research we have found that users frequently want to run multiple analyses at a time, such as on multiple genes or across multiple cancer types. We currently have a prototype of this functionality that has passed User Acceptance testing. It is ready for implementation.
