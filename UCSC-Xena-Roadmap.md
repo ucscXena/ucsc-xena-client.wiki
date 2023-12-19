@@ -91,7 +91,7 @@ Our PDF downloads are great for users looking to user our visualizations in publ
 https://github.com/ucscXena/ucsc-xena-client/issues/142
 
 # Provide REST API for Xena data hubs
-Users often download our data, either files through our S3 bucket or slices of the data through our python package or UCSCXenaTools R package. A REST API would provide a more consistent interface to our data hubs and further increase access to our data.
+Users often download our data, either files through our S3 bucket or slices of the data through our python package or UCSCXenaTools R package. A REST API would provide a more consistent interface to our data hubs and further increase access to our data. The API development will be driven by collaborations with the TreehouseChildhood Cancer Initiative and Childhood Cancer Data Initiative Data Federation. Our collaborations will ensure the API serves real scientific use cases and is compatible with others in the field.
 
 # Support new longitudinal GDC datasets
 Many of the newest GDC datasets have longitudinal data on patients. Our goal is to support this data, allowing users to fully explore this data.
