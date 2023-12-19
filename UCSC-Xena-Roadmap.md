@@ -45,12 +45,8 @@ We will start with focusing on integrating with scRNA-seq analysis tools:
 * [Scanpy](https://github.com/theislab/scanpy) (Wolf et al. 2018) (done)
 * [Seurat](https://github.com/satijalab/seurat) (Butler et al. 2018)
 * [Cell Ranger](https://support.10xgenomics.com/single-cell-gene-expression/software/pipelines/latest/what-is-cell-ranger) (10x Genomics) 
-* [Paste](https://github.com/raphael-group/paste)](https://github.com/raphael-group/paste) (Zeira et al. 2022) (done)
+* [Paste](https://github.com/raphael-group/paste)(https://github.com/raphael-group/paste) (Zeira et al. 2022) (done)
 * [scBind](https://github.com/KChen-lab/bindSC) (Dou et al. 2022) (done)
-
-We will build a python tool whose input will be the HDF5 based result file from Scanpy, Seurat or Cell Ranger, and output is a live interactive Xena Browser visualization, all with just a single command.
-
-We will subsequently develop a Scanpy Xena function call to access Xena from within Scanpy. The code will be submitted to Scanpy repository as a pull request. We will subsequently develop a similar R function call for Seurat.
 
 ## Bulk-tumor data analysis tools
 We will focus on integrating with transcriptome analysis tools:
