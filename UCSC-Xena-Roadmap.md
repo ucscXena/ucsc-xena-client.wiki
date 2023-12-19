@@ -30,10 +30,12 @@ Our vision is to make Xena Browser a single website for both single cell and bul
 
 ## Single-cell data ingestion
 * Update data from [HCA Data Portal](https://data.humancellatlas.org/) (ongoing)
-    * Supported data type: gene expression estimates and meta-data
-    * In anticipation of HCA major data release in the later part of 2019 or early 2020 generated using new secondary analysis, we need to build new data ingestion pipeline
-* Add cancer scRNA-seq data from publications
-    * focus on CNS tumors scRNA-seq data from Broad Institute
+    * Supported data type: gene expression estimates, images, spatially resolved gene expression data, meta-data
+   
+* Update data from [HTAN Data Portal](https://data.humantumoratlas.org/explore) (ongoing)
+    * Supported data type: gene expression estimates, images, spatially resolved gene expression data, meta-data
+   
+* Add cancer scRNA-seq data from publications (ongoing)
 
 # Connect to analysis tools
 We plan to build utilities to directly connect Xena with popular genomics data analysis tools. Right now it is tedious to visualize users' analysis results because they need to 1) reformat their data 2) start a private Xena hub 3) load data into hub before they can view their results. Steps 2 and 3 were recently simplified (see use case: https://ucsc-xena.gitbook.io/project/local-xena-hub), but step 1 remains difficult for non-computational users to convert output of analysis tools to Xena compatible data files. We aim to ease the problem by directly connecting Xena with a few popular analysis tools.  
