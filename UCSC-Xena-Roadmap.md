@@ -45,7 +45,7 @@ We will start with focusing on integrating with scRNA-seq analysis tools:
 * [Scanpy](https://github.com/theislab/scanpy) (Wolf et al. 2018) (done)
 * [Seurat](https://github.com/satijalab/seurat) (Butler et al. 2018)
 * [Cell Ranger](https://support.10xgenomics.com/single-cell-gene-expression/software/pipelines/latest/what-is-cell-ranger) (10x Genomics) 
-* [Paste](https://github.com/raphael-group/paste)(https://github.com/raphael-group/paste) (Zeira et al. 2022) (done)
+* [Paste](https://github.com/raphael-group/paste) (Zeira et al. 2022) (done)
 * [scBind](https://github.com/KChen-lab/bindSC) (Dou et al. 2022) (done)
 
 ## Bulk-tumor data analysis tools
