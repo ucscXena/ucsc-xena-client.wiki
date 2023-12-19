@@ -2,7 +2,7 @@ UCSC Xena is a tool for biologists to view and explore public and their private 
 
 [Code of Conduct](https://github.com/ucscXena/ucsc-xena-client/blob/master/CODE_OF_CONDUCT.md)
 
-_Last updated: November 21, 2023_
+_Last updated: December 19, 2023_
 
 # Single-cell genomics
 Our vision is to make Xena Browser a single website for both single cell and bulk sample data visualization. Production Xena is currently supporting bulk sample data, so supporting single-cell is a priority. This will require significant performance upgrades for viewing matrix data. Our goal is to handle at least 1 million cells per dataset. 
@@ -42,9 +42,11 @@ We plan to build utilities to directly connect Xena with popular genomics data a
 
 ## scRNA-seq data analysis tools
 We will start with focusing on integrating with scRNA-seq analysis tools: 
-* [Scanpy](https://github.com/theislab/scanpy) (Wolf et al. 2018)
+* [Scanpy](https://github.com/theislab/scanpy) (Wolf et al. 2018) (done)
 * [Seurat](https://github.com/satijalab/seurat) (Butler et al. 2018)
 * [Cell Ranger](https://support.10xgenomics.com/single-cell-gene-expression/software/pipelines/latest/what-is-cell-ranger) (10x Genomics) 
+* [Paste](https://github.com/raphael-group/paste)](https://github.com/raphael-group/paste) (Zeira et al. 2022) (done)
+* [scBind](https://github.com/KChen-lab/bindSC) (Dou et al. 2022) (done)
 
 We will build a python tool whose input will be the HDF5 based result file from Scanpy, Seurat or Cell Ranger, and output is a live interactive Xena Browser visualization, all with just a single command.
 
