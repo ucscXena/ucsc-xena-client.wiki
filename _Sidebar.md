@@ -1,6 +1,8 @@
 # UCSC Xena Coding Guidelines
 [Coding Guidelines](https://github.com/ucscXena/ucsc-xena-client/wiki/Coding-Guidelines)
 
+[Code of Conduct](https://github.com/ucscXena/ucsc-xena-client/blob/master/CODE_OF_CONDUCT.md)
+
 # Mentorship for Underrepresented Students
 [Mentorship description](https://github.com/ucscXena/ucsc-xena-client/wiki/UCSC-Xena-Mentorship-for-Underrepresented-Students)
 
