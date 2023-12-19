@@ -103,9 +103,6 @@ Develop a new visualization for this type of data. Will likely be a new tab on o
 * MMRF-COMMPASS
     * https://github.com/ucscXena/xena-GDC-ETL/issues/88 (data is already on the browser)
     * https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/study.cgi?study_id=phs000748.v7.p4
-* HCMI
-    * https://github.com/ucscXena/xena-GDC-ETL/issues/71
-    * https://www.cancer.gov/ccg/research/functional-genomics/hcmi
 
 # Public data resource updates
 We are continually updating and adding new datasets to our portal. Below is our current priorities:
