@@ -94,18 +94,20 @@ https://github.com/ucscXena/ucsc-xena-client/issues/142
 Users often download our data, either files through our S3 bucket or slices of the data through our python package or UCSCXenaTools R package. A REST API would provide a more consistent interface to our data hubs and further increase access to our data. The API development will be driven by collaborations with the Treehouse Childhood Cancer Initiative and Childhood Cancer Data Initiative Data Federation. Our collaborations will ensure the API serves real scientific use cases and is compatible with others in the field.
 
 ## Define Data and API Requirements
-* Develop scientific use cases to drive requirements for data and an API.
-* Define a minimal set of demographic and clinical phenotype data. 
-* Define the minimal harmonization required to support cross-resource queries of the data defined above.
+* Develop scientific use cases to drive requirements for data and the API
+* Define a minimal set of demographic and clinical phenotype data
+* Define the minimal harmonization required to support cross-resource queries of the data defined above
 
 ## Data Harmonization
-* Harmonize Treehouse data according to data requirement
+* Harmonize Treehouse data according to data requirement defined above
 
-## API development
+## API Development
 * Survey and deciding on API strategy
-* Define and document a standard CCDI Federation open API as a means of accessing the data defined above.
-* Implement the REST API 
+* Define and document a standard CCDI Federation open API as a means of accessing the data defined above
+* Implement the REST API according to the CCDI Federation open API standard
 * Deploy server to support the REST API
+* Develop user documentation, test site, query examples for the REST API
+* Make Treehouse shareable data available via the REST API
 
 # Support new longitudinal GDC datasets
 Many of the newest GDC datasets have longitudinal data on patients. Our goal is to support this data, allowing users to fully explore this data.
