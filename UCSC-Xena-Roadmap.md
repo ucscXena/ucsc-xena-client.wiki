@@ -42,11 +42,11 @@ We plan to build utilities to directly connect Xena with popular genomics data a
 
 ## scRNA-seq data analysis tools
 We will start with focusing on integrating with scRNA-seq analysis tools: 
-* [Scanpy](https://github.com/theislab/scanpy) (Wolf et al. 2018) (done)
+* [Scanpy](https://github.com/theislab/scanpy) (Wolf et al. 2018) (finished)
+* [Paste](https://github.com/raphael-group/paste) (Zeira et al. 2022) (finished)
+* [scBind](https://github.com/KChen-lab/bindSC) (Dou et al. 2022) (finished)
 * [Seurat](https://github.com/satijalab/seurat) (Butler et al. 2018)
 * [Cell Ranger](https://support.10xgenomics.com/single-cell-gene-expression/software/pipelines/latest/what-is-cell-ranger) (10x Genomics) 
-* [Paste](https://github.com/raphael-group/paste) (Zeira et al. 2022) (done)
-* [scBind](https://github.com/KChen-lab/bindSC) (Dou et al. 2022) (done)
 
 ## Bulk-tumor data analysis tools
 We will focus on integrating with transcriptome analysis tools:
@@ -102,7 +102,7 @@ Users often download our data, either files through our S3 bucket or slices of t
 * Harmonize Treehouse data according to data requirement defined above
 
 ## API Development
-* Survey and deciding on API strategy
+* Survey and decide on strategy for the API
 * Define and document a standard CCDI Federation open API as a means of accessing the data defined above
 * Implement the REST API according to the CCDI Federation open API standard
 * Deploy server to support the REST API
