@@ -127,7 +127,7 @@ We are continually updating and adding new datasets to our portal. Below is our 
     * open-access data
     * enable ability to compare to GTEx and TCGA
 * Release PCAWG data after marker paper publication (finished)
-* Update data from [GDC Data Portal](https://gdc.cancer.gov/)
+* Update data from [GDC Data Portal](https://gdc.cancer.gov/) (ongoing)
     * open-access data
     * explore possibility of viewing controlled-access data through NCI CRDC authentication mechanism 
 * Add data from [PDC Data Portal](https://proteomic.datacommons.cancer.gov/pdc/) (mass spec)
