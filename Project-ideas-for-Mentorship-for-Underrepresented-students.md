@@ -7,14 +7,29 @@ ETL data flow: GDC data portal -> We build Xena data files -> Load files to beta
 
 Therefore we would like to build a second testing suite to independently verify between the beta release Xena data hub and GDC portal, in terms of **1)** Whether any data files are missing; **2)**(optional, I think this is redundant of part of the first testing suite so maybe we don't need to do this) The number of samples in each data file is correct. 
 
+Note: a Xena data file equates a dataset in Xena Data Hub
+
+## Expected Output
+A .tsv file consists of three columns, first sorted by the #_missing_datasets column, then sorted by the Cohort_Name column
+
+Example .tsv file
+
+| Cohort_Name      | #_missing_datasets | Missing_datasets |
+| ---------------- | -------------------| ---------------- |
+| GDC TCGA Breast Cancer (BRCA)      | 0       |                          | 
+| GDC CTSP-DLBCL1                    | 1       | CTSP-DLBCL1.star_fpkm.tsv|
+| GDC BEATAML1.0-COHORT              | 2       | BEATAML1.0-COHORT.somaticmutation_targeted.tsv, BEATAML1.0-COHORT.star_tpm.tsv|
+
+
 ## Resources
-GDC API:
-https://gdc.cancer.gov/developers/gdc-application-programming-interface-api https://docs.gdc.cancer.gov/API/Users_Guide/Search_and_Retrieval/
+Xena GDC Beta Release Data Hub: https://gdcbetarelease.xenahubs.net
 
 Xena Data Hub API: https://github.com/ucscXena/xenaPython
 
+GDC API:
+https://gdc.cancer.gov/developers/gdc-application-programming-interface-api https://docs.gdc.cancer.gov/API/Users_Guide/Search_and_Retrieval/
 
-Xena GDC Data ETL pipeline code: https://github.com/ucscXena/xena-GDC-ETL/tree/development (development branch)
+Xena GDC Data ETL pipeline: https://github.com/ucscXena/xena-GDC-ETL/tree/development (development branch)
 
 
 # Deploy Xena Gene Set Enrichment Analysis Appyter on the Xena Browser
