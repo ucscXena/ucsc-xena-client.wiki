@@ -10,7 +10,7 @@ Therefore we would like to build a second testing suite to independently verify 
 Note: a Xena data file equates a dataset in Xena Data Hub
 
 ## Expected Output
-A .tsv file consists of five columns, first sorted by the #_missing_datasets column, then sorted by the Cohort_Name column
+A .tsv file consists of five columns, first sorted by the #_missing_datasets column, then sorted by the #_wrong_sampleN_datasets column, then sorted by the Cohort_Name column
 
 Example .tsv file
 
