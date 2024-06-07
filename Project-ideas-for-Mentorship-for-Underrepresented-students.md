@@ -1,3 +1,22 @@
+# Automated GDC Data ETL Pipeline Testing: Detect Discrepancy Between GDC and Xena Beta Release  
+
+## Motivation
+The automated Xena GDC Data ETL pipeline testing have two parts. The first is to test the data accuraccy of the automatically built Xena data files.  However it does not identify if any data files are missing. 
+
+ETL data flow: GDC data portal -> We build Xena data files -> Load files to beta release Xena data hub -> View data on the Xena Browser
+
+Therefore we would like to build a second testing suite to independently verify between the beta release Xena data hub and GDC portal, in terms of **1)** Whether any data files are missing; **2)**(optional, I think this is redundant of part of the first testing suite so maybe we don't need to do this) The number of samples in each data file is correct. 
+
+## Resources
+GDC API:
+https://gdc.cancer.gov/developers/gdc-application-programming-interface-api https://docs.gdc.cancer.gov/API/Users_Guide/Search_and_Retrieval/
+
+Xena Data Hub API: https://github.com/ucscXena/xenaPython
+
+
+Xena GDC Data ETL pipeline code: https://github.com/ucscXena/xena-GDC-ETL/tree/development (development branch)
+
+
 # Deploy Xena Gene Set Enrichment Analysis Appyter on the Xena Browser
 
 ## Motivation
