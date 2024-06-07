@@ -1,7 +1,7 @@
-# Automated GDC Data ETL Pipeline Testing: Detect Discrepancy Between GDC and Xena Beta Release  
+# Automated GDC Data ETL Pipeline Testing: Detect Missing Datasets in Xena Beta Release  
 
 ## Motivation
-The automated Xena GDC Data ETL pipeline testing have two parts. The first is to test the data accuraccy of the automatically built Xena data files.  However it does not identify if any data files are missing. 
+The automated Xena GDC Data ETL pipeline testing have two parts. The first is to test the data accuracy of the automatically built Xena data files.  However it does not identify if any data files are missing. 
 
 ETL data flow: GDC data portal -> We build Xena data files -> Load files to beta release Xena data hub -> View data on the Xena Browser
 
@@ -14,11 +14,11 @@ A .tsv file consists of three columns, first sorted by the #_missing_datasets co
 
 Example .tsv file
 
-| Cohort_Name      | #_missing_datasets | Missing_datasets |
-| ---------------- | -------------------| ---------------- |
-| GDC TCGA Breast Cancer (BRCA)      | 0       |                          | 
-| GDC CTSP-DLBCL1                    | 1       | CTSP-DLBCL1.star_fpkm.tsv|
-| GDC BEATAML1.0-COHORT              | 2       | BEATAML1.0-COHORT.somaticmutation_targeted.tsv, BEATAML1.0-COHORT.star_tpm.tsv|
+| Cohort_Name      | #_missing_datasets | Missing_datasets | #_wrong_sampleN_datasets | wrong_sampleN_datasets |
+| ---------------- | -------------------| ---------------- | ---------------- | ---------------- |
+| GDC TCGA Breast Cancer (BRCA)      | 0       |                          | 0|
+| GDC CTSP-DLBCL1                    | 1       | CTSP-DLBCL1.star_fpkm.tsv| 0| CTSP-DLBCL1.star_fpkm.tsv|
+| GDC BEATAML1.0-COHORT              | 2       | BEATAML1.0-COHORT.somaticmutation_targeted.tsv, BEATAML1.0-COHORT.star_tpm.tsv| 0| BEATAML1.0-COHORT.somaticmutation_targeted.tsv, BEATAML1.0-COHORT.star_tpm.tsv|
 
 
 ## Resources
