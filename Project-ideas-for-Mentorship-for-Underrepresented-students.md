@@ -5,7 +5,7 @@ The automated Xena GDC Data ETL pipeline testing have two parts. The first is to
 
 ETL data flow: GDC data portal -> We build Xena data files -> Load files to beta release Xena data hub -> View data on the Xena Browser
 
-Therefore we would like to build a second testing suite to independently verify between the beta release Xena data hub and GDC portal, in terms of **1)** Whether any data files are missing; **2)**(optional, I think this is redundant of part of the first testing suite so maybe we don't need to do this) The number of samples in each data file is correct. 
+Therefore we would like to build a second testing suite to independently verify between the beta release Xena data hub and GDC portal, in terms of **1)** Whether any data files are missing; **2)** The number of samples in each data file is correct. 
 
 Note: a Xena data file equates a dataset in Xena Data Hub
 
