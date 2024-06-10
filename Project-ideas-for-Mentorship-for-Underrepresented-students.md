@@ -16,7 +16,7 @@ A .tsv file consists of five columns, sorted by the #_missing_datasets, #_wrong_
 
 Example .tsv file
 
-| Cohort_Name      | #_missing_datasets | Missing_datasets | #_wrong_sampleN_datasets | wrong_sampleN_datasets |
+| Cohort_Name      | #_missing_datasets | Missing_datasets | #_datasets_with_wrong_sampleN | wrong_sampleN_datasets |
 | ---------------- | -------------------| ---------------- | ------------------------ | ---------------------- |
 | GDC TCGA Breast Cancer (BRCA)      | 0       |                          | 0|
 | GDC CPTAC-3                        | 0       |                          | 1| CPTAC-3.segment_cnv_ascat-ngs.tsv |
