@@ -7,6 +7,8 @@ ETL data flow: GDC data portal -> We build Xena data files -> Load files to beta
 
 Therefore we would like to build a second testing suite to independently verify between the beta release Xena data hub and GDC portal, in terms of **1)** Whether any data files are missing; **2)** The number of samples in each data file is correct. 
 
+In addition to testing the ETL pipeline, once the new data is released to public, this testing script will be used routinely to monitor 1) whether any new dataset or new samples are added to the GDC 2) the divergence between Xena and GDC. The result will inform us if a new GDC data update are needed.
+
 Note: a Xena data file equates a dataset in Xena Data Hub
 
 ## Expected Output
