@@ -32,7 +32,7 @@ Xena Data Hub API: https://github.com/ucscXena/xenaPython
 GDC API:
 https://gdc.cancer.gov/developers/gdc-application-programming-interface-api https://docs.gdc.cancer.gov/API/Users_Guide/Search_and_Retrieval/
 
-Xena GDC Data ETL pipeline: https://github.com/ucscXena/xena-GDC-ETL/tree/development (development branch)
+Xena GDC Data ETL pipeline automated testing code: https://github.com/ucscXena/Xena-GDC-auto-test/tree/development (development branch)
 
 
 # Deploy Xena Gene Set Enrichment Analysis Appyter on the Xena Browser
