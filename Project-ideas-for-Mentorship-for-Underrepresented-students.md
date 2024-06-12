@@ -12,7 +12,7 @@ In addition to testing the ETL pipeline, once the new data is released to public
 Note: a Xena data file equates a dataset in Xena Data Hub
 
 ## Expected Output
-A .tsv file consists of five columns, sorted by the #_missing_datasets, #_wrong_sampleN_datasets, Cohort_Name columns
+A .tsv file consists of five columns, sorted by the #_missing_datasets, #_datasets_with_wrong_sampleN, GDC_Project_ID columns
 
 Example .tsv file
 
