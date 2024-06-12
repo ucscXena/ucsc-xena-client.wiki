@@ -20,8 +20,8 @@ Example .tsv file
 | ---------------- | -------------------| ---------------- | ------------------------ | ---------------------- |
 | TCGA-BRCA    | 0       |                          | 0|
 | CPTAC-3      | 0       |                          | 1| CPTAC-3.segment_cnv_ascat-ngs.tsv |
-| GDC CTSP-DLBCL1                    | 1       | CTSP-DLBCL1.star_fpkm.tsv| 0| CTSP-DLBCL1.star_fpkm.tsv |
-| GDC BEATAML1.0-COHORT              | 2       | BEATAML1.0-COHORT.somaticmutation_targeted.tsv, BEATAML1.0-COHORT.star_tpm.tsv| 0 | BEATAML1.0-COHORT.somaticmutation_targeted.tsv, BEATAML1.0-COHORT.star_tpm.tsv|
+| CTSP-DLBCL1            | 1       | CTSP-DLBCL1.star_fpkm.tsv| 0| CTSP-DLBCL1.star_fpkm.tsv |
+| BEATAML1.0-COHORT      | 2       | BEATAML1.0-COHORT.somaticmutation_targeted.tsv, BEATAML1.0-COHORT.star_tpm.tsv| 0 | BEATAML1.0-COHORT.somaticmutation_targeted.tsv, BEATAML1.0-COHORT.star_tpm.tsv|
 
 
 ## Resources
