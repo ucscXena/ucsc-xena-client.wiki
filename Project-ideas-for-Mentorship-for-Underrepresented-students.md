@@ -12,13 +12,13 @@ In addition to testing the ETL pipeline, once the new data is released to public
 Note: a Xena data file equates a dataset in Xena Data Hub
 
 ## Expected Output
-A .tsv file consists of five columns, sorted by the #_missing_datasets, #_datasets_with_wrong_sampleN, GDC_Project_ID columns
+A .tsv file consists of seven columns, sorted by the #_missing_datasets, #_datasets_with_wrong_sampleN, GDC_Project_ID columns
 
 Example .tsv file
 
-| GDC_Project_ID      | #_missing_datasets | Missing_datasets | #_datasets_with_wrong_sampleN | wrong_sampleN_datasets |
-| ---------------- | -------------------| ---------------- | ------------------------ | ---------------------- |
-| TCGA-BRCA    | 0       |                          | 0|
+| GDC_Project_ID   | #_missing_datasets | missing_datasets | #_datasets_with_wrong_sampleN | datasets_with_wrong_sampleN | #_missing_datatypes | missing_datatypes
+| ---------------- | -------------------| ---------------- | ----------------------------- | --------------------------- | ----------------------------- | ------------------------ |
+| TCGA-BRCA    | 0       |                          | 0| | 1 | Copy Number Variation/Allele-specific Copy Number Segment/ascat3
 | CPTAC-3      | 0       |                          | 1| CPTAC-3.segment_cnv_ascat-ngs.tsv |
 | CTSP-DLBCL1            | 1       | CTSP-DLBCL1.star_fpkm.tsv| 0| CTSP-DLBCL1.star_fpkm.tsv |
 | BEATAML1.0-COHORT      | 2       | BEATAML1.0-COHORT.somaticmutation_targeted.tsv, BEATAML1.0-COHORT.star_tpm.tsv| 0 | BEATAML1.0-COHORT.somaticmutation_targeted.tsv, BEATAML1.0-COHORT.star_tpm.tsv|
