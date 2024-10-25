@@ -9,6 +9,8 @@
 
 [Current Project Ideas](https://github.com/ucscXena/ucsc-xena-client/wiki/Project-ideas-for-Mentorship-for-Underrepresented-students)
 
+[Completed Student Projects](https://github.com/ucscXena/ucsc-xena-client/wiki/Completed-Student-Projects)
+
 [Previous Project Ideas](https://github.com/ucscXena/ucsc-xena-client/wiki/Previous-project-ideas-from-Spring-2022)
 
 [Resources](https://github.com/ucscXena/ucsc-xena-client/wiki/Resources-for-Xena-Mentorship)
