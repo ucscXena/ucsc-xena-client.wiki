@@ -8,7 +8,7 @@ Gabriel Jamies (Xena Internship)
 
 https://github.com/ucscXena/Xena-GDC-auto-test
 
-# Detect missing GDC datasets
+# Detecting missing GDC datasets on the Xena Browser
 Michael Tellis (high school)
 
 https://github.com/ucscXena/Xena-GDC-Detect_Missing_Datasets
