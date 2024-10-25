@@ -1,15 +1,15 @@
 # Xena blitzGSEA Appyter
-Cally Lin
+Cally Lin (Xena Internship)
 
 https://github.com/ucscXena/xena_blitzGSEA_appyter
 
 # Testing GDC ETL pipeline
-Gabriel Jamies
+Gabriel Jamies (Xena Internship)
 
 https://github.com/ucscXena/Xena-GDC-auto-test
 
 # Detect missing GDC datasets
-Michael Tellis
+Michael Tellis (high school)
 
 https://github.com/ucscXena/Xena-GDC-Detect_Missing_Datasets
 
