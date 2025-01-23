@@ -1,9 +1,7 @@
-Similar to other software programming-based fields, there is a severe lack of diversity among biomedical data scientists and tool contributors. In particular, the field of precision medicine is facing enormous challenges and needs diverse perspectives to advance the field and ensure that precision medicine benefits everyone, no matter their background. The future of precision medicine will depend on who we foster as the next generation of genomic data scientists and tool contributors. 
-
-Our mentored internship program is for underrepresented UCSC students to apprentice with UCSC Xena. Participating in the Xena project will enable students to gain experience in open source development with an emphasis on genomic and biomedical applications. Students will learn essential skills, including manipulating and analyzing ‘big data’ genomics datasets, using cloud-computing resources, developing automated tests, code documentation, and bioinformatics knowledge. Students will also learn how to participate in open source software development through participation in a real-world genomics project, as well as receive exposure to the many genomics projects based at the UC Santa Cruz Genomics Institute.
+Our mentored internship program is for UCSC undergraduate students to apprentice with UCSC Xena. Participating in the Xena project will enable students to gain experience in open source development with an emphasis on genomic and biomedical applications. Students will learn essential skills, including manipulating and analyzing ‘big data’ genomics datasets, using cloud-computing resources, developing automated tests, code documentation, and bioinformatics knowledge. Students will also learn how to participate in open source software development through participation in a real-world genomics project, as well as receive exposure to the many genomics projects based at the UC Santa Cruz Genomics Institute.
 
 # Eligibility
-Student must meet at least one of the criteria here: https://www.nsf.gov/statistics/2017/nsf17310/digest/introduction/.
+Any undergraduate UCSC students
 
 # How to Apply
 Please apply through UCSC Genomics Institute Computational Genomics Lab & Platform (CGL/P) Undergraduate Research Assistant program http://bit.ly/38Y0cbd
@@ -17,14 +15,13 @@ We are a team of 4 people:
 * Jing Zhu - Principle Investigator, software programmer, data wrangler
 * Mary Goldman - UX design, outreach, writing
 * Brian Craft - lead software architect
-* Cally Lin - bioinformatics programmer
 
 # More information
 * Interns must commit to 15 hours per week for an academic quarter and 20 hours per week for a summer quarter. Note that you can take the internship as a 5-credit course. The schedule will be determined in consultation with the Xena mentor team.
 * We will provide a laptop for working on the project, as well as any cloud compute credits needed.
 * We will provide a quarterly stipend for participating student ($3,500 for an academic quarter and $4,500 for a summer quarter)
 * It will be completely virtual with no in-person meetings, except for picking up the laptop, if needed
-* Jing Zhu will be the lead mentor, with co-mentors Mary Goldman, Cally Lin, and [Zia Isola](https://ucscgenomics.soe.ucsc.edu/humans-of-bsoe-meet-zia-isola/), Director of the UCSC Genomics Institute Office of Diversity Programs.
+* Jing Zhu will be the lead mentor, with co-mentors Mary Goldman
 
 # Expectations
 * Students are expected to be able to work and learn independently with some guidance from mentors.
@@ -37,7 +34,6 @@ We are a team of 4 people:
 At the beginning of a project, students are expected to write a proposal of the project after discussing with mentor, proposal (introduction section for why do you do this project, timeline section for plan of work), final draft need to be approved by mentor. At the end of a project, students are expected to add a result section to complete a report, which also need to be approved by the mentor. A discussion section can also be added if there are additional thoughts, alternative method etc.  
 * Two evaluations are required for both student and mentor each quarter: one at the mid-point and another at the end of the quarter.
 
-* If a student is in the [RMI](https://ucscgenomics.soe.ucsc.edu/diversity/uc-santa-cruz-genomics-institutes-research-mentoring-internship-program/) program, students are expected to attend 3 events a quarter. If not, attending RMI events are recommended.
 
 # Length of mentorship
 Each student enter the mentorship initially for one academic quarter.  If the first quarter works out for both the student and mentor, student will be offered to continue to stay on, with a strong possibility to last till graduation. Continuation is conditioned upon mutually satisfactory quarterly evaluation.
