@@ -4,7 +4,7 @@
 # UCSC Xena Code of Conduct
 [Code of Conduct](https://github.com/ucscXena/ucsc-xena-client/blob/master/CODE_OF_CONDUCT.md)
 
-# Mentorship for Underrepresented Students
+# Mentorship for UCSC Undergraduate Students
 [Mentorship description](https://github.com/ucscXena/ucsc-xena-client/wiki/UCSC-Xena-Mentorship-for-Underrepresented-Students)
 
 [Current Project Ideas](https://github.com/ucscXena/ucsc-xena-client/wiki/Project-ideas-for-Mentorship-for-Underrepresented-students)
